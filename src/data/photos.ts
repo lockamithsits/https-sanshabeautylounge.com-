@@ -149,7 +149,7 @@ export const PHOTOS: Photo[] = [
     widths: [400, 561],
     alt: "SanSha A Beauty Lounge building exterior in Hayatabad, Peshawar",
     caption: "The salon building in Hayatabad, Phase 2.",
-    heroPages: ["/", "/contact/"],
+    heroPages: ["/", "/contact/", "/locations/", "/locations/hayatabad/", "/locations/hayatabad-phase-1/", "/locations/hayatabad-phase-2/", "/locations/hayatabad-phase-3/", "/locations/hayatabad-phase-4/", "/locations/hayatabad-phase-5/", "/locations/hayatabad-phase-6/", "/locations/hayatabad-phase-7/", "/locations/karkhano-market/", "/locations/jamrud-road/", "/locations/regi-model-town/", "/locations/regi-lalma/", "/locations/university-town/", "/locations/tehkal/", "/locations/board-bazar/", "/locations/dha-peshawar/", "/locations/peshawar-cantt/", "/locations/gulbahar/", "/locations/saddar/", "/locations/warsak-road/"],
   },
   {
     slug: "sansha-beauty-lounge-entrance-arch-night",

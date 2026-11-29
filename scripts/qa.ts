@@ -367,7 +367,7 @@ for (const [route, html] of htmlByPath) {
   }
 }
 console.log(`FAQ pages: ${faqPages}, total FAQ answers: ${faqTotal}`);
-if (faqTotal !== 139) fail(`expected 139 FAQ answers (109 + 5 new pages × 6), got ${faqTotal}`);
+if (faqTotal !== 202) fail(`expected 202 FAQ answers (139 + 21 location pages × 3), got ${faqTotal}`);
 else pass("139 FAQ answers total (109 + 5 new pages × 6)");
 
 // ---------- 3. broken internal links ----------

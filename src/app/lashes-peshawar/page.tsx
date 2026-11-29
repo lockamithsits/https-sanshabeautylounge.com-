@@ -6,6 +6,7 @@ import {SITE_HERO} from "@/data/serviceGallery";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
+import ServingAreas from "@/components/ServingAreas";
 import CallCTA, { RelatedLinks } from "@/components/CallCTA";
 import HeroBackground from "@/components/HeroBackground";
 import {
@@ -310,6 +311,10 @@ export default function LashesPage() {
 
         <div className="mt-12">
           <FAQSection faqs={FAQS} />
+        </div>
+
+        <div className="mt-12">
+          <ServingAreas serviceName="lash extensions" />
         </div>
 
         <div className="mt-12">

@@ -5,6 +5,7 @@ import { OG_IMAGE, PHOTOS } from "@/data/photos";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
+import ServingAreas from "@/components/ServingAreas";
 import CallCTA, { RelatedLinks } from "@/components/CallCTA";
 import Photo from "@/components/Photo";
 import HeroBackground from "@/components/HeroBackground";
@@ -481,6 +482,10 @@ export default function HairSalonPage() {
 
         <div className="mt-12">
           <FAQSection faqs={FAQS} />
+        </div>
+
+        <div className="mt-12">
+          <ServingAreas serviceName="haircuts and styling" />
         </div>
 
         <div className="mt-12">

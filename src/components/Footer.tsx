@@ -118,6 +118,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/locations/" className="flex min-h-11 items-center px-2 underline hover:text-white">
+                Areas we serve in Peshawar
+              </Link>
+            </li>
+            <li>
               <a href={SITE.googleMaps} className="flex min-h-11 items-center px-2 underline hover:text-white">
                 Find us on Google Maps
               </a>

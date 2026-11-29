@@ -24,6 +24,8 @@ export const dynamic = "force-static";
  * + /piercing-peshawar/ + /tag-wart-removal-peshawar/
  * + /nails-peshawar/ = 26 pages, minus 2 removed 2026-11-18
  * = 24 pages.
+ * Locations (L1, 2026-11-29): + /locations/ + 20 location pages
+ * = 42 pages.
  */
 const ROUTES: { path: string; priority: number }[] = [
   { path: "/", priority: 1.0 },
@@ -47,6 +49,27 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: "/contact/", priority: 0.7 },
   { path: "/reviews/", priority: 0.6 },
   { path: "/gallery/", priority: 0.6 },
+  { path: "/locations/", priority: 0.8 },
+  { path: "/locations/hayatabad/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-1/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-2/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-3/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-4/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-5/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-6/", priority: 0.7 },
+  { path: "/locations/hayatabad-phase-7/", priority: 0.7 },
+  { path: "/locations/karkhano-market/", priority: 0.7 },
+  { path: "/locations/jamrud-road/", priority: 0.7 },
+  { path: "/locations/regi-model-town/", priority: 0.7 },
+  { path: "/locations/regi-lalma/", priority: 0.7 },
+  { path: "/locations/university-town/", priority: 0.7 },
+  { path: "/locations/tehkal/", priority: 0.7 },
+  { path: "/locations/board-bazar/", priority: 0.7 },
+  { path: "/locations/dha-peshawar/", priority: 0.7 },
+  { path: "/locations/peshawar-cantt/", priority: 0.7 },
+  { path: "/locations/gulbahar/", priority: 0.7 },
+  { path: "/locations/saddar/", priority: 0.7 },
+  { path: "/locations/warsak-road/", priority: 0.7 },
 ];
 
 function esc(s: string): string {
