@@ -8,6 +8,7 @@ import HeroBackground from "@/components/HeroBackground";
 import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Terms | SanSha A Beauty Lounge, Hayatabad Peshawar",
   description:
     "Terms of service for SanSha A Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",

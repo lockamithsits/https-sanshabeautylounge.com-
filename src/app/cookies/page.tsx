@@ -8,6 +8,7 @@ import HeroBackground from "@/components/HeroBackground";
 import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Cookie Policy | SanSha A Beauty Lounge, Hayatabad Peshawar",
   description:
     "Cookie policy for SanSha A Beauty Lounge in Hayatabad, Peshawar. What cookies this website uses, why it uses them, and how to control them in your browser.",

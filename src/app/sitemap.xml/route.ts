@@ -47,9 +47,6 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: "/contact/", priority: 0.7 },
   { path: "/reviews/", priority: 0.6 },
   { path: "/gallery/", priority: 0.6 },
-  { path: "/privacy-policy/", priority: 0.3 },
-  { path: "/terms/", priority: 0.3 },
-  { path: "/cookies/", priority: 0.3 },
 ];
 
 function esc(s: string): string {

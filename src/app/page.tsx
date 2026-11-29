@@ -13,12 +13,12 @@ import { breadcrumbJsonLd, faqJsonLd, imageObjectJsonLd } from "@/lib/schema";
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Beauty Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
   description:
     "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
   alternates: { canonical: SITE.url },
   openGraph: {
-    title: "Beauty Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
       "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     url: SITE.url,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beauty Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
       "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     images: [`${SITE.url}${OG_IMAGE.url}`],

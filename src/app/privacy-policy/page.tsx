@@ -8,6 +8,7 @@ import HeroBackground from "@/components/HeroBackground";
 import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Privacy Policy | SanSha A Beauty Lounge, Hayatabad Peshawar",
   description:
     "Privacy policy for SanSha A Beauty Lounge in Hayatabad, Peshawar. What data this website collects, why, and how to contact us about your data.",
