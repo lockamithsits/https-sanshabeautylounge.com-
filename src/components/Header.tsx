@@ -6,7 +6,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/data/siteConfig";
 import { SERVICE_NAV_LINKS } from "@/data/services";
-import { HeaderSocialButtons } from "@/components/SocialLinks";
 
 /** Top-level nav items that are not services. */
 const TOP_LINKS = [
@@ -36,8 +35,8 @@ export default function Header() {
 
   const closeServices = () => setServicesOpen(false);
 
-  // Shrink the header on scroll: logo 80px -> 56px, tighter row padding.
-  // The at-top size stays 80px — the owner asked twice for a bigger logo.
+  // Shrink the header on scroll: logo 96px -> 64px, tighter row padding.
+  // The at-top size stays 96px — the owner asked a third time for a bigger logo.
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -119,18 +118,19 @@ export default function Header() {
       >
         <Link href="/" onClick={handleNavClick("/")} className="flex min-h-11 items-center gap-2.5" aria-label="SanSha A Beauty Lounge — home">
           {/* Dark logo variant (supplied, black background) on the dark header.
-              80px at the top (was 40px, then 56px) — the owner asked twice
-              for a bigger logo; it shrinks to 56px only once the page
-              scrolls, so the sticky header eats less of the screen.
-              Source file stays the full 814x821 (HD): at 80px display
-              it downscales 10x, so it stays razor-sharp incl. retina. */}
+              96px at the top (was 40px, then 56px, then 80px) — the owner
+              asked a third time for a bigger logo; it shrinks to 64px only
+              once the page scrolls, so the sticky header eats less of the
+              screen. Source file stays the full 814x821 (HD): at 96px
+              display it downscales 8.5x, so it stays razor-sharp incl.
+              retina. */}
           <img
             src="/images/logo-dark.jpg"
             alt="SanSha A Beauty Lounge logo"
-            width={80}
-            height={80}
+            width={96}
+            height={96}
             className={`shrink-0 rounded-lg object-cover transition-all duration-300 ${
-              scrolled ? "h-14 w-14" : "h-20 w-20"
+              scrolled ? "h-16 w-16" : "h-24 w-24"
             }`}
           />
           <span className="leading-tight">
@@ -139,9 +139,6 @@ export default function Header() {
           </span>
         </Link>
         <div className="flex items-center gap-2">
-          {/* Socials in the top bar on desktop; on phones they sit in
-              the row below (outside the menu). */}
-          <HeaderSocialButtons className="hidden md:flex" />
           {/* One elegant Book action — call only (no form, no new
               integration). WhatsApp stays one tap away in the menu,
               the sticky bar, the footer and every CallCTA. */}
@@ -163,13 +160,7 @@ export default function Header() {
           </button>
         </div>
       </div>
-      {/* Socials outside the menu on phones — always visible in a row
-          below the logo (owner order 2026-11-20). Desktop shows them
-          in the logo row above. */}
-      <div className="flex items-center gap-3 border-t border-white/10 px-4 py-2 md:hidden">
-        <span className="text-xs font-semibold text-white/80">Follow us</span>
-        <HeaderSocialButtons />
-      </div>
+      {/* Socials live in the footer only (owner order 2026-12-07) — no socials in the header. */}
       <nav aria-label="Main navigation" className="hidden border-t border-white/10 md:block">
         <ul className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-1 px-4">
           <li>

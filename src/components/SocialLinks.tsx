@@ -8,8 +8,8 @@ import { SITE } from "@/data/siteConfig";
  * params, no /share/ redirect): the Facebook share link resolves to
  * the SanshaAbeautylounge page, and the Instagram/TikTok links had
  * vrfl / _r / _t params stripped. The same three hrefs feed the
- * header, the footer and the schema sameAs set — never hardcode a
- * social URL in a component.
+ * footer and the schema sameAs set — never hardcode a
+ * social URL in a component. (Header shows no socials — owner order 2026-12-07.)
  *
  * Follower counts come from the config (Instagram 2.9K, Facebook
  * 3,297, TikTok 920) — do not change them here, do not invent new
@@ -67,31 +67,7 @@ export function SocialIcon({
   );
 }
 
-/**
- * Circular icon-only buttons for the header — desktop top bar and the
- * mobile menu. Icons only, with aria-labels; every button is a
- * 44px tap target.
- */
-export function HeaderSocialButtons({ className = "" }: { className?: string }) {
-  return (
-    <div className={`flex items-center gap-2 ${className}`}>
-      {SOCIALS.map((s) => (
-        <a
-          key={s.key}
-          href={s.href}
-          target="_blank"
-          rel="me noopener"
-          aria-label={`SanSha A Beauty Lounge on ${s.label}`}
-          className="flex min-h-11 min-w-11 items-center justify-center rounded-full border border-white/30 text-white hover:bg-white/10"
-        >
-          <SocialIcon platform={s.key} className="h-5 w-5" />
-        </a>
-      ))}
-    </div>
-  );
-}
 
-/** Icon + platform name + follower-count buttons for the footer. */
 export function FooterSocialButtons() {
   return (
     <div className="flex flex-wrap gap-2">

@@ -40,9 +40,9 @@ export default function Footer() {
             <img
               src="/images/logo-dark.jpg"
               alt="SanSha A Beauty Lounge logo"
-              width={80}
-              height={80}
-              className="h-20 w-20 shrink-0 rounded-lg object-cover"
+              width={96}
+              height={96}
+              className="h-24 w-24 shrink-0 rounded-lg object-cover"
             />
             <p className="leading-tight">
               <span className="block text-lg font-bold text-white">{SITE.fullName}</span>
