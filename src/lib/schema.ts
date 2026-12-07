@@ -31,7 +31,7 @@ export function organizationJsonLd() {
     url: SITE.url,
     telephone: SITE.phoneHref.replace("tel:", ""),
     email: SITE.email,
-    description: `SanSha A Beauty Lounge — beauty salon in Phase 2, Hayatabad, Peshawar. Bridal and party makeup, haircuts, blow-dry, hair colour and balayage, keratin and protein treatments, facials, waxing and threading, manicure and pedicure, and laser hair removal.`,
+    description: `SanSha Beauty Lounge — beauty salon in Phase 2, Hayatabad, Peshawar. Bridal and party makeup, haircuts, blow-dry, hair colour and balayage, keratin and protein treatments, facials, waxing and threading, manicure and pedicure, and laser hair removal.`,
     logo: `${SITE.url}/images/logo-light.jpg`,
     image: `${SITE.url}/images/haircut-short-style-sansha-hayatabad-330.jpg`,
     address: {

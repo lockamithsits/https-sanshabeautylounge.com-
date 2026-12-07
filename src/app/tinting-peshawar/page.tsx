@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Eyebrow Tinting in Peshawar | SanSha A Beauty Lounge",
+  title: "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
   description:
     "Eyebrow tinting in Hayatabad, Peshawar — darker, defined brows done at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot today.",
   alternates: { canonical: `${SITE.url}/tinting-peshawar/` },
   openGraph: {
-    title: "Eyebrow Tinting in Peshawar | SanSha A Beauty Lounge",
+    title: "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
     description:
       "Eyebrow tinting in Hayatabad, Peshawar — darker, defined brows done at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot today.",
     url: `${SITE.url}/tinting-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eyebrow Tinting in Peshawar | SanSha A Beauty Lounge",
+    title: "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
     description:
       "Eyebrow tinting in Hayatabad, Peshawar — darker, defined brows done at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot today.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -101,7 +101,7 @@ export default function TintingPage() {
           Eyebrow Tinting in Hayatabad, Peshawar — Darker, Defined Brows
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-          Eyebrow tinting at SanSha A Beauty Lounge in Phase 2,
+          Eyebrow tinting at SanSha Beauty Lounge in Phase 2,
           Hayatabad, darkens pale brows so they look defined without a
           pencil — done at the salon in one short visit. Walk in any time, or message 0313 9333377 on WhatsApp or ring 091-5839119 and ask for a slot.
         </p>

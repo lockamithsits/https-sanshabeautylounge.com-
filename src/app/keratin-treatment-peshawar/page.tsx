@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Keratin Treatment in Peshawar | SanSha A Beauty Lounge",
+  title: "Keratin Treatment in Peshawar | SanSha Beauty Lounge",
   description:
     "Keratin treatment in Peshawar for smooth, frizz-free hair — plus protein treatment and hair spa. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
   alternates: { canonical: `${SITE.url}/keratin-treatment-peshawar/` },
   openGraph: {
-    title: "Keratin Treatment in Peshawar | SanSha A Beauty Lounge",
+    title: "Keratin Treatment in Peshawar | SanSha Beauty Lounge",
     description:
       "Keratin treatment in Peshawar for smooth, frizz-free hair — plus protein treatment and hair spa. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
     url: `${SITE.url}/keratin-treatment-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Keratin Treatment in Peshawar | SanSha A Beauty Lounge",
+    title: "Keratin Treatment in Peshawar | SanSha Beauty Lounge",
     description:
       "Keratin treatment in Peshawar for smooth, frizz-free hair — plus protein treatment and hair spa. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -107,7 +107,7 @@ export default function KeratinPage() {
             Keratin Treatment in Peshawar — Smooth, Frizz-Free Hair
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Keratin and protein treatments for smooth, frizz-free hair, matched to your hair type, at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar. Call 091-5839119 or WhatsApp 0313 9333377 to book, and the salon will confirm your slot and today&apos;s price before you come.
+            Keratin and protein treatments for smooth, frizz-free hair, matched to your hair type, at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar. Call 091-5839119 or WhatsApp 0313 9333377 to book, and the salon will confirm your slot and today&apos;s price before you come.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

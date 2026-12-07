@@ -19,14 +19,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Beauty Salon Reviews in Peshawar | SanSha A Beauty Lounge",
+  title: "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge",
   description:
-    "Beauty salon reviews in Peshawar — SanSha A Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
+    "Beauty salon reviews in Peshawar — SanSha Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
   alternates: { canonical: `${SITE.url}/reviews/` },
   openGraph: {
-    title: "Beauty Salon Reviews in Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge",
     description:
-      "Beauty salon reviews in Peshawar — SanSha A Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
+      "Beauty salon reviews in Peshawar — SanSha Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
     url: `${SITE.url}/reviews/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beauty Salon Reviews in Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge",
     description:
-      "Beauty salon reviews in Peshawar — SanSha A Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
+      "Beauty salon reviews in Peshawar — SanSha Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };

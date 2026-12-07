@@ -19,12 +19,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Massage in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Massage in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
     "Massage in Hayatabad, Peshawar — a relaxing back massage to ease tired muscles and unwind. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
   alternates: { canonical: `${SITE.url}/massage-peshawar/` },
   openGraph: {
-    title: "Massage in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Massage in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Massage in Hayatabad, Peshawar — a relaxing back massage to ease tired muscles and unwind. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     url: `${SITE.url}/massage-peshawar/`,
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Massage in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Massage in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Massage in Hayatabad, Peshawar — a relaxing back massage to ease tired muscles and unwind. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -103,7 +103,7 @@ export default function MassagePage() {
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
             Long days leave their mark on shoulders, back and neck —
-            a massage at SanSha A Beauty Lounge, Phase 2 Hayatabad,
+            a massage at SanSha Beauty Lounge, Phase 2 Hayatabad,
             is an hour set aside to rest them. Walk in any time, or
             call 091-5839119 or WhatsApp 0313 9333377 and the salon
             will keep a time for you.

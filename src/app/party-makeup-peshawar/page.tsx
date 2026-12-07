@@ -18,14 +18,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Party Makeup in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Party Makeup in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
-    "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot on call or WhatsApp — SanSha A Beauty Lounge.",
+    "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot today on call or WhatsApp — SanSha Beauty Lounge.",
   alternates: { canonical: `${SITE.url}/party-makeup-peshawar/` },
   openGraph: {
-    title: "Party Makeup in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Party Makeup in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
-      "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot on call or WhatsApp — SanSha A Beauty Lounge.",
+      "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot today on call or WhatsApp — SanSha Beauty Lounge.",
     url: `${SITE.url}/party-makeup-peshawar/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Party Makeup in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Party Makeup in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
-      "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot on call or WhatsApp — SanSha A Beauty Lounge.",
+      "Party makeup in Peshawar with hairdo for engagements, dinners and family events. Book your slot today on call or WhatsApp — SanSha Beauty Lounge.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -108,7 +108,7 @@ export default function PartyMakeupPage() {
             Party Makeup in Peshawar — With Hairdo
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Party makeup with a hairdo for engagements, dinners and family events at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar. Book your slot on call at 091-5839119 or WhatsApp at 0313 9333377, and the salon will confirm your time and today&apos;s price.
+            Party makeup with a hairdo for engagements, dinners and family events at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar. Book your slot on call at 091-5839119 or WhatsApp at 0313 9333377, and the salon will confirm your time and today&apos;s price.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

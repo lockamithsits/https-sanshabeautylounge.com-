@@ -1,4 +1,4 @@
-# SanSha A Beauty Lounge — v1 BUILD BRIEF
+# SanSha Beauty Lounge — v1 BUILD BRIEF
 
 Built 2026-11-14. Next.js 16.3.8 static export for Cloudflare Pages.
 15 pages. Committed locally only — **never push from this side**
@@ -39,7 +39,7 @@ live URL after deploying.**
 
 - **Domain:** https://sanshabeautylounge.com/ (apex canonical).
   Does NOT resolve yet — registration/DNS pending (G6).
-- **Brand:** "SanSha A Beauty Lounge" (Google listing name).
+- **Brand:** "SanSha Beauty Lounge" (Google listing name).
 - **Address:** Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad,
   Peshawar 25124, Pakistan. Walk-in salon — clients come to the salon;
   NO home service. NAP matches the Google profile exactly.
@@ -272,10 +272,10 @@ Review-schema byte-match, 17-page sitemap); mobile-check GREEN at
   waxing / facials / visiting the salon) — the 12 verbatim Google
   reviews are UNCHANGED, word for word, only grouped under
   headings. Title/meta IMPROVED (audit P12): old title "Customer
-  Reviews | SanSha A Beauty Lounge" (41 chars, no keyword/location)
-  → new "Beauty Salon Reviews in Peshawar | SanSha A Beauty Lounge"
+  Reviews | SanSha Beauty Lounge" (41 chars, no keyword/location)
+  → new "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge"
   (57 chars); old meta (145 chars) → new "Beauty salon reviews in
-  Peshawar — SanSha A Beauty Lounge, 3.9 stars on Google from 92
+  Peshawar — SanSha Beauty Lounge, 3.9 stars on Google from 92
   reviews. Read what our clients in Hayatabad wrote, word for
   word." (152 chars). "Reviews at a glance" Quick Facts box; honest
   framing added (the 3.9★ is the average of all 92 — older reviews

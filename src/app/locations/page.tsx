@@ -17,14 +17,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Areas We Serve in Peshawar | SanSha A Beauty Lounge",
+  title: "Areas We Serve in Peshawar | SanSha Beauty Lounge",
   description:
-    "SanSha A Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
+    "SanSha Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
   alternates: { canonical: `${SITE.url}/locations/` },
   openGraph: {
-    title: "Areas We Serve in Peshawar | SanSha A Beauty Lounge",
+    title: "Areas We Serve in Peshawar | SanSha Beauty Lounge",
     description:
-      "SanSha A Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
+      "SanSha Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
     url: `${SITE.url}/locations/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Areas We Serve in Peshawar | SanSha A Beauty Lounge",
+    title: "Areas We Serve in Peshawar | SanSha Beauty Lounge",
     description:
-      "SanSha A Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
+      "SanSha Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — find your area, see how to reach the salon, and book by call or WhatsApp.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -93,9 +93,9 @@ const ONE_LINERS: Record<string, string> = {
 
 const FAQS: Faq[] = [
   {
-    question: "Where is SanSha A Beauty Lounge?",
+    question: "Where is SanSha Beauty Lounge?",
     answer:
-      "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — that is where SanSha A Beauty Lounge is. Clients come from all 20 areas listed on this page — every phase of Hayatabad, and the areas around it. Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book.",
+      "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — that is where SanSha Beauty Lounge is. Clients come from all 20 areas listed on this page — every phase of Hayatabad, and the areas around it. Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book.",
   },
   {
     question: "Can I just walk in?",
@@ -122,7 +122,7 @@ export default function LocationsHubPage() {
         <p className="lux-eyebrow-on-dark mt-4">Peshawar · 20 areas</p>
         <h1 className="lux-h1 mt-3">Areas we serve in Peshawar</h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-          SanSha A Beauty Lounge sits in Phase 2, Hayatabad — and clients
+          SanSha Beauty Lounge sits in Phase 2, Hayatabad — and clients
           come to it from 20 areas across Peshawar. Find your area below,
           see how to reach the salon, and walk in or book by call or
           WhatsApp.
@@ -203,7 +203,7 @@ export default function LocationsHubPage() {
         data={serviceJsonLd({
           name: "Beauty salon serving 20 areas in Peshawar",
           description:
-            "SanSha A Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — hair, facials, makeup, waxing, nails and laser.",
+            "SanSha Beauty Lounge in Phase 2, Hayatabad, serves 20 areas across Peshawar — hair, facials, makeup, waxing, nails and laser.",
           url: `${SITE.url}/locations/`,
         })}
       />

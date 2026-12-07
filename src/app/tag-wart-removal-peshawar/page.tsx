@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Tag & Wart Removal in Peshawar | SanSha A Beauty Lounge",
+  title: "Tag & Wart Removal in Peshawar | SanSha Beauty Lounge",
   description:
     "Tag and wart removal in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
   alternates: { canonical: `${SITE.url}/tag-wart-removal-peshawar/` },
   openGraph: {
-    title: "Tag & Wart Removal in Peshawar | SanSha A Beauty Lounge",
+    title: "Tag & Wart Removal in Peshawar | SanSha Beauty Lounge",
     description:
       "Tag and wart removal in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
     url: `${SITE.url}/tag-wart-removal-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tag & Wart Removal in Peshawar | SanSha A Beauty Lounge",
+    title: "Tag & Wart Removal in Peshawar | SanSha Beauty Lounge",
     description:
       "Tag and wart removal in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -102,7 +102,7 @@ export default function TagWartRemovalPage() {
           Salon
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-          Tag and wart removal at SanSha A Beauty Lounge in Phase 2,
+          Tag and wart removal at SanSha Beauty Lounge in Phase 2,
           Hayatabad, takes off small tags and warts at the salon — a
           quick visit, done with a small device. Walk in any time, or
           message 0313 9333377 on WhatsApp or call 091-5839119 and ask for a slot.

@@ -116,7 +116,7 @@ export default function Header() {
           scrolled ? "py-2" : "py-3"
         }`}
       >
-        <Link href="/" onClick={handleNavClick("/")} className="flex min-h-11 items-center gap-2.5" aria-label="SanSha A Beauty Lounge — home">
+        <Link href="/" onClick={handleNavClick("/")} className="flex min-h-11 items-center gap-2.5" aria-label="SanSha Beauty Lounge — home">
           {/* Dark logo variant (supplied, black background) on the dark header.
               96px at the top (was 40px, then 56px, then 80px) — the owner
               asked a third time for a bigger logo; it shrinks to 64px only
@@ -126,7 +126,7 @@ export default function Header() {
               retina. */}
           <img
             src="/images/logo-dark.jpg"
-            alt="SanSha A Beauty Lounge logo"
+            alt="SanSha Beauty Lounge logo"
             width={96}
             height={96}
             className={`shrink-0 rounded-lg object-cover transition-all duration-300 ${
@@ -134,7 +134,7 @@ export default function Header() {
             }`}
           />
           <span className="leading-tight">
-            <span className="block text-base font-bold sm:text-lg">SanSha A Beauty Lounge</span>
+            <span className="block text-base font-bold sm:text-lg">SanSha Beauty Lounge</span>
             <span className="block text-xs font-medium text-amber-200 sm:text-sm">Hayatabad, Peshawar · Walk-in salon</span>
           </span>
         </Link>

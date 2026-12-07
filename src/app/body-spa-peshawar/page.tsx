@@ -19,12 +19,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Body Spa in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Body Spa in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
     "Body spa in Hayatabad, Peshawar — a body scrub and massage for soft, refreshed skin. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
   alternates: { canonical: `${SITE.url}/body-spa-peshawar/` },
   openGraph: {
-    title: "Body Spa in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Body Spa in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Body spa in Hayatabad, Peshawar — a body scrub and massage for soft, refreshed skin. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     url: `${SITE.url}/body-spa-peshawar/`,
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Body Spa in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Body Spa in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Body spa in Hayatabad, Peshawar — a body scrub and massage for soft, refreshed skin. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -103,7 +103,7 @@ export default function BodySpaPage() {
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
             Rough, dry skin all over the body deserves more than a
-            face cream — a body spa at SanSha A Beauty Lounge,
+            face cream — a body spa at SanSha Beauty Lounge,
             Phase 2 Hayatabad, pairs a full-body scrub with a
             massage. Call 091-5839119 or WhatsApp 0313 9333377 and
             book a session.

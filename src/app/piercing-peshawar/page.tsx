@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Ear Piercing in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Ear Piercing in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
     "Ear piercing in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
   alternates: { canonical: `${SITE.url}/piercing-peshawar/` },
   openGraph: {
-    title: "Ear Piercing in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Ear Piercing in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Ear piercing in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
     url: `${SITE.url}/piercing-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ear Piercing in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Ear Piercing in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
       "Ear piercing in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -101,7 +101,7 @@ export default function PiercingPage() {
           Ear Piercing in Hayatabad, Peshawar — Done at the Salon
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-          Ear piercing at SanSha A Beauty Lounge in Phase 2, Hayatabad,
+          Ear piercing at SanSha Beauty Lounge in Phase 2, Hayatabad,
           is done at the salon — a quick visit, and you leave with
           your new piercing. Walk in any time — or ring the salon on 091-5839119 or message 0313 9333377 on WhatsApp to ask for a slot.
         </p>

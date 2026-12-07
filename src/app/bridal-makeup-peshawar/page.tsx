@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Bridal Makeup in Peshawar | SanSha A Beauty Lounge",
+  title: "Bridal Makeup in Hayatabad, Peshawar | SanSha Beauty Lounge",
   description:
     "Bridal makeup in Peshawar for barat, walima, nikah and mehndi — with hairdo, dupatta setting and trial on request. Call 091-5839119 or WhatsApp.",
   alternates: { canonical: `${SITE.url}/bridal-makeup-peshawar/` },
   openGraph: {
-    title: "Bridal Makeup in Peshawar | SanSha A Beauty Lounge",
+    title: "Bridal Makeup in Hayatabad, Peshawar | SanSha Beauty Lounge",
     description:
       "Bridal makeup in Peshawar for barat, walima, nikah and mehndi — with hairdo, dupatta setting and trial on request. Call 091-5839119 or WhatsApp.",
     url: `${SITE.url}/bridal-makeup-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bridal Makeup in Peshawar | SanSha A Beauty Lounge",
+    title: "Bridal Makeup in Hayatabad, Peshawar | SanSha Beauty Lounge",
     description:
       "Bridal makeup in Peshawar for barat, walima, nikah and mehndi — with hairdo, dupatta setting and trial on request. Call 091-5839119 or WhatsApp.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -108,7 +108,7 @@ export default function BridalMakeupPage() {
             Bridal Makeup in Peshawar — Barat, Walima, Nikah &amp; Mehndi
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Bridal makeup with a hairdo for every function of your wedding — barat, walima, nikah, mehndi and engagement — at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar. Send your event date on WhatsApp at 0313 9333377, or call 091-5839119, and the salon will confirm your slot and your package.
+            Bridal makeup with a hairdo for every function of your wedding — barat, walima, nikah, mehndi and engagement — at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar. Send your event date on WhatsApp at 0313 9333377, or call 091-5839119, and the salon will confirm your slot and your package.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

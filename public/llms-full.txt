@@ -1,8 +1,8 @@
-# SanSha A Beauty Lounge — full site summary
+# SanSha Beauty Lounge — full site summary
 
 ## Business facts
 
-- Business: SanSha A Beauty Lounge
+- Business: SanSha Beauty Lounge
 - Website: https://sanshabeautylounge.com/ (apex canonical)
 - Tagline: "Your Beauty, Your Canvas"
 - Phone (call): 091-5839119 (+92 91 5839119, landline) — WhatsApp: +92 313 9333377

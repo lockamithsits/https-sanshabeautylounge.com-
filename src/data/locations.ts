@@ -110,16 +110,16 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad",
     name: "Hayatabad, Peshawar",
     shortName: "Hayatabad",
-    title: "Beauty Salon for Hayatabad | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad, Peshawar",
     eyebrow: "Hayatabad · Peshawar",
     heroText:
-      "SanSha A Beauty Lounge serves clients from every phase of Hayatabad — hair, facials, makeup and more, all at the salon in Phase 2, at Deans Hights. Walk in from Hayatabad, or call or WhatsApp to book.",
+      "SanSha Beauty Lounge serves clients from every phase of Hayatabad — hair, facials, makeup and more, all at the salon in Phase 2, at Deans Hights. Walk in from Hayatabad, or call or WhatsApp to book.",
     aboutHeading: "About Hayatabad",
     about: [
-      "Hayatabad is Peshawar's largest planned residential township, laid out in seven phases along Jamrud Road on the western side of the city. It is home to families, schools, hospitals and markets — and to SanSha A Beauty Lounge, which sits in Phase 2, at Deans Hights, Block A. People come to the salon from every phase of the township — for regular care, and before weddings and Eid.",
+      "Hayatabad is Peshawar's largest planned residential township, laid out in seven phases along Jamrud Road on the western side of the city. It is home to families, schools, hospitals and markets — and to SanSha Beauty Lounge, which sits in Phase 2, at Deans Hights, Block A. People come to the salon from every phase of the township — for regular care, and before weddings and Eid.",
       "Booking from any phase works the same way: call 091-5839119 or WhatsApp 0313 9333377, say what you want and when you can come, and the salon will set your slot and confirm the price before your appointment. Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from every phase of Hayatabad.",
     ],
     routeHeading: "How to reach the salon from Hayatabad",
@@ -186,13 +186,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-1",
     name: "Hayatabad Phase 1",
     shortName: "Phase 1",
-    title: "Beauty Salon for Hayatabad Phase 1 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 1 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 1 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 1 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 1",
     eyebrow: "Phase 1 · Hayatabad · Peshawar",
     heroText:
-      "Phase 1 sits next to Phase 2, so SanSha A Beauty Lounge is the next phase along — hair, facials, waxing and more at Deans Hights, Block A. Walk in from Phase 1, or call or WhatsApp to book.",
+      "Phase 1 sits next to Phase 2, so SanSha Beauty Lounge is the next phase along — hair, facials, waxing and more at Deans Hights, Block A. Walk in from Phase 1, or call or WhatsApp to book.",
     aboutHeading: "About Hayatabad Phase 1",
     about: [
       "Phase 1 is the first phase of Hayatabad, on the city side of the township, next to Phase 2. It is a residential phase of family homes, close to the markets and schools of the township — and the salon in Phase 2 is the next phase along, so Phase 1 clients visit for regular care, and before weddings and Eid.",
@@ -204,7 +204,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, Phase 2 — next along from Phase 1.",
+        text: "SanSha Beauty Lounge, Phase 2 — next along from Phase 1.",
       },
       {
         label: "Address",
@@ -262,16 +262,16 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-2",
     name: "Hayatabad Phase 2",
     shortName: "Phase 2",
-    title: "Beauty Salon for Hayatabad Phase 2 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 2 | SanSha Beauty Lounge",
     description:
-      "Beauty salon in Hayatabad Phase 2 — SanSha A Beauty Lounge at Deans Hights, Block A. Hair, facials, makeup, waxing and laser. Call 091-5839119.",
+      "Beauty salon in Hayatabad Phase 2 — SanSha Beauty Lounge at Deans Hights, Block A. Hair, facials, makeup, waxing and laser. Call 091-5839119.",
     h1: "Beauty salon in Hayatabad Phase 2",
     eyebrow: "Phase 2 · Hayatabad · Peshawar — our salon",
     heroText:
-      "SanSha A Beauty Lounge is in Phase 2 itself — Shop No. 4, Block A, Deans Hights. Hair, facials, nails and more, right here in your phase. Walk in from Phase 2, or call or WhatsApp to book.",
+      "SanSha Beauty Lounge is in Phase 2 itself — Shop No. 4, Block A, Deans Hights. Hair, facials, nails and more, right here in your phase. Walk in from Phase 2, or call or WhatsApp to book.",
     aboutHeading: "About Hayatabad Phase 2",
     about: [
-      "Phase 2 is the phase the salon calls home. SanSha A Beauty Lounge sits at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad — in the middle of the township, between Phase 1 and Phase 3. Clients from Phase 2 walk in for regular care, and clients from every other phase come here too.",
+      "Phase 2 is the phase the salon calls home. SanSha Beauty Lounge sits at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad — in the middle of the township, between Phase 1 and Phase 3. Clients from Phase 2 walk in for regular care, and clients from every other phase come here too.",
       "You are already in the salon's phase, so booking is simple: walk in, or call 091-5839119 or WhatsApp 0313 9333377. Tell the salon what you want and when you would like to come, and it will confirm your time and the price before your appointment. Open daily 11:00 am – 7:30 pm, 7 days a week, right here in Phase 2.",
     ],
     routeHeading: "How to find the salon in Phase 2",
@@ -280,7 +280,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "This is the salon's phase",
-        text: "SanSha A Beauty Lounge is in Phase 2 — Shop No. 4, Block A, Deans Hights.",
+        text: "SanSha Beauty Lounge is in Phase 2 — Shop No. 4, Block A, Deans Hights.",
       },
       {
         label: "Full address",
@@ -338,13 +338,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-3",
     name: "Hayatabad Phase 3",
     shortName: "Phase 3",
-    title: "Beauty Salon for Hayatabad Phase 3 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 3 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 3 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 3 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 3",
     eyebrow: "Phase 3 · Hayatabad · Peshawar",
     heroText:
-      "Phase 3 sits next to Phase 2, where SanSha A Beauty Lounge is — hair, facials, laser and more at Deans Hights, Block A. Walk in from Phase 3, or call or WhatsApp to book.",
+      "Phase 3 sits next to Phase 2, where SanSha Beauty Lounge is — hair, facials, laser and more at Deans Hights, Block A. Walk in from Phase 3, or call or WhatsApp to book.",
     aboutHeading: "About Hayatabad Phase 3",
     about: [
       "Phase 3 is one of the seven phases of Hayatabad, next to Phase 2 on the far side from the city. It is a residential phase of family homes, and the salon in Phase 2 is the next phase along — so Phase 3 clients come here for regular care, and before weddings and Eid.",
@@ -356,7 +356,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, Phase 2 — next along from Phase 3.",
+        text: "SanSha Beauty Lounge, Phase 2 — next along from Phase 3.",
       },
       {
         label: "Address",
@@ -414,9 +414,9 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-4",
     name: "Hayatabad Phase 4",
     shortName: "Phase 4",
-    title: "Beauty Salon for Hayatabad Phase 4 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 4 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 4 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 4 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 4",
     eyebrow: "Phase 4 · Hayatabad · Peshawar",
     heroText:
@@ -490,9 +490,9 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-5",
     name: "Hayatabad Phase 5",
     shortName: "Phase 5",
-    title: "Beauty Salon for Hayatabad Phase 5 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 5 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 5 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 5 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 5",
     eyebrow: "Phase 5 · Hayatabad · Peshawar",
     heroText:
@@ -508,7 +508,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2 — reached from Phase 5 along the township's main roads.",
+        text: "SanSha Beauty Lounge, in Phase 2 — reached from Phase 5 along the township's main roads.",
       },
       {
         label: "Address",
@@ -566,9 +566,9 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-6",
     name: "Hayatabad Phase 6",
     shortName: "Phase 6",
-    title: "Beauty Salon for Hayatabad Phase 6 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 6 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 6 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 6 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 6",
     eyebrow: "Phase 6 · Hayatabad · Peshawar",
     heroText:
@@ -642,9 +642,9 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-7",
     name: "Hayatabad Phase 7",
     shortName: "Phase 7",
-    title: "Beauty Salon for Hayatabad Phase 7 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 7 | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Hayatabad Phase 7 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Hayatabad Phase 7 clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 7",
     eyebrow: "Phase 7 · Hayatabad · Peshawar",
     heroText:
@@ -660,7 +660,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2 — reached from Phase 7 along the township's main roads.",
+        text: "SanSha Beauty Lounge, in Phase 2 — reached from Phase 7 along the township's main roads.",
       },
       {
         label: "Address",
@@ -718,13 +718,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "karkhano-market",
     name: "Karkhano Market",
     shortName: "Karkhano Market",
-    title: "Beauty Salon near Karkhano Market | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Karkhano Market | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Karkhano Market clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Karkhano Market clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Karkhano Market",
     eyebrow: "Karkhano Market · Hayatabad · Peshawar",
     heroText:
-      "Karkhano Market is Peshawar's big wholesale market, on Jamrud Road at the western edge of Hayatabad — and SanSha A Beauty Lounge is just inside the township, in Phase 2, at Deans Hights. Walk in from Karkhano Market, or call or WhatsApp to book.",
+      "Karkhano Market is Peshawar's big wholesale market, on Jamrud Road at the western edge of Hayatabad — and SanSha Beauty Lounge is just inside the township, in Phase 2, at Deans Hights. Walk in from Karkhano Market, or call or WhatsApp to book.",
     aboutHeading: "About Karkhano Market",
     about: [
       "Karkhano Market is one of Peshawar's biggest wholesale markets, on Jamrud Road at the western edge of Hayatabad. Traders and shoppers come here from across the city and the tribal districts for cloth, electronics and household goods — and many of them come to the salon in Phase 2 with their families, for hair, facials and makeup.",
@@ -794,13 +794,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "jamrud-road",
     name: "Jamrud Road",
     shortName: "Jamrud Road",
-    title: "Beauty Salon on Jamrud Road | SanSha A Beauty Lounge",
+    title: "Beauty Salon on Jamrud Road | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Jamrud Road clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Jamrud Road clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon on Jamrud Road",
     eyebrow: "Jamrud Road · Peshawar",
     heroText:
-      "Jamrud Road is the main road from Peshawar to the Khyber Pass — it runs past Hayatabad, University Town and Tehkal. SanSha A Beauty Lounge is in Phase 2, Hayatabad, reached from Jamrud Road. Walk in from Jamrud Road, or call or WhatsApp to book.",
+      "Jamrud Road is the main road from Peshawar to the Khyber Pass — it runs past Hayatabad, University Town and Tehkal. SanSha Beauty Lounge is in Phase 2, Hayatabad, reached from Jamrud Road. Walk in from Jamrud Road, or call or WhatsApp to book.",
     aboutHeading: "About Jamrud Road",
     about: [
       "Jamrud Road is one of Peshawar's main roads, running west from the city to the Khyber Pass, past University Town, Tehkal and Hayatabad. Homes, shops, colleges and hospitals line it — and the salon sits in Phase 2, Hayatabad, just off the road. Clients from all along Jamrud Road come here for regular care, and before weddings and Eid.",
@@ -812,7 +812,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2, Hayatabad — reached from Jamrud Road.",
+        text: "SanSha Beauty Lounge, in Phase 2, Hayatabad — reached from Jamrud Road.",
       },
       {
         label: "Address",
@@ -870,13 +870,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "regi-model-town",
     name: "Regi Model Town",
     shortName: "Regi Model Town",
-    title: "Beauty Salon near Regi Model Town | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Regi Model Town | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Regi Model Town clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Regi Model Town clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Regi Model Town",
     eyebrow: "Regi Model Town · Peshawar",
     heroText:
-      "Regi Model Town is a housing scheme on the northern side of Peshawar, off Warsak Road — and SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its clients for hair, waxing, laser and more. Walk in from Regi Model Town, or call or WhatsApp to book.",
+      "Regi Model Town is a housing scheme on the northern side of Peshawar, off Warsak Road — and SanSha Beauty Lounge in Phase 2, Hayatabad, serves its clients for hair, waxing, laser and more. Walk in from Regi Model Town, or call or WhatsApp to book.",
     aboutHeading: "About Regi Model Town",
     about: [
       "Regi Model Town is a planned housing scheme on the northern side of Peshawar, off Warsak Road, next to Regi Lalma. It is a residential area of family homes, and its clients come to the salon in Phase 2, Hayatabad, for regular care and before weddings and Eid, booking together as a family.",
@@ -946,13 +946,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "regi-lalma",
     name: "Regi Lalma",
     shortName: "Regi Lalma",
-    title: "Beauty Salon near Regi Lalma | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Regi Lalma | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Regi Lalma clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Regi Lalma clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Regi Lalma",
     eyebrow: "Regi Lalma · Peshawar",
     heroText:
-      "Regi Lalma is the residential area next to Regi Model Town, on the northern side of Peshawar — and SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its clients for hair, nails, laser and more. Walk in from Regi Lalma, or call or WhatsApp to book.",
+      "Regi Lalma is the residential area next to Regi Model Town, on the northern side of Peshawar — and SanSha Beauty Lounge in Phase 2, Hayatabad, serves its clients for hair, nails, laser and more. Walk in from Regi Lalma, or call or WhatsApp to book.",
     aboutHeading: "About Regi Lalma",
     about: [
       "Regi Lalma is a residential area on the northern side of Peshawar, next to Regi Model Town and off Warsak Road. It is a quiet area of family homes, and its clients book at the salon in Phase 2, Hayatabad, for regular care, and for weddings and Eid, with the whole family booking together.",
@@ -964,7 +964,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2, Hayatabad — reached from Regi Lalma via Warsak Road and the city roads.",
+        text: "SanSha Beauty Lounge, in Phase 2, Hayatabad — reached from Regi Lalma via Warsak Road and the city roads.",
       },
       {
         label: "Address",
@@ -1022,13 +1022,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "university-town",
     name: "University Town",
     shortName: "University Town",
-    title: "Beauty Salon near University Town | SanSha A Beauty Lounge",
+    title: "Beauty Salon near University Town | SanSha Beauty Lounge",
     description:
-      "Beauty salon for University Town clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for University Town clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near University Town",
     eyebrow: "University Town · Peshawar",
     heroText:
-      "University Town is the area around the University of Peshawar, on Jamrud Road east of Hayatabad — home to the university, colleges and student hostels. SanSha A Beauty Lounge in Phase 2 serves its students and families. Walk in from University Town, or call or WhatsApp to book.",
+      "University Town is the area around the University of Peshawar, on Jamrud Road east of Hayatabad — home to the university, colleges and student hostels. SanSha Beauty Lounge in Phase 2 serves its students and families. Walk in from University Town, or call or WhatsApp to book.",
     aboutHeading: "About University Town",
     about: [
       "University Town is the area around the University of Peshawar, on Jamrud Road east of Hayatabad. It is home to the university, its colleges and departments, student hostels and family homes — and many students and staff come to the salon in Phase 2 for haircuts, facials and makeup, before functions and Eid.",
@@ -1098,13 +1098,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "tehkal",
     name: "Tehkal",
     shortName: "Tehkal",
-    title: "Beauty Salon near Tehkal, Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Tehkal, Peshawar | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Tehkal, Peshawar clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Tehkal, Peshawar clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Tehkal",
     eyebrow: "Tehkal · Peshawar",
     heroText:
-      "Tehkal is a residential area on Jamrud Road, between the city and Hayatabad, next to University Town — and SanSha A Beauty Lounge in Phase 2 serves its families for facials, makeup, waxing and more. Walk in from Tehkal, or call or WhatsApp to book.",
+      "Tehkal is a residential area on Jamrud Road, between the city and Hayatabad, next to University Town — and SanSha Beauty Lounge in Phase 2 serves its families for facials, makeup, waxing and more. Walk in from Tehkal, or call or WhatsApp to book.",
     aboutHeading: "About Tehkal",
     about: [
       "Tehkal is a residential area on Jamrud Road, between the city and Hayatabad, next to University Town. It is a settled area of family homes, and its clients book at the salon in Phase 2 for regular care and before weddings and Eid, often with the whole family.",
@@ -1116,7 +1116,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2, Hayatabad — the next area along Jamrud Road from Tehkal.",
+        text: "SanSha Beauty Lounge, in Phase 2, Hayatabad — the next area along Jamrud Road from Tehkal.",
       },
       {
         label: "Address",
@@ -1174,13 +1174,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "board-bazar",
     name: "Board Bazar",
     shortName: "Board Bazar",
-    title: "Beauty Salon near Board Bazar | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Board Bazar | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Board Bazar clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Board Bazar clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Board Bazar",
     eyebrow: "Board Bazar · Peshawar",
     heroText:
-      "Board Bazar is the wholesale market area around the Board offices, on Jamrud Road — and SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its traders, shoppers and families for facials, makeup, nails and more. Walk in from Board Bazar, or call or WhatsApp to book.",
+      "Board Bazar is the wholesale market area around the Board offices, on Jamrud Road — and SanSha Beauty Lounge in Phase 2, Hayatabad, serves its traders, shoppers and families for facials, makeup, nails and more. Walk in from Board Bazar, or call or WhatsApp to book.",
     aboutHeading: "About Board Bazar",
     about: [
       "Board Bazar is the wholesale market area around the offices of the Board of Intermediate and Secondary Education, on Jamrud Road. Traders and shoppers come here from across the city for cloth and household goods — and many of them, and their families, come to the salon in Phase 2 for hair, facials and makeup.",
@@ -1250,13 +1250,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "dha-peshawar",
     name: "DHA Peshawar",
     shortName: "DHA Peshawar",
-    title: "Beauty Salon near DHA Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon near DHA Peshawar | SanSha Beauty Lounge",
     description:
-      "Beauty salon for DHA Peshawar clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for DHA Peshawar clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near DHA Peshawar",
     eyebrow: "DHA Peshawar · Peshawar",
     heroText:
-      "DHA Peshawar is the Defence Housing Authority scheme on the southern side of the city — and SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, makeup, laser and more. Walk in from DHA Peshawar, or call or WhatsApp to book.",
+      "DHA Peshawar is the Defence Housing Authority scheme on the southern side of the city — and SanSha Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, makeup, laser and more. Walk in from DHA Peshawar, or call or WhatsApp to book.",
     aboutHeading: "About DHA Peshawar",
     about: [
       "DHA Peshawar is the Defence Housing Authority housing scheme on the southern side of Peshawar. It is a planned residential area of family homes, and its clients come to Phase 2, Hayatabad, for regular care and before weddings and Eid, the whole family booking together.",
@@ -1268,7 +1268,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2, Hayatabad — reached from DHA Peshawar through the city roads.",
+        text: "SanSha Beauty Lounge, in Phase 2, Hayatabad — reached from DHA Peshawar through the city roads.",
       },
       {
         label: "Address",
@@ -1326,13 +1326,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "peshawar-cantt",
     name: "Peshawar Cantt",
     shortName: "Peshawar Cantt",
-    title: "Beauty Salon near Peshawar Cantt | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Peshawar Cantt | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Peshawar Cantt clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Peshawar Cantt clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Peshawar Cantt",
     eyebrow: "Peshawar Cantt · Peshawar",
     heroText:
-      "Peshawar Cantt is the cantonment area on the eastern side of the city, around Saddar — the city's main commercial area. SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, waxing, nails and more. Walk in from Peshawar Cantt, or call or WhatsApp to book.",
+      "Peshawar Cantt is the cantonment area on the eastern side of the city, around Saddar — the city's main commercial area. SanSha Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, waxing, nails and more. Walk in from Peshawar Cantt, or call or WhatsApp to book.",
     aboutHeading: "About Peshawar Cantt",
     about: [
       "Peshawar Cantt is the cantonment area on the eastern side of Peshawar, around Saddar — the city's main commercial area, with its busiest shopping streets. Families from the Cantt visit the salon in Phase 2, Hayatabad, for regular care and before weddings and Eid, often the whole family together.",
@@ -1402,13 +1402,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "gulbahar",
     name: "Gulbahar",
     shortName: "Gulbahar",
-    title: "Beauty Salon near Gulbahar | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Gulbahar | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Gulbahar clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Gulbahar clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Gulbahar",
     eyebrow: "Gulbahar · Peshawar",
     heroText:
-      "Gulbahar is one of the older residential areas of Peshawar, on the northern side of the city centre — and SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, waxing, laser and more. Walk in from Gulbahar, or call or WhatsApp to book.",
+      "Gulbahar is one of the older residential areas of Peshawar, on the northern side of the city centre — and SanSha Beauty Lounge in Phase 2, Hayatabad, serves its families for facials, waxing, laser and more. Walk in from Gulbahar, or call or WhatsApp to book.",
     aboutHeading: "About Gulbahar",
     about: [
       "Gulbahar is one of the older residential areas of Peshawar, on the northern side of the city centre, close to the old city. It is a settled area of family homes, and its clients travel to the salon in Phase 2, Hayatabad, for regular care, and for weddings and Eid, booking as a family.",
@@ -1420,7 +1420,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, in Phase 2, Hayatabad — reached from Gulbahar through the city to Jamrud Road.",
+        text: "SanSha Beauty Lounge, in Phase 2, Hayatabad — reached from Gulbahar through the city to Jamrud Road.",
       },
       {
         label: "Address",
@@ -1478,13 +1478,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "saddar",
     name: "Saddar",
     shortName: "Saddar",
-    title: "Beauty Salon near Saddar, Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Saddar, Peshawar | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Saddar, Peshawar clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Saddar, Peshawar clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Saddar",
     eyebrow: "Saddar · Peshawar Cantt · Peshawar",
     heroText:
-      "Saddar is Peshawar's main commercial area, in the Cantt — the city's busiest shopping streets. SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its shoppers and families for facials, nails, laser and more. Walk in from Saddar, or call or WhatsApp to book.",
+      "Saddar is Peshawar's main commercial area, in the Cantt — the city's busiest shopping streets. SanSha Beauty Lounge in Phase 2, Hayatabad, serves its shoppers and families for facials, nails, laser and more. Walk in from Saddar, or call or WhatsApp to book.",
     aboutHeading: "About Saddar",
     about: [
       "Saddar is Peshawar's main commercial area, in the Cantt — the city's busiest shopping streets, lined with shops, eateries and markets. Shoppers come here from across the city, and many of them, and their families, come to the salon in Phase 2, Hayatabad, for hair, facials and makeup.",
@@ -1554,13 +1554,13 @@ export const LOCATIONS: LocationData[] = [
     slug: "warsak-road",
     name: "Warsak Road",
     shortName: "Warsak Road",
-    title: "Beauty Salon near Warsak Road | SanSha A Beauty Lounge",
+    title: "Beauty Salon near Warsak Road | SanSha Beauty Lounge",
     description:
-      "Beauty salon for Warsak Road clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
+      "Beauty salon for Warsak Road clients — hair, facials, makeup, waxing and laser at SanSha Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon near Warsak Road",
     eyebrow: "Warsak Road · Peshawar",
     heroText:
-      "Warsak Road runs from Peshawar north-west towards Warsak Dam — it passes Regi and the northern areas of the city. SanSha A Beauty Lounge in Phase 2, Hayatabad, serves its families for makeup, waxing, nails and more. Walk in from Warsak Road, or call or WhatsApp to book.",
+      "Warsak Road runs from Peshawar north-west towards Warsak Dam — it passes Regi and the northern areas of the city. SanSha Beauty Lounge in Phase 2, Hayatabad, serves its families for makeup, waxing, nails and more. Walk in from Warsak Road, or call or WhatsApp to book.",
     aboutHeading: "About Warsak Road",
     about: [
       "Warsak Road runs from Peshawar north-west towards Warsak Dam, passing Regi Model Town, Regi Lalma and the northern areas of the city. Homes and small markets line it — and its families come to the salon in Phase 2, Hayatabad, for regular care, and ahead of weddings and Eid.",
@@ -1572,7 +1572,7 @@ export const LOCATIONS: LocationData[] = [
     quickFacts: [
       {
         label: "The salon",
-        text: "SanSha A Beauty Lounge, Phase 2, Hayatabad — reached from Warsak Road via the city roads.",
+        text: "SanSha Beauty Lounge, Phase 2, Hayatabad — reached from Warsak Road via the city roads.",
       },
       {
         label: "Address",

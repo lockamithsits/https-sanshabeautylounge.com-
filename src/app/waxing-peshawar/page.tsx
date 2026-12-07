@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Waxing & Threading Peshawar | SanSha A Beauty Lounge",
+  title: "Waxing & Threading Peshawar | SanSha Beauty Lounge",
   description:
     "Waxing and threading in Hayatabad, Peshawar — arms, legs, face and underarms with gentle care. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
   alternates: { canonical: `${SITE.url}/waxing-peshawar/` },
   openGraph: {
-    title: "Waxing & Threading Peshawar | SanSha A Beauty Lounge",
+    title: "Waxing & Threading Peshawar | SanSha Beauty Lounge",
     description:
       "Waxing and threading in Hayatabad, Peshawar — arms, legs, face and underarms with gentle care. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
     url: `${SITE.url}/waxing-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Waxing & Threading Peshawar | SanSha A Beauty Lounge",
+    title: "Waxing & Threading Peshawar | SanSha Beauty Lounge",
     description:
       "Waxing and threading in Hayatabad, Peshawar — arms, legs, face and underarms with gentle care. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -108,7 +108,7 @@ export default function WaxingPage() {
             Underarms
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Waxing and threading with gentle care at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — arms, legs, face and underarms, plus eyebrow shaping. Call 091-5839119 or WhatsApp 0313 9333377 to book your visit. The salon will confirm your slot and today&apos;s price.
+            Waxing and threading with gentle care at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — arms, legs, face and underarms, plus eyebrow shaping. Call 091-5839119 or WhatsApp 0313 9333377 to book your visit. The salon will confirm your slot and today&apos;s price.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

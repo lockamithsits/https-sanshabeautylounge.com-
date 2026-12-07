@@ -7,7 +7,7 @@
  * change it here and it flows to every page, link and schema.
  *
  * Locked facts (owner-confirmed 2026-11-14): domain (apex canonical),
- * brand "SanSha A Beauty Lounge", address Shop No. 4, Block A,
+ * brand "SanSha Beauty Lounge", address Shop No. 4, Block A,
  * Deans Hights, Phase 2, Hayatabad, Peshawar 25124, call
  * 091-5839119, WhatsApp +92 313 9333377, CTA call + WhatsApp both.
  * Google rating 3.9★ / 92 reviews (visible text only — NO
@@ -29,9 +29,9 @@
  */
 export const SITE = {
   /** Display name used in the header logo and page titles. */
-  name: "SanSha A Beauty Lounge",
+  name: "SanSha Beauty Lounge",
   /** Confirmed brand name (owner, 2026-11-14 — Google listing name, G5 closed). */
-  fullName: "SanSha A Beauty Lounge",
+  fullName: "SanSha Beauty Lounge",
   tagline: "Your Beauty, Your Canvas",
   domain: "sanshabeautylounge.com",
   url: "https://sanshabeautylounge.com",

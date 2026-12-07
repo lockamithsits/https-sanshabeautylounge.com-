@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Lash Extensions in Peshawar | SanSha A Beauty Lounge",
+  title: "Lash Extensions in Peshawar | SanSha Beauty Lounge",
   description:
     "Lash extensions in Hayatabad, Peshawar — fuller-looking lashes applied at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
   alternates: { canonical: `${SITE.url}/lashes-peshawar/` },
   openGraph: {
-    title: "Lash Extensions in Peshawar | SanSha A Beauty Lounge",
+    title: "Lash Extensions in Peshawar | SanSha Beauty Lounge",
     description:
       "Lash extensions in Hayatabad, Peshawar — fuller-looking lashes applied at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     url: `${SITE.url}/lashes-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lash Extensions in Peshawar | SanSha A Beauty Lounge",
+    title: "Lash Extensions in Peshawar | SanSha Beauty Lounge",
     description:
       "Lash extensions in Hayatabad, Peshawar — fuller-looking lashes applied at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -102,7 +102,7 @@ export default function LashesPage() {
           Applied at the Salon
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-          Lash extensions at SanSha A Beauty Lounge in Phase 2,
+          Lash extensions at SanSha Beauty Lounge in Phase 2,
           Hayatabad, give you fuller-looking lashes without mascara —
           applied lash by lash at the salon. Walk in any time, or message 0313 9333377 on WhatsApp and ask for a slot today.
         </p>

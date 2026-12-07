@@ -1,5 +1,5 @@
 /**
- * QA script for SanSha A Beauty Lounge v1.
+ * QA script for SanSha Beauty Lounge v1.
  * Runs against the static export in out/ (not the source).
  *
  * Checks (each prints PASS/FAIL with counts):
@@ -170,28 +170,28 @@ if (briefTitles.length !== 11 || briefMetas.length !== 11) {
 
 // Titles: B1–B11 verbatim + contact/reviews/legal/gallery.
 const EXPECTED_TITLES: Record<string, string> = {
-  "/": "Beauty Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
-  "/bridal-makeup-peshawar/": "Bridal Makeup in Peshawar | SanSha A Beauty Lounge",
-  "/party-makeup-peshawar/": "Party Makeup in Hayatabad Peshawar | SanSha A Beauty Lounge",
-  "/hair-salon-peshawar/": "Hair Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
-  "/keratin-treatment-peshawar/": "Keratin Treatment in Peshawar | SanSha A Beauty Lounge",
-  "/hair-colour-peshawar/": "Hair Colour & Balayage Peshawar | SanSha A Beauty Lounge",
-  "/laser-hair-removal-peshawar/": "Laser Hair Removal Peshawar | SanSha A Beauty Lounge",
-  "/facial-peshawar/": "Facials in Hayatabad Peshawar | SanSha A Beauty Lounge",
-  "/waxing-peshawar/": "Waxing & Threading Peshawar | SanSha A Beauty Lounge",
-  "/mani-pedi-peshawar/": "Manicure & Pedicure Peshawar | SanSha A Beauty Lounge",
-  "/bridal-mehndi-peshawar/": "Bridal Mehndi in Peshawar | SanSha A Beauty Lounge",
-  "/lashes-peshawar/": "Lash Extensions in Peshawar | SanSha A Beauty Lounge",
-  "/tinting-peshawar/": "Eyebrow Tinting in Peshawar | SanSha A Beauty Lounge",
-  "/piercing-peshawar/": "Ear Piercing in Hayatabad Peshawar | SanSha A Beauty Lounge",
-  "/tag-wart-removal-peshawar/": "Tag & Wart Removal in Peshawar | SanSha A Beauty Lounge",
-  "/nails-peshawar/": "Acrylic & Gel Nails in Peshawar | SanSha A Beauty Lounge",
-  "/gallery/": "Salon Gallery | SanSha A Beauty Lounge, Hayatabad",
-  "/contact/": "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
-  "/reviews/": "Beauty Salon Reviews in Peshawar | SanSha A Beauty Lounge",
-  "/privacy-policy/": "Privacy Policy | SanSha A Beauty Lounge",
-  "/terms/": "Terms of Service | SanSha A Beauty Lounge",
-  "/cookies/": "Cookie Policy | SanSha A Beauty Lounge",
+  "/": "Beauty Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/bridal-makeup-peshawar/": "Bridal Makeup in Hayatabad, Peshawar | SanSha Beauty Lounge",
+  "/party-makeup-peshawar/": "Party Makeup in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/hair-salon-peshawar/": "Hair Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/keratin-treatment-peshawar/": "Keratin Treatment in Peshawar | SanSha Beauty Lounge",
+  "/hair-colour-peshawar/": "Hair Colour & Balayage Peshawar | SanSha Beauty Lounge",
+  "/laser-hair-removal-peshawar/": "Laser Hair Removal Peshawar | SanSha Beauty Lounge",
+  "/facial-peshawar/": "Facials in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/waxing-peshawar/": "Waxing & Threading Peshawar | SanSha Beauty Lounge",
+  "/mani-pedi-peshawar/": "Manicure & Pedicure Peshawar | SanSha Beauty Lounge",
+  "/bridal-mehndi-peshawar/": "Bridal Mehndi in Hayatabad, Peshawar | SanSha Beauty Lounge",
+  "/lashes-peshawar/": "Lash Extensions in Peshawar | SanSha Beauty Lounge",
+  "/tinting-peshawar/": "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
+  "/piercing-peshawar/": "Ear Piercing in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/tag-wart-removal-peshawar/": "Tag & Wart Removal in Peshawar | SanSha Beauty Lounge",
+  "/nails-peshawar/": "Acrylic & Gel Nails in Peshawar | SanSha Beauty Lounge",
+  "/gallery/": "Salon Gallery | SanSha Beauty Lounge, Hayatabad",
+  "/contact/": "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
+  "/reviews/": "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge",
+  "/privacy-policy/": "Privacy Policy | SanSha Beauty Lounge",
+  "/terms/": "Terms of Service | SanSha Beauty Lounge",
+  "/cookies/": "Cookie Policy | SanSha Beauty Lounge",
 };
 for (const [route, expected] of Object.entries(EXPECTED_TITLES)) {
   const html = htmlByPath.get(route);
@@ -245,32 +245,32 @@ for (const [route, expected] of Object.entries(EXPECTED_METAS)) {
 // Contact/reviews/legal/gallery metas: exact strings, length bounds.
 const EXPECTED_OTHER_METAS: Record<string, { text: string; min: number; max: number }> = {
   "/contact/": {
-    text: "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
+    text: "Contact SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     min: 130,
     max: 160,
   },
   "/reviews/": {
-    text: "Beauty salon reviews in Peshawar — SanSha A Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
+    text: "Beauty salon reviews in Peshawar — SanSha Beauty Lounge, 3.9 stars on Google from 92 reviews. Read what our clients in Hayatabad wrote, word for word.",
     min: 140,
     max: 160,
   },
   "/gallery/": {
-    text: "See inside SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
+    text: "See inside SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
     min: 140,
     max: 155,
   },
   "/privacy-policy/": {
-    text: "Privacy policy for SanSha A Beauty Lounge. What data this website collects, why, and how to contact us about your data.",
+    text: "Privacy policy for SanSha Beauty Lounge. What data this website collects, why, and how to contact us about your data.",
     min: 0,
     max: 155,
   },
   "/terms/": {
-    text: "Terms of service for SanSha A Beauty Lounge. How bookings, prices and visits to the salon work.",
+    text: "Terms of service for SanSha Beauty Lounge. How bookings, prices and visits to the salon work.",
     min: 0,
     max: 155,
   },
   "/cookies/": {
-    text: "Cookie policy for SanSha A Beauty Lounge. What cookies this website uses, why, and how to control them in your browser.",
+    text: "Cookie policy for SanSha Beauty Lounge. What cookies this website uses, why, and how to control them in your browser.",
     min: 0,
     max: 155,
   },

@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Bridal Mehndi in Peshawar | SanSha A Beauty Lounge",
+  title: "Bridal Mehndi in Hayatabad, Peshawar | SanSha Beauty Lounge",
   description:
     "Bridal mehndi application in Peshawar — henna for brides and guests, booked with your bridal makeup. Call 091-5839119 or WhatsApp 0313 9333377.",
   alternates: { canonical: `${SITE.url}/bridal-mehndi-peshawar/` },
   openGraph: {
-    title: "Bridal Mehndi in Peshawar | SanSha A Beauty Lounge",
+    title: "Bridal Mehndi in Hayatabad, Peshawar | SanSha Beauty Lounge",
     description:
       "Bridal mehndi application in Peshawar — henna for brides and guests, booked with your bridal makeup. Call 091-5839119 or WhatsApp 0313 9333377.",
     url: `${SITE.url}/bridal-mehndi-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bridal Mehndi in Peshawar | SanSha A Beauty Lounge",
+    title: "Bridal Mehndi in Hayatabad, Peshawar | SanSha Beauty Lounge",
     description:
       "Bridal mehndi application in Peshawar — henna for brides and guests, booked with your bridal makeup. Call 091-5839119 or WhatsApp 0313 9333377.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -108,7 +108,7 @@ export default function BridalMehndiPage() {
             Bridal Mehndi in Peshawar — Henna for Brides &amp; Guests
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Bridal mehndi application — henna for the bride and her guests — done at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar. Message the salon on WhatsApp at 0313 9333377 or call 091-5839119 with your wedding date, and it will hold your sitting and confirm the price.
+            Bridal mehndi application — henna for the bride and her guests — done at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar. Message the salon on WhatsApp at 0313 9333377 or call 091-5839119 with your wedding date, and it will hold your sitting and confirm the price.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

@@ -13,14 +13,14 @@ import { breadcrumbJsonLd, faqJsonLd, imageObjectJsonLd } from "@/lib/schema";
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
+  title: "SanSha Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
   description:
-    "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+    "SanSha Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
   alternates: { canonical: SITE.url },
   openGraph: {
-    title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
+    title: "SanSha Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
-      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+      "SanSha Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     url: SITE.url,
     siteName: SITE.fullName,
     locale: "en",
@@ -36,18 +36,18 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
+    title: "SanSha Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
-      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+      "SanSha Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
 
 const FAQS: Faq[] = [
   {
-    question: "Where is SanSha A Beauty Lounge?",
+    question: "Where is SanSha Beauty Lounge?",
     answer:
-      "SanSha A Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124, Pakistan. The salon is in Phase 2 of Hayatabad, close to the main Phase 2 market. Call 091-5839119 or message on WhatsApp if you need directions before you come.",
+      "SanSha Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124, Pakistan. The salon is in Phase 2 of Hayatabad, close to the main Phase 2 market. Call 091-5839119 or message on WhatsApp if you need directions before you come.",
   },
   {
     question: "Do I need an appointment or can I walk in?",
@@ -67,7 +67,7 @@ const FAQS: Faq[] = [
   {
     question: "What are your opening hours?",
     answer:
-      "SanSha A Beauty Lounge is open daily 11:00 am – 7:30 pm, 7 days a week — walk in during opening hours, or call 091-5839119 or WhatsApp 0313 9333377 first to keep a time. For bridal makeup or a longer treatment, booking ahead is the safer choice so you do not have to wait.",
+      "SanSha Beauty Lounge is open daily 11:00 am – 7:30 pm, 7 days a week — walk in during opening hours, or call 091-5839119 or WhatsApp 0313 9333377 first to keep a time. For bridal makeup or a longer treatment, booking ahead is the safer choice so you do not have to wait.",
   },
   {
     question: "Can I book more than one service in one visit?",
@@ -735,7 +735,7 @@ export default function HomePage() {
           </h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-ink">
             Real photos of our work — bridal looks, hair colour, curls
-            and mehndi — taken at SanSha A Beauty Lounge in Phase 2,
+            and mehndi — taken at SanSha Beauty Lounge in Phase 2,
             Hayatabad, Peshawar.{" "}
             <Link href="/gallery/" className="font-medium text-brand-700 underline hover:text-brand-900">
               See all 47 photos in the salon gallery
@@ -778,7 +778,7 @@ export default function HomePage() {
           See the salon before you visit — the styling floor, the laser
           room, the facial, waxing and pedicure rooms, and the shelves
           of products we use. All fourteen photos were taken inside
-          SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar.{" "}
+          SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar.{" "}
           <Link href="/gallery/" className="font-medium text-brand-700 underline hover:text-brand-900">
             See all 47 photos in the salon gallery
           </Link>
@@ -956,7 +956,7 @@ export default function HomePage() {
                   photo={photo("sansha-beauty-lounge-building-exterior-hayatabad")}
                   sizes="(max-width: 640px) 100vw, 400px"
                   className="w-full rounded-2xl object-cover"
-                  caption="SanSha A Beauty Lounge building exterior in Hayatabad, Peshawar."
+                  caption="SanSha Beauty Lounge building exterior in Hayatabad, Peshawar."
                 />
               </div>
               <div className="lux-img-zoom rounded-2xl">
@@ -964,13 +964,13 @@ export default function HomePage() {
                   photo={photo("sansha-beauty-lounge-logo-sign-hayatabad")}
                   sizes="(max-width: 640px) 100vw, 400px"
                   className="w-full rounded-2xl object-cover"
-                  caption="SanSha A Beauty Lounge sign on the salon building."
+                  caption="SanSha Beauty Lounge sign on the salon building."
                 />
               </div>
             </div>
           </div>
           <iframe
-            title="Map — SanSha A Beauty Lounge, Phase 2, Hayatabad, Peshawar"
+            title="Map — SanSha Beauty Lounge, Phase 2, Hayatabad, Peshawar"
             src="https://www.google.com/maps?q=SanSha+A+Beauty+Lounge+Hayatabad+Peshawar&output=embed"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
@@ -987,7 +987,7 @@ export default function HomePage() {
       {/* Final CTA */}
       <section className="mx-auto max-w-6xl px-4 pb-12">
         <CallCTA
-          heading="Book your visit to SanSha A Beauty Lounge"
+          heading="Book your visit to SanSha Beauty Lounge"
           text="Call or WhatsApp us — tell us the service and the day you want to come, and we will confirm your slot."
         />
       </section>

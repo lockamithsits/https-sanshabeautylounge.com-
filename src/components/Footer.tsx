@@ -39,7 +39,7 @@ export default function Footer() {
                 works on dark, and the footer is dark. */}
             <img
               src="/images/logo-dark.jpg"
-              alt="SanSha A Beauty Lounge logo"
+              alt="SanSha Beauty Lounge logo"
               width={96}
               height={96}
               className="h-24 w-24 shrink-0 rounded-lg object-cover"

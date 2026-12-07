@@ -1,11 +1,11 @@
-# SanSha A Beauty Lounge — v1
+# SanSha Beauty Lounge — v1
 
-Static Next.js site for **SanSha A Beauty Lounge**
+Static Next.js site for **SanSha Beauty Lounge**
 (sanshabeautylounge.com, apex canonical). Built 2026-11-14.
 
 ## Locked facts (owner-confirmed 2026-11-14)
 
-- **Brand:** SanSha A Beauty Lounge (Google listing name, G5 closed)
+- **Brand:** SanSha Beauty Lounge (Google listing name, G5 closed)
 - **Address:** Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad,
   Peshawar 25124, Pakistan (spelling "Deans Hights" per the Google
   listing, G5 closed; the listing's duplicated "Phase-2 Phase 2" is

@@ -17,14 +17,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
+  title: "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
   description:
-    "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
+    "Contact SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
   alternates: { canonical: `${SITE.url}/contact/` },
   openGraph: {
-    title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
+    title: "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
     description:
-      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
+      "Contact SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     url: `${SITE.url}/contact/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
+    title: "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
     description:
-      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
+      "Contact SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -105,7 +105,7 @@ export default function ContactPage() {
           Contact {SITE.fullName}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-200">
-            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha A Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — open daily 11:00 am – 7:30 pm, 7 days a week, and the salon will confirm your slot.
+            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — open daily 11:00 am – 7:30 pm, 7 days a week, and the salon will confirm your slot.
           </p>
       </HeroBackground>
 
@@ -357,7 +357,7 @@ export default function ContactPage() {
           </div>
           <div>
             <iframe
-              title="Map — SanSha A Beauty Lounge, Phase 2, Hayatabad, Peshawar"
+              title="Map — SanSha Beauty Lounge, Phase 2, Hayatabad, Peshawar"
               src="https://www.google.com/maps?q=SanSha+A+Beauty+Lounge+Hayatabad+Peshawar&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

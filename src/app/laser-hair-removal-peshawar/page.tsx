@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Laser Hair Removal Peshawar | SanSha A Beauty Lounge",
+  title: "Laser Hair Removal Peshawar | SanSha Beauty Lounge",
   description:
     "Laser hair removal in Hayatabad, Peshawar — face, arms, legs and full body. Book a consultation on call or WhatsApp: 091-5839119 / 0313 9333377.",
   alternates: { canonical: `${SITE.url}/laser-hair-removal-peshawar/` },
   openGraph: {
-    title: "Laser Hair Removal Peshawar | SanSha A Beauty Lounge",
+    title: "Laser Hair Removal Peshawar | SanSha Beauty Lounge",
     description:
       "Laser hair removal in Hayatabad, Peshawar — face, arms, legs and full body. Book a consultation on call or WhatsApp: 091-5839119 / 0313 9333377.",
     url: `${SITE.url}/laser-hair-removal-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Laser Hair Removal Peshawar | SanSha A Beauty Lounge",
+    title: "Laser Hair Removal Peshawar | SanSha Beauty Lounge",
     description:
       "Laser hair removal in Hayatabad, Peshawar — face, arms, legs and full body. Book a consultation on call or WhatsApp: 091-5839119 / 0313 9333377.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -108,7 +108,7 @@ export default function LaserPage() {
             Body
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Laser hair removal for face, arms, legs and full body at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar. Talk to the salon first on call or WhatsApp and it will explain the treatment for your skin and hair, and give you the price after your consultation.
+            Laser hair removal for face, arms, legs and full body at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar. Talk to the salon first on call or WhatsApp and it will explain the treatment for your skin and hair, and give you the price after your consultation.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a
@@ -150,7 +150,7 @@ export default function LaserPage() {
               area — no prices are listed on this site.
             </li>
             <li>
-              <strong>Where:</strong> SanSha A Beauty Lounge, Phase 2, Hayatabad, Peshawar — open daily 11:00 am – 7:30 pm, 7 days a week.
+              <strong>Where:</strong> SanSha Beauty Lounge, Phase 2, Hayatabad, Peshawar — open daily 11:00 am – 7:30 pm, 7 days a week.
             </li>
           </ul>
         </div>

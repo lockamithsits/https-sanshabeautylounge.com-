@@ -9,14 +9,14 @@ import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: "Terms | SanSha A Beauty Lounge, Hayatabad Peshawar",
+  title: "Terms | SanSha Beauty Lounge, Hayatabad Peshawar",
   description:
-    "Terms of service for SanSha A Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
+    "Terms of service for SanSha Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
   alternates: { canonical: `${SITE.url}/terms/` },
   openGraph: {
-    title: "Terms | SanSha A Beauty Lounge, Hayatabad Peshawar",
+    title: "Terms | SanSha Beauty Lounge, Hayatabad Peshawar",
     description:
-      "Terms of service for SanSha A Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
+      "Terms of service for SanSha Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
     url: `${SITE.url}/terms/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms | SanSha A Beauty Lounge, Hayatabad Peshawar",
+    title: "Terms | SanSha Beauty Lounge, Hayatabad Peshawar",
     description:
-      "Terms of service for SanSha A Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
+      "Terms of service for SanSha Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -60,7 +60,7 @@ export default function TermsPage() {
         <div className="page-content">
           <p>
             These terms cover using this website and booking a service at
-            SanSha A Beauty Lounge, Phase 2, Hayatabad, Peshawar.
+            SanSha Beauty Lounge, Phase 2, Hayatabad, Peshawar.
           </p>
 
           <h2>Bookings</h2>
@@ -109,7 +109,7 @@ export default function TermsPage() {
           <h2>Website content</h2>
           <p>
             The content of this website — text, photos and the logo —
-            belongs to SanSha A Beauty Lounge. Please do not copy or
+            belongs to SanSha Beauty Lounge. Please do not copy or
             reuse it without asking us first.
           </p>
 

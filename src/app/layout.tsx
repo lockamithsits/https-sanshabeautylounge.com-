@@ -16,9 +16,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: "Beauty Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Beauty Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
-    "SanSha A Beauty Lounge in Hayatabad, Peshawar — bridal & party makeup, hair, keratin, facials, waxing and laser. Call 091-5839119 or WhatsApp 0313 9333377.",
+    "SanSha Beauty Lounge in Hayatabad, Peshawar — bridal & party makeup, hair, keratin, facials, waxing and laser. Call 091-5839119 or WhatsApp 0313 9333377.",
   icons: {
     icon: [
       { url: "/favicon.ico", type: "image/x-icon" },

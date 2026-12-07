@@ -18,12 +18,12 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Manicure & Pedicure Peshawar | SanSha A Beauty Lounge",
+  title: "Manicure & Pedicure Peshawar | SanSha Beauty Lounge",
   description:
     "Manicure and pedicure in Hayatabad, Peshawar — whitening mani-pedi with polish and nail care. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot.",
   alternates: { canonical: `${SITE.url}/mani-pedi-peshawar/` },
   openGraph: {
-    title: "Manicure & Pedicure Peshawar | SanSha A Beauty Lounge",
+    title: "Manicure & Pedicure Peshawar | SanSha Beauty Lounge",
     description:
       "Manicure and pedicure in Hayatabad, Peshawar — whitening mani-pedi with polish and nail care. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot.",
     url: `${SITE.url}/mani-pedi-peshawar/`,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manicure & Pedicure Peshawar | SanSha A Beauty Lounge",
+    title: "Manicure & Pedicure Peshawar | SanSha Beauty Lounge",
     description:
       "Manicure and pedicure in Hayatabad, Peshawar — whitening mani-pedi with polish and nail care. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
@@ -108,7 +108,7 @@ export default function ManiPediPage() {
             &amp; Nail Care
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Manicure and pedicure with polish at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — whitening mani-pedi with nail care. Message us on WhatsApp at 0313 9333377 or call 091-5839119 to book, and the salon will confirm your slot.
+            Manicure and pedicure with polish at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — whitening mani-pedi with nail care. Message us on WhatsApp at 0313 9333377 or call 091-5839119 to book, and the salon will confirm your slot.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a

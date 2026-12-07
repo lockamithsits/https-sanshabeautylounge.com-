@@ -17,14 +17,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Beauty Salon Gallery in Hayatabad | SanSha A Beauty Lounge",
+  title: "Beauty Salon Gallery in Hayatabad | SanSha Beauty Lounge",
   description:
-    "See inside SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
+    "See inside SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
   alternates: { canonical: `${SITE.url}/gallery/` },
   openGraph: {
-    title: "Beauty Salon Gallery in Hayatabad | SanSha A Beauty Lounge",
+    title: "Beauty Salon Gallery in Hayatabad | SanSha Beauty Lounge",
     description:
-      "See inside SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
+      "See inside SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
     url: `${SITE.url}/gallery/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beauty Salon Gallery in Hayatabad | SanSha A Beauty Lounge",
+    title: "Beauty Salon Gallery in Hayatabad | SanSha Beauty Lounge",
     description:
-      "See inside SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
+      "See inside SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — the flower arch entrance, reception, styling chairs, wash area and treatment rooms.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -51,7 +51,7 @@ const FAQS: Faq[] = [
   {
     question: "Are these photos of the real salon?",
     answer:
-      "Yes — every photo on this page was taken at SanSha A Beauty Lounge in Phase 2, Hayatabad. They show the entrance, the reception, the styling chairs, the wash area and the treatment rooms as they are. Nothing here is a stock photo, and no photo has been staged to look like a different salon.",
+      "Yes — every photo on this page was taken at SanSha Beauty Lounge in Phase 2, Hayatabad. They show the entrance, the reception, the styling chairs, the wash area and the treatment rooms as they are. Nothing here is a stock photo, and no photo has been staged to look like a different salon.",
   },
   {
     question: "Can I visit the salon before I book?",
@@ -102,7 +102,7 @@ const GROUPS: {
     id: "recent-work",
     heading: "Recent work",
     intro:
-      "Fourteen photos of the salon's recent work, taken at SanSha A Beauty Lounge — bridal looks, hair colour, curls and mehndi, on real clients. No client is named. If you see a look you like, show it to the salon when you book and it will tell you honestly whether it can do the same for you.",
+      "Fourteen photos of the salon's recent work, taken at SanSha Beauty Lounge — bridal looks, hair colour, curls and mehndi, on real clients. No client is named. If you see a look you like, show it to the salon when you book and it will tell you honestly whether it can do the same for you.",
     photos: [
       {
         slug: "bridal-makeup-nath-sansha-hayatabad",
@@ -358,7 +358,7 @@ export default function GalleryPage() {
             Salon Gallery in Hayatabad, Peshawar
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Forty-seven photos from SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — fourteen of our recent work, and thirty-three of the salon itself: the entrance, the reception, the styling chairs and the treatment rooms. See the work and the salon before you visit, then call or WhatsApp to book.
+            Forty-seven photos from SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — fourteen of our recent work, and thirty-three of the salon itself: the entrance, the reception, the styling chairs and the treatment rooms. See the work and the salon before you visit, then call or WhatsApp to book.
           </p>
       </HeroBackground>
 

@@ -18,14 +18,14 @@ import {
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  title: "Hair Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+  title: "Hair Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
   description:
-    "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha A Beauty Lounge, Phase 2.",
+    "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha Beauty Lounge, Phase 2.",
   alternates: { canonical: `${SITE.url}/hair-salon-peshawar/` },
   openGraph: {
-    title: "Hair Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Hair Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
-      "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha A Beauty Lounge, Phase 2.",
+      "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha Beauty Lounge, Phase 2.",
     url: `${SITE.url}/hair-salon-peshawar/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hair Salon in Hayatabad Peshawar | SanSha A Beauty Lounge",
+    title: "Hair Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
     description:
-      "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha A Beauty Lounge, Phase 2.",
+      "Haircuts, blow-dry, hair wash and styling in Hayatabad, Peshawar. Walk in or book your slot today on WhatsApp — SanSha Beauty Lounge, Phase 2.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -108,7 +108,7 @@ export default function HairSalonPage() {
             Styling
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Haircuts, blow-dry, hair wash and styling at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — plus keratin, protein and hair colour. Walk in during opening hours, or book your slot today on WhatsApp at 0313 9333377 or by calling 091-5839119.
+            Haircuts, blow-dry, hair wash and styling at SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar — plus keratin, protein and hair colour. Walk in during opening hours, or book your slot today on WhatsApp at 0313 9333377 or by calling 091-5839119.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a
@@ -251,7 +251,7 @@ export default function HairSalonPage() {
             photo={photo("sansha-beauty-lounge-hair-wash-area")}
             sizes="(max-width: 640px) 100vw, 680px"
             className="w-full rounded-2xl object-cover"
-            caption="Hair wash basins and chairs at SanSha A Beauty Lounge."
+            caption="Hair wash basins and chairs at SanSha Beauty Lounge."
           />
           <p>
             The wash area is where the visit starts for most services —
