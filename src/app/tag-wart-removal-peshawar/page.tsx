@@ -141,9 +141,7 @@ export default function TagWartRemovalPage() {
               <strong>Prices:</strong> ask the salon for the price of a removal — there is no set list.
             </li>
             <li>
-              <strong>Hours:</strong> Open through the week, day and
-              night.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>What can be removed:</strong> [CONFIRM — ask
               when you book which tags and warts the salon removes].

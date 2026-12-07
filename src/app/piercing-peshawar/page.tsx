@@ -140,9 +140,7 @@ export default function PiercingPage() {
               <strong>Prices:</strong> the salon prices a piercing when you book — there is no set list.
             </li>
             <li>
-              <strong>Hours:</strong> Open round the clock, every
-              single day.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Piercing types:</strong> [CONFIRM — ask when you
               book which piercings the salon does].

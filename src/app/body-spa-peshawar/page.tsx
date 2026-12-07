@@ -149,8 +149,7 @@ export default function BodySpaPage() {
               Hights, Phase 2, Hayatabad, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> Open every hour, every day.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>What is included:</strong> [CONFIRM — ask when
               you book what a body spa session includes].

@@ -141,8 +141,7 @@ export default function LashesPage() {
               <strong>Prices:</strong> ask the salon for the price of a full set or a fill — there is no set list.
             </li>
             <li>
-              <strong>Hours:</strong> Open 24 hours, 7 days a week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Lash styles:</strong> [CONFIRM — ask when you
               book which lash styles are on offer].

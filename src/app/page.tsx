@@ -15,12 +15,12 @@ import type { Faq } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
   description:
-    "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+    "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
   alternates: { canonical: SITE.url },
   openGraph: {
     title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
-      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     url: SITE.url,
     siteName: SITE.fullName,
     locale: "en",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SanSha A Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
     description:
-      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 24 hours. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
+      "SanSha A Beauty Lounge — walk-in beauty salon in Hayatabad, Peshawar, open 11 am–7:30 pm. Bridal & party makeup, hair, keratin, facials. Call 091-5839119.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -67,7 +67,7 @@ const FAQS: Faq[] = [
   {
     question: "What are your opening hours?",
     answer:
-      "SanSha A Beauty Lounge is open 24 hours, 7 days a week — you can walk in at any hour, or call 091-5839119 or WhatsApp 0313 9333377 first to keep a time. For bridal makeup or a longer treatment, booking ahead is the safer choice so you do not have to wait.",
+      "SanSha A Beauty Lounge is open daily 11:00 am – 7:30 pm, 7 days a week — walk in during opening hours, or call 091-5839119 or WhatsApp 0313 9333377 first to keep a time. For bridal makeup or a longer treatment, booking ahead is the safer choice so you do not have to wait.",
   },
   {
     question: "Can I book more than one service in one visit?",
@@ -238,7 +238,7 @@ export default function HomePage() {
       >
           <p className="lux-eyebrow-on-dark">{SITE.tagline}</p>
           <h1 className="lux-h1 mt-3">
-            Beauty Salon in Hayatabad, Peshawar — Open 24 Hours
+            Beauty Salon in Hayatabad, Peshawar — Open Daily 11:00 am – 7:30 pm
           </h1>
           <p className="lede mt-4 max-w-xl text-slate-200">
             Bridal and party makeup, hair, keratin, facials, waxing, laser and mani-pedi — all under one roof in Phase 2, Hayatabad.
@@ -266,7 +266,7 @@ export default function HomePage() {
         </h2>
         <p className="mt-3 max-w-2xl leading-relaxed text-ink">
           Every service below is done at the salon in Phase 2, Hayatabad
-          — walk in at any hour, or call or WhatsApp to book your slot.
+          — walk in during opening hours, or call or WhatsApp to book your slot.
           Prices depend on the service, so call or WhatsApp for
           today&apos;s price.
         </p>
@@ -471,8 +471,7 @@ export default function HomePage() {
               <Link href="/contact/" className="inline-flex min-h-11 items-center font-medium text-brand-700 underline hover:text-brand-900">
                 contact page
               </Link>{" "}
-              has the address and the map. The salon is open 24 hours, 7
-              days a week.
+              has the address and the map. The salon is open daily 11:00 am – 7:30 pm, 7 days a week.
             </li>
             <li>
               <strong>Book the next visit when you are ready.</strong>{" "}
@@ -1019,8 +1018,7 @@ export default function HomePage() {
               Phase 2, Hayatabad, Peshawar 25124.
             </li>
             <li>
-              <strong>Hours:</strong> open 24 hours, 7 days a week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Booking:</strong> walk in, or call 091-5839119 /
               WhatsApp 0313 9333377.

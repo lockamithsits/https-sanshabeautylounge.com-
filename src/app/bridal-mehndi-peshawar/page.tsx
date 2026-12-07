@@ -153,9 +153,7 @@ export default function BridalMehndiPage() {
               4, Block A, Deans Hights, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> open around the clock — 24
-              hours, 7 days a week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
           </ul>
         </div>
 

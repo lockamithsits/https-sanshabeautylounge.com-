@@ -150,8 +150,7 @@ export default function LaserPage() {
               area — no prices are listed on this site.
             </li>
             <li>
-              <strong>Where:</strong> SanSha A Beauty Lounge, Phase 2,
-              Hayatabad, Peshawar — open 24 hours, 7 days a week.
+              <strong>Where:</strong> SanSha A Beauty Lounge, Phase 2, Hayatabad, Peshawar — open daily 11:00 am – 7:30 pm, 7 days a week.
             </li>
           </ul>
         </div>
@@ -293,8 +292,7 @@ export default function LaserPage() {
           <p>
             If you would rather see the salon first, the{" "}
             <Link href="/contact/">contact page</Link> has the address
-            and the map. The salon is in Phase 2, Hayatabad, and it is
-            open 24 hours, 7 days a week.
+            and the map. The salon is in Phase 2, Hayatabad, and it is open daily 11:00 am – 7:30 pm, 7 days a week.
           </p>
 
           <h2>What happens in a session</h2>

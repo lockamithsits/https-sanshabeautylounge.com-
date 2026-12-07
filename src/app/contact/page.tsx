@@ -19,12 +19,12 @@ import type { Faq } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
   description:
-    "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open 24 hours, 7 days a week.",
+    "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
   alternates: { canonical: `${SITE.url}/contact/` },
   openGraph: {
     title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
     description:
-      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open 24 hours, 7 days a week.",
+      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     url: `${SITE.url}/contact/`,
     siteName: SITE.fullName,
     locale: "en",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact SanSha A Beauty Lounge | Hayatabad, Peshawar",
     description:
-      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open 24 hours, 7 days a week.",
+      "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     images: [`${SITE.url}${OG_IMAGE.url}`],
   },
 };
@@ -51,7 +51,7 @@ const FAQS: Faq[] = [
   {
     question: "Can I just turn up, or must I book first?",
     answer:
-      "Just turn up — the salon takes walk-ins all day and all night, 24 hours a day, 7 days a week. If you want a set time, or you are booking bridal makeup for a wedding function, ring or message first and the salon will hold your slot. A haircut or a waxing rarely needs a booking.",
+      "Just turn up during opening hours — the salon takes walk-ins every day, 11:00 am – 7:30 pm, 7 days a week. If you want a set time, or you are booking bridal makeup for a wedding function, ring or message first and the salon will hold your slot. A haircut or a waxing rarely needs a booking.",
   },
   {
     question: "What should I tell the salon when I book?",
@@ -71,7 +71,7 @@ const FAQS: Faq[] = [
   {
     question: "What are the opening hours?",
     answer:
-      "The salon is open 24 hours, 7 days a week — you can walk in any time, day or night. If you are coming late at night or for an early-morning bridal sitting, message first so the salon knows you are coming and can have someone ready for you.",
+      "The salon is open daily 11:00 am – 7:30 pm, 7 days a week. For a bridal sitting, message first so the salon knows you are coming and can have someone ready for you. Walk in during opening hours, or call or WhatsApp to book a time.",
   },
   {
     question: "How do I book bridal makeup?",
@@ -105,7 +105,7 @@ export default function ContactPage() {
           Contact {SITE.fullName}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-200">
-            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha A Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — open 24 hours, 7 days a week, and the salon will confirm your slot.
+            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha A Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — open daily 11:00 am – 7:30 pm, 7 days a week, and the salon will confirm your slot.
           </p>
       </HeroBackground>
 
@@ -124,9 +124,7 @@ export default function ContactPage() {
               <strong>WhatsApp:</strong> 0313 9333377.
             </li>
             <li>
-              <strong>Hours:</strong> open 24 hours, 7 days a week —
-              walk in any time.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Bring:</strong> nothing special. For bridal
               makeup, bring your event date and the function.
@@ -218,8 +216,7 @@ export default function ContactPage() {
               Walk in or book ahead?
             </h2>
             <p className="mt-3 leading-relaxed text-slate-700">
-              The salon is a walk-in salon, open 24 hours, 7 days a
-              week — you can come any time, day or night. For a
+              The salon is a walk-in salon, open daily 11:00 am – 7:30 pm, 7 days a week — come during opening hours. For a
               haircut, a blow-dry or a waxing, walking in is usually
               fine. For bridal makeup, book ahead: wedding season
               runs October to February, and the salon keeps whole
@@ -302,8 +299,7 @@ export default function ContactPage() {
               </tbody>
             </table>
             <p className="mt-3 text-sm leading-relaxed text-slate-600">
-              The salon is open 24 hours, 7 days a week — walk in any
-              time, or call or WhatsApp to book.
+              The salon is open daily 11:00 am – 7:30 pm, 7 days a week — walk in during opening hours, or call or WhatsApp to book.
             </p>
             </section>
             <section className="lux-card p-6">

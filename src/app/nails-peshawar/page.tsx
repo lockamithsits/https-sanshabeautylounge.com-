@@ -145,9 +145,7 @@ export default function NailsPage() {
               <strong>Prices:</strong> ask the salon for the price of a set — there is no set list.
             </li>
             <li>
-              <strong>Hours:</strong> Open morning to night, every
-              day.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Types:</strong> [CONFIRM — ask the salon which acrylic and gel finishes are available].
             </li>

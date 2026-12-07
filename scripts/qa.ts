@@ -245,7 +245,7 @@ for (const [route, expected] of Object.entries(EXPECTED_METAS)) {
 // Contact/reviews/legal/gallery metas: exact strings, length bounds.
 const EXPECTED_OTHER_METAS: Record<string, { text: string; min: number; max: number }> = {
   "/contact/": {
-    text: "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377. Walk in, or book your slot.",
+    text: "Contact SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — call 091-5839119 or WhatsApp 0313 9333377 to book. Open daily 11:00 am – 7:30 pm.",
     min: 130,
     max: 160,
   },
@@ -550,11 +550,11 @@ section("9. £ / Rs figures + sibling-brand contamination");
   if (emailHits >= 15) pass(`correct email sansha.lounge@gmail.com on all pages (${emailHits} hits)`);
   else fail(`correct email only ${emailHits} hit(s) in built HTML, expected >= 15`);
   const staleHoursHits = (allHtml.match(/Tue closed|Tuesday closed|10:00–20:00|11:00–20:00/g) || []).length;
-  if (staleHoursHits === 0) pass("zero stale working-default hours in built HTML (Open 24 hours)");
+  if (staleHoursHits === 0) pass("zero stale working-default hours in built HTML (11:00 am – 7:30 pm daily)");
   else fail(`${staleHoursHits} stale hours mention(s) in built HTML`);
-  const open24Hits = (allHtml.match(/Open 24 hours/g) || []).length;
-  if (open24Hits >= 15) pass(`"Open 24 hours" on all pages (${open24Hits} hits)`);
-  else fail(`"Open 24 hours" only ${open24Hits} hit(s) in built HTML, expected >= 15`);
+  const openHoursHits = (allHtml.match(/11:00 am – 7:30 pm/g) || []).length;
+  if (openHoursHits >= 15) pass(`"11:00 am – 7:30 pm" hours on all pages (${openHoursHits} hits)`);
+  else fail(`"11:00 am – 7:30 pm" only ${openHoursHits} hit(s) in built HTML, expected >= 15`);
   for (const bad of ["Birmingham", "Lost Car Key", "Lost Key Fob"]) {
     const hits = (allHtml.match(new RegExp(bad, "g")) || []).length;
     if (hits === 0) pass(`zero "${bad}" in built HTML (sibling-brand purity)`);

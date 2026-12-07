@@ -110,7 +110,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad",
     name: "Hayatabad, Peshawar",
     shortName: "Hayatabad",
-    title: "Beauty Salon in Hayatabad, Peshawar | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad, Peshawar",
@@ -120,7 +120,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad",
     about: [
       "Hayatabad is Peshawar's largest planned residential township, laid out in seven phases along Jamrud Road on the western side of the city. It is home to families, schools, hospitals and markets — and to SanSha A Beauty Lounge, which sits in Phase 2, at Deans Hights, Block A. People come to the salon from every phase of the township — for regular care, and before weddings and Eid.",
-      "Booking from any phase works the same way: call 091-5839119 or WhatsApp 0313 9333377, say what you want and when you can come, and the salon will set your slot and confirm the price before your appointment. Walk in whenever you like — open 24 hours, 7 days a week, for clients from every phase of Hayatabad.",
+      "Booking from any phase works the same way: call 091-5839119 or WhatsApp 0313 9333377, say what you want and when you can come, and the salon will set your slot and confirm the price before your appointment. Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from every phase of Hayatabad.",
     ],
     routeHeading: "How to reach the salon from Hayatabad",
     route:
@@ -132,11 +132,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Hayatabad — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Hayatabad — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -148,7 +148,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Hayatabad — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Hayatabad",
@@ -174,7 +174,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Can I walk in, or should I book first?",
         answer:
-          "Walk in any time — the salon is open 24 hours, 7 days a week. But for a wedding or Eid, or if you want a set time, book ahead on call or WhatsApp so your slot is kept. Say what you want when you book, and the salon will confirm the time and the price.",
+          "Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week. But for a wedding or Eid, or if you want a set time, book ahead on call or WhatsApp so your slot is kept. Say what you want when you book, and the salon will confirm the time and the price.",
       },
     ],
     ctaHeading: "Book your visit from Hayatabad",
@@ -186,7 +186,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-1",
     name: "Hayatabad Phase 1",
     shortName: "Phase 1",
-    title: "Beauty Salon in Hayatabad Phase 1 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 1 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 1 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 1",
@@ -196,7 +196,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 1",
     about: [
       "Phase 1 is the first phase of Hayatabad, on the city side of the township, next to Phase 2. It is a residential phase of family homes, close to the markets and schools of the township — and the salon in Phase 2 is the next phase along, so Phase 1 clients visit for regular care, and before weddings and Eid.",
-      "From Phase 1, the salon is the next phase along, so just call 091-5839119 or WhatsApp 0313 9333377. Say which service you want and which day suits you, and the salon will keep a time for you and tell you the price first. Walk-ins are welcome — open 24 hours, 7 days a week, for clients from Phase 1.",
+      "From Phase 1, the salon is the next phase along, so just call 091-5839119 or WhatsApp 0313 9333377. Say which service you want and which day suits you, and the salon will keep a time for you and tell you the price first. Walk-ins are welcome — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Phase 1.",
     ],
     routeHeading: "How to reach the salon from Phase 1",
     route:
@@ -208,11 +208,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Phase 1 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Phase 1 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -224,7 +224,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Phase 1 — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Phase 1",
@@ -262,7 +262,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-2",
     name: "Hayatabad Phase 2",
     shortName: "Phase 2",
-    title: "Beauty Salon in Hayatabad Phase 2 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 2 | SanSha A Beauty Lounge",
     description:
       "Beauty salon in Hayatabad Phase 2 — SanSha A Beauty Lounge at Deans Hights, Block A. Hair, facials, makeup, waxing and laser. Call 091-5839119.",
     h1: "Beauty salon in Hayatabad Phase 2",
@@ -272,7 +272,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 2",
     about: [
       "Phase 2 is the phase the salon calls home. SanSha A Beauty Lounge sits at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad — in the middle of the township, between Phase 1 and Phase 3. Clients from Phase 2 walk in for regular care, and clients from every other phase come here too.",
-      "You are already in the salon's phase, so booking is simple: walk in, or call 091-5839119 or WhatsApp 0313 9333377. Tell the salon what you want and when you would like to come, and it will confirm your time and the price before your appointment. Open 24 hours, 7 days a week, right here in Phase 2.",
+      "You are already in the salon's phase, so booking is simple: walk in, or call 091-5839119 or WhatsApp 0313 9333377. Tell the salon what you want and when you would like to come, and it will confirm your time and the price before your appointment. Open daily 11:00 am – 7:30 pm, 7 days a week, right here in Phase 2.",
     ],
     routeHeading: "How to find the salon in Phase 2",
     route:
@@ -284,11 +284,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Full address",
-        text: "Phase 2 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Phase 2 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Book",
@@ -321,7 +321,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Can I walk in, or do I need to book?",
         answer:
-          "Walk in whenever you like — the salon is open 24 hours, 7 days a week, and it is in your phase. If you want a set time, book ahead by call or WhatsApp so your slot is kept. Tell the salon what you want, and it will confirm the time and the price before you come.",
+          "Walk in during opening hours — the salon is open daily 11:00 am – 7:30 pm, 7 days a week, and it is in your phase. If you want a set time, book ahead by call or WhatsApp so your slot is kept. Tell the salon what you want, and it will confirm the time and the price.",
       },
       {
         question: "Do you serve clients from other phases too?",
@@ -338,7 +338,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-3",
     name: "Hayatabad Phase 3",
     shortName: "Phase 3",
-    title: "Beauty Salon in Hayatabad Phase 3 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 3 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 3 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 3",
@@ -348,7 +348,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 3",
     about: [
       "Phase 3 is one of the seven phases of Hayatabad, next to Phase 2 on the far side from the city. It is a residential phase of family homes, and the salon in Phase 2 is the next phase along — so Phase 3 clients come here for regular care, and before weddings and Eid.",
-      "Phase 3 sits next to Phase 2, so come over or book first: call 091-5839119 or WhatsApp 0313 9333377, mention the service and which day suits you, and the salon will hold a slot for you and confirm the price. Walk-ins are welcome — the salon is open 24 hours, 7 days a week, for clients from Phase 3.",
+      "Phase 3 sits next to Phase 2, so come over or book first: call 091-5839119 or WhatsApp 0313 9333377, mention the service and which day suits you, and the salon will hold a slot for you and confirm the price. Walk-ins are welcome — the salon is open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Phase 3.",
     ],
     routeHeading: "How to reach the salon from Phase 3",
     route:
@@ -360,11 +360,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Phase 3 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Phase 3 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -376,7 +376,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Phase 3 — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Phase 3",
@@ -414,7 +414,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-4",
     name: "Hayatabad Phase 4",
     shortName: "Phase 4",
-    title: "Beauty Salon in Hayatabad Phase 4 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 4 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 4 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 4",
@@ -424,7 +424,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 4",
     about: [
       "Phase 4 is a residential phase of Hayatabad, further along the township from Phase 2, towards the Karkhano side. It is a quiet phase of family homes, and its clients visit the salon in Phase 2 for regular care, and before weddings and Eid — often the whole family together.",
-      "To book from Phase 4, call 091-5839119 or WhatsApp 0313 9333377 and say which service you want and when you can come. The salon will set a time for you and say the price before you come, so there are no surprises. Walk in any time you like — open 24 hours, 7 days a week, for clients from Phase 4.",
+      "To book from Phase 4, call 091-5839119 or WhatsApp 0313 9333377 and say which service you want and when you can come. The salon will set a time for you and say the price before you come, so there are no surprises. Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Phase 4.",
     ],
     routeHeading: "How to reach the salon from Phase 4",
     route:
@@ -436,11 +436,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Phase 4 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Phase 4 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -452,7 +452,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Phase 4 — walk-ins welcome, or book ahead for a set time.",
+        text: "Welcome during opening hours, or book ahead for a set time.",
       },
     ],
     servicesHeading: "Services for clients from Phase 4",
@@ -490,7 +490,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-5",
     name: "Hayatabad Phase 5",
     shortName: "Phase 5",
-    title: "Beauty Salon in Hayatabad Phase 5 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 5 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 5 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 5",
@@ -500,7 +500,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 5",
     about: [
       "Phase 5 is one of the seven phases of Hayatabad, on the Karkhano side of the township, past Phase 4. It is a residential phase of family homes, and its clients travel to the salon in Phase 2 for regular care and before weddings and Eid, booking together as a family.",
-      "Booking from Phase 5 is a call or a message away: 091-5839119 by phone, or 0313 9333377 on WhatsApp. Say what you want and the day you can come, and the salon will confirm your slot and the price before your appointment. Walk-ins from Phase 5 are welcome — open 24 hours, 7 days a week.",
+      "Booking from Phase 5 is a call or a message away: 091-5839119 by phone, or 0313 9333377 on WhatsApp. Say what you want and the day you can come, and the salon will confirm your slot and the price before your appointment. Walk-ins from Phase 5 are welcome — open daily 11:00 am – 7:30 pm, 7 days a week.",
     ],
     routeHeading: "Reaching the salon from Phase 5",
     route:
@@ -512,11 +512,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Phase 5 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Phase 5 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -528,7 +528,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Phase 5 — walk in any time, or book ahead for a wedding or Eid.",
+        text: "During opening hours, or book ahead for a wedding or Eid.",
       },
     ],
     servicesHeading: "Services for clients from Phase 5",
@@ -554,7 +554,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Do I need to book first, or can I walk in?",
         answer:
-          "Walk in on any day — the salon remains open 24 hours, 7 days a week. But for a wedding or Eid, or when you want a set time, book by call or WhatsApp and your slot is held for your visit. Tell the salon what you want when you book, and it will confirm your time and the price.",
+          "Walk in on any day — open daily 11:00 am – 7:30 pm, 7 days a week. But for a wedding or Eid, or when you want a set time, book by call or WhatsApp and your slot is held. Tell the salon what you want when you book, and it will confirm your time and the price.",
       },
     ],
     ctaHeading: "Book your visit from Phase 5",
@@ -566,7 +566,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-6",
     name: "Hayatabad Phase 6",
     shortName: "Phase 6",
-    title: "Beauty Salon in Hayatabad Phase 6 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 6 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 6 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 6",
@@ -576,7 +576,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 6",
     about: [
       "Phase 6 is one of Hayatabad's seven phases, on the Karkhano side of the township, past Phase 5. It is a residential phase of family homes, close to Karkhano Market — and its clients book at the salon in Phase 2 for regular care, and for weddings and Eid.",
-      "From Phase 6, call 091-5839119 or message the salon on WhatsApp at 0313 9333377. Tell the salon what you need and when you can come, and it will keep a time for you and give you the price first. Walk in any day — the salon is open 24 hours, 7 days a week, for clients from Phase 6.",
+      "From Phase 6, call 091-5839119 or message the salon on WhatsApp at 0313 9333377. Tell the salon what you need and when you can come, and it will keep a time for you and give you the price first. Walk in any day — the salon is open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Phase 6.",
     ],
     routeHeading: "How to reach the salon from Phase 6",
     route:
@@ -588,11 +588,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Phase 6 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Phase 6 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -604,7 +604,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Phase 6 — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Phase 6",
@@ -642,7 +642,7 @@ export const LOCATIONS: LocationData[] = [
     slug: "hayatabad-phase-7",
     name: "Hayatabad Phase 7",
     shortName: "Phase 7",
-    title: "Beauty Salon in Hayatabad Phase 7 | SanSha A Beauty Lounge",
+    title: "Beauty Salon for Hayatabad Phase 7 | SanSha A Beauty Lounge",
     description:
       "Beauty salon for Hayatabad Phase 7 clients — hair, facials, makeup, waxing and laser at SanSha A Beauty Lounge, Phase 2, Hayatabad. Call 091-5839119.",
     h1: "Beauty salon for Hayatabad Phase 7",
@@ -652,7 +652,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Hayatabad Phase 7",
     about: [
       "Phase 7 is the westernmost phase of Hayatabad, towards Karkhano Market and the end of the township. It is a residential phase of family homes, and its clients come to Phase 2 for regular care, and before weddings and Eid, booking as a family.",
-      "Phase 7 is the far end of the township, so book before you set off: call 091-5839119 or WhatsApp 0313 9333377, say what you want and which day you can come, and the salon will hold your slot and confirm the price. Walk-ins are welcome here — open 24 hours, 7 days a week, for clients from Phase 7.",
+      "Phase 7 is the far end of the township, so book before you set off: call 091-5839119 or WhatsApp 0313 9333377, say what you want and which day you can come, and the salon will hold your slot and confirm the price. Walk-ins are welcome here — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Phase 7.",
     ],
     routeHeading: "How to reach the salon from Phase 7",
     route:
@@ -664,11 +664,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Phase 7 — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Phase 7 — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -680,7 +680,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Phase 7 — walk-ins welcome, or book ahead if you want a fixed time.",
+        text: "Welcome during opening hours, or book ahead if you want a fixed time.",
       },
     ],
     servicesHeading: "Services for clients from Phase 7",
@@ -728,7 +728,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Karkhano Market",
     about: [
       "Karkhano Market is one of Peshawar's biggest wholesale markets, on Jamrud Road at the western edge of Hayatabad. Traders and shoppers come here from across the city and the tribal districts for cloth, electronics and household goods — and many of them come to the salon in Phase 2 with their families, for hair, facials and makeup.",
-      "Coming from the market, book ahead so your slot is kept: call 091-5839119 or WhatsApp 0313 9333377 and say which service you want and the day you can come. The salon will confirm your time and tell you the price before your appointment. Walk in if you prefer — open 24 hours, 7 days a week, for clients from Karkhano Market.",
+      "Coming from the market, book ahead so your slot is kept: call 091-5839119 or WhatsApp 0313 9333377 and say which service you want and the day you can come. The salon will confirm your time and tell you the price before your appointment. Walk in if you prefer — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Karkhano Market.",
     ],
     routeHeading: "How to reach the salon from Karkhano Market",
     route:
@@ -740,11 +740,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Karkhano Market — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Karkhano Market — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -756,7 +756,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Karkhano Market — walk in any time, or book ahead for a wedding or Eid.",
+        text: "During opening hours, or book ahead for a wedding or Eid.",
       },
     ],
     servicesHeading: "Services for clients from Karkhano Market",
@@ -804,7 +804,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Jamrud Road",
     about: [
       "Jamrud Road is one of Peshawar's main roads, running west from the city to the Khyber Pass, past University Town, Tehkal and Hayatabad. Homes, shops, colleges and hospitals line it — and the salon sits in Phase 2, Hayatabad, just off the road. Clients from all along Jamrud Road come here for regular care, and before weddings and Eid.",
-      "From anywhere along Jamrud Road, booking is a call away: 091-5839119, or WhatsApp 0313 9333377. Say what you want and the day that suits you, and the salon will keep your slot and the price before your appointment. Walk-ins from Jamrud Road are welcome — open 24 hours, 7 days a week.",
+      "From anywhere along Jamrud Road, booking is a call away: 091-5839119, or WhatsApp 0313 9333377. Say what you want and the day that suits you, and the salon will keep your slot and the price before your appointment. Walk-ins from Jamrud Road are welcome — open daily 11:00 am – 7:30 pm, 7 days a week.",
     ],
     routeHeading: "Reaching the salon from Jamrud Road",
     route:
@@ -816,11 +816,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Jamrud Road — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Jamrud Road — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -832,7 +832,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Jamrud Road — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Jamrud Road",
@@ -858,7 +858,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Do I need to book ahead, or can I walk in?",
         answer:
-          "Walk in any day — the salon is open 24 hours, 7 days a week. But if you want a fixed time, or you are coming for a wedding or Eid, book ahead on call or WhatsApp so your slot is kept. When you book, tell the salon what you want, and it confirms the time and the price.",
+          "Walk in on any day — open daily 11:00 am – 7:30 pm, 7 days a week. But if you want a fixed time, or you are coming for a wedding or Eid, book on call or WhatsApp so your slot is kept. Tell the salon what you want when you book, and it confirms the time and the price.",
       },
     ],
     ctaHeading: "Book your visit from Jamrud Road",
@@ -880,7 +880,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Regi Model Town",
     about: [
       "Regi Model Town is a planned housing scheme on the northern side of Peshawar, off Warsak Road, next to Regi Lalma. It is a residential area of family homes, and its clients come to the salon in Phase 2, Hayatabad, for regular care and before weddings and Eid, booking together as a family.",
-      "To book from Regi Model Town, call 091-5839119 or WhatsApp 0313 9333377. Tell the salon what you need and which day you can come, and it will confirm a time for you and say the price before you come. Walk-ins are welcome here — the salon is open 24 hours, 7 days a week, for clients from Regi Model Town.",
+      "To book from Regi Model Town, call 091-5839119 or WhatsApp 0313 9333377. Tell the salon what you need and which day you can come, and it will confirm a time for you and say the price before you come. Walk-ins are welcome here — the salon is open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Regi Model Town.",
     ],
     routeHeading: "How to reach the salon from Regi Model Town",
     route:
@@ -892,11 +892,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Regi Model Town — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Regi Model Town — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -908,7 +908,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Regi Model Town — walk-ins welcome, or book ahead if you want a set time.",
+        text: "Welcome during opening hours, or book ahead if you want a set time.",
       },
     ],
     servicesHeading: "Services for clients from Regi Model Town",
@@ -956,7 +956,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Regi Lalma",
     about: [
       "Regi Lalma is a residential area on the northern side of Peshawar, next to Regi Model Town and off Warsak Road. It is a quiet area of family homes, and its clients book at the salon in Phase 2, Hayatabad, for regular care, and for weddings and Eid, with the whole family booking together.",
-      "From Regi Lalma, the salon is a short trip away — book first on 091-5839119, or WhatsApp 0313 9333377. Mention the service and which day works for you, and the salon will keep your slot and tell you the price first. Walk-ins are welcome too — open 24 hours, 7 days a week, for clients from Regi Lalma.",
+      "From Regi Lalma, the salon is a short trip away — book first on 091-5839119, or WhatsApp 0313 9333377. Mention the service and which day works for you, and the salon will keep your slot and tell you the price first. Walk-ins are welcome too — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Regi Lalma.",
     ],
     routeHeading: "How to reach the salon from Regi Lalma",
     route:
@@ -968,11 +968,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Regi Lalma — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Regi Lalma — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -984,7 +984,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Regi Lalma — walk in any time, or book ahead for a wedding or Eid.",
+        text: "During opening hours, or book ahead for a wedding or Eid.",
       },
     ],
     servicesHeading: "Services for clients from Regi Lalma",
@@ -1010,7 +1010,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Can I just walk in, or do I need to book?",
         answer:
-          "The salon is open 24 hours, 7 days a week, so walk in any time. But if you want a set time, book ahead on call or WhatsApp and your slot is held for you. Tell the salon what you need when you book, and it confirms the time and the price — so there are no surprises.",
+          "The salon is open daily 11:00 am – 7:30 pm, 7 days a week, so walk in during opening hours. But if you want a set time, book ahead on call or WhatsApp and your slot is held for you. Tell the salon what you need when you book, and it confirms the time and the price.",
       },
     ],
     ctaHeading: "Book your visit from Regi Lalma",
@@ -1032,7 +1032,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About University Town",
     about: [
       "University Town is the area around the University of Peshawar, on Jamrud Road east of Hayatabad. It is home to the university, its colleges and departments, student hostels and family homes — and many students and staff come to the salon in Phase 2 for haircuts, facials and makeup, before functions and Eid.",
-      "Students and families from University Town book like everyone else: call 091-5839119 or WhatsApp 0313 9333377, say what you want and the time you can come, and the salon will confirm your time and the price before your appointment. Walk in on any day — open 24 hours, 7 days a week, for clients from University Town.",
+      "Students and families from University Town book like everyone else: call 091-5839119 or WhatsApp 0313 9333377, say what you want and the time you can come, and the salon will confirm your time and the price before your appointment. Walk in on any day — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from University Town.",
     ],
     routeHeading: "How to reach the salon from University Town",
     route:
@@ -1044,11 +1044,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "University Town — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "University Town — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -1060,7 +1060,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "University Town — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from University Town",
@@ -1108,7 +1108,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Tehkal",
     about: [
       "Tehkal is a residential area on Jamrud Road, between the city and Hayatabad, next to University Town. It is a settled area of family homes, and its clients book at the salon in Phase 2 for regular care and before weddings and Eid, often with the whole family.",
-      "From Tehkal, book on 091-5839119 or WhatsApp 0313 9333377 and say which service you want and which day you can come. The salon will hold a time for you and confirm the price before you come, so there are no surprises. Walk-ins are welcome any day — open 24 hours, 7 days a week, for clients from Tehkal.",
+      "From Tehkal, book on 091-5839119 or WhatsApp 0313 9333377 and say which service you want and which day you can come. The salon will hold a time for you and confirm the price before you come, so there are no surprises. Walk-ins are welcome any day — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Tehkal.",
     ],
     routeHeading: "How to reach the salon from Tehkal",
     route:
@@ -1120,11 +1120,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Tehkal — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Tehkal — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -1136,7 +1136,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Tehkal — walk-ins welcome, or book ahead if you want a set time.",
+        text: "Welcome during opening hours, or book ahead if you want a set time.",
       },
     ],
     servicesHeading: "Services for clients from Tehkal",
@@ -1184,7 +1184,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Board Bazar",
     about: [
       "Board Bazar is the wholesale market area around the offices of the Board of Intermediate and Secondary Education, on Jamrud Road. Traders and shoppers come here from across the city for cloth and household goods — and many of them, and their families, come to the salon in Phase 2 for hair, facials and makeup.",
-      "Traders and shoppers from Board Bazar can book around market hours: call 091-5839119 or WhatsApp 0313 9333377, say what you want and which day suits you, and the salon will set your slot and tell you the price first. Walk in any time — open 24 hours, 7 days a week, for clients from Board Bazar.",
+      "Traders and shoppers from Board Bazar can book around market hours: call 091-5839119 or WhatsApp 0313 9333377, say what you want and which day suits you, and the salon will set your slot and tell you the price first. Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Board Bazar.",
     ],
     routeHeading: "How to reach the salon from Board Bazar",
     route:
@@ -1196,11 +1196,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Board Bazar — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Board Bazar — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -1212,7 +1212,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Board Bazar — walk in any time, or book ahead for a wedding or Eid.",
+        text: "During opening hours, or book ahead for a wedding or Eid.",
       },
     ],
     servicesHeading: "Services for clients from Board Bazar",
@@ -1260,7 +1260,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About DHA Peshawar",
     about: [
       "DHA Peshawar is the Defence Housing Authority housing scheme on the southern side of Peshawar. It is a planned residential area of family homes, and its clients come to Phase 2, Hayatabad, for regular care and before weddings and Eid, the whole family booking together.",
-      "To book from DHA Peshawar, call 091-5839119 or message 0313 9333377 on WhatsApp. Tell the salon what you need and the day you can come, and it will keep a time for you and confirm the price before your appointment. Walk-ins from DHA Peshawar are welcome — open 24 hours, 7 days a week.",
+      "To book from DHA Peshawar, call 091-5839119 or message 0313 9333377 on WhatsApp. Tell the salon what you need and the day you can come, and it will keep a time for you and confirm the price before your appointment. Walk-ins from DHA Peshawar are welcome — open daily 11:00 am – 7:30 pm, 7 days a week.",
     ],
     routeHeading: "Reaching the salon from DHA Peshawar",
     route:
@@ -1272,11 +1272,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "DHA Peshawar — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "DHA Peshawar — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -1288,7 +1288,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "DHA Peshawar — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from DHA Peshawar",
@@ -1314,7 +1314,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Can I walk in, or do I need to book first?",
         answer:
-          "Walk in any day — the salon stays open 24 hours, 7 days a week. But for a wedding or Eid, or for a fixed time, book ahead by call or WhatsApp and your slot is held. Tell the salon what you want when you book, and it will confirm the time and price.",
+          "Walk in on any day — the salon is open daily 11:00 am – 7:30 pm, 7 days a week. But for a wedding or Eid, or for a fixed time, book ahead by call or WhatsApp and your slot is held. Tell the salon what you want when you book, and it will confirm the time and price.",
       },
     ],
     ctaHeading: "Book your visit from DHA Peshawar",
@@ -1336,7 +1336,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Peshawar Cantt",
     about: [
       "Peshawar Cantt is the cantonment area on the eastern side of Peshawar, around Saddar — the city's main commercial area, with its busiest shopping streets. Families from the Cantt visit the salon in Phase 2, Hayatabad, for regular care and before weddings and Eid, often the whole family together.",
-      "From the Cantt, booking takes a minute: call 091-5839119 or WhatsApp 0313 9333377, mention the service and the day that suits you, and the salon will confirm your slot and the price before your appointment. Walk in any day you like — open 24 hours, 7 days a week, for clients from Peshawar Cantt.",
+      "From the Cantt, booking takes a minute: call 091-5839119 or WhatsApp 0313 9333377, mention the service and the day that suits you, and the salon will confirm your slot and the price before your appointment. Walk in any day you like — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Peshawar Cantt.",
     ],
     routeHeading: "How to reach the salon from Peshawar Cantt",
     route:
@@ -1348,11 +1348,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Peshawar Cantt — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Peshawar Cantt — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -1364,7 +1364,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Peshawar Cantt — walk-ins welcome, or book ahead if you want a set time.",
+        text: "Welcome during opening hours, or book ahead if you want a set time.",
       },
     ],
     servicesHeading: "Services for clients from Peshawar Cantt",
@@ -1412,7 +1412,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Gulbahar",
     about: [
       "Gulbahar is one of the older residential areas of Peshawar, on the northern side of the city centre, close to the old city. It is a settled area of family homes, and its clients travel to the salon in Phase 2, Hayatabad, for regular care, and for weddings and Eid, booking as a family.",
-      "From Gulbahar, call 091-5839119 or message 0313 9333377 on WhatsApp and say which service you want and which day works for you. The salon will set a time for you and tell you the price first, so there are no surprises. Walk-ins are welcome — open 24 hours, 7 days a week, for clients from Gulbahar.",
+      "From Gulbahar, call 091-5839119 or message 0313 9333377 on WhatsApp and say which service you want and which day works for you. The salon will set a time for you and tell you the price first, so there are no surprises. Walk-ins are welcome — open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Gulbahar.",
     ],
     routeHeading: "How to reach the salon from Gulbahar",
     route:
@@ -1424,11 +1424,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Gulbahar — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Gulbahar — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -1440,7 +1440,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Gulbahar — walk in any time, or book ahead for a wedding or Eid.",
+        text: "During opening hours, or book ahead for a wedding or Eid.",
       },
     ],
     servicesHeading: "Services for clients from Gulbahar",
@@ -1466,7 +1466,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Do I need to book, or can I just walk in?",
         answer:
-          "The salon is open 24 hours, 7 days a week, so walk in whenever you like. But if you want a set time, or you are coming for a wedding or Eid, book ahead by call or WhatsApp. Tell the salon what you want at booking, and it will confirm the time and the price, so your slot is kept.",
+          "The salon is open daily 11:00 am – 7:30 pm, 7 days a week, so walk in. But if you want a set time, or you are coming for a wedding or Eid, book by call or WhatsApp. Tell the salon what you want at booking, and it will confirm the time and the price, so your slot is kept.",
       },
     ],
     ctaHeading: "Book your visit from Gulbahar",
@@ -1488,7 +1488,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Saddar",
     about: [
       "Saddar is Peshawar's main commercial area, in the Cantt — the city's busiest shopping streets, lined with shops, eateries and markets. Shoppers come here from across the city, and many of them, and their families, come to the salon in Phase 2, Hayatabad, for hair, facials and makeup.",
-      "From Saddar, book before you travel: call 091-5839119 or WhatsApp 0313 9333377, say what you want and the day you can come, and the salon will hold your slot and say the price before you come. Walk in any time you like — the salon is open 24 hours, 7 days a week, for clients from Saddar.",
+      "From Saddar, book before you travel: call 091-5839119 or WhatsApp 0313 9333377, say what you want and the day you can come, and the salon will hold your slot and say the price before you come. Walk in any time you like — the salon is open daily 11:00 am – 7:30 pm, 7 days a week, for clients from Saddar.",
     ],
     routeHeading: "How to reach the salon from Saddar",
     route:
@@ -1500,11 +1500,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Where",
-        text: "Saddar — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Hours",
-        text: "Saddar — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "Booking",
@@ -1516,7 +1516,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk in",
-        text: "Saddar — walk in any time, or book ahead for a set slot.",
+        text: "During opening hours, or book ahead for a set slot.",
       },
     ],
     servicesHeading: "Services for clients from Saddar",
@@ -1564,7 +1564,7 @@ export const LOCATIONS: LocationData[] = [
     aboutHeading: "About Warsak Road",
     about: [
       "Warsak Road runs from Peshawar north-west towards Warsak Dam, passing Regi Model Town, Regi Lalma and the northern areas of the city. Homes and small markets line it — and its families come to the salon in Phase 2, Hayatabad, for regular care, and ahead of weddings and Eid.",
-      "From anywhere along Warsak Road, call 091-5839119 or WhatsApp 0313 9333377 to book. Tell the salon what you want and when you can come, and it will confirm a time for you and the price before your appointment. Walk-ins from Warsak Road are welcome — open 24 hours, 7 days a week.",
+      "From anywhere along Warsak Road, call 091-5839119 or WhatsApp 0313 9333377 to book. Tell the salon what you want and when you can come, and it will confirm a time for you and the price before your appointment. Walk-ins from Warsak Road are welcome — open daily 11:00 am – 7:30 pm, 7 days a week.",
     ],
     routeHeading: "Reaching the salon from Warsak Road",
     route:
@@ -1576,11 +1576,11 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Address",
-        text: "Warsak Road — Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
+        text: "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124.",
       },
       {
         label: "Open",
-        text: "Warsak Road — open 24 hours, 7 days a week.",
+        text: "Daily 11:00 am – 7:30 pm, 7 days a week.",
       },
       {
         label: "To book",
@@ -1592,7 +1592,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         label: "Walk-ins",
-        text: "Warsak Road — walk-ins welcome, or book ahead if you want a set time.",
+        text: "Welcome during opening hours, or book ahead if you want a set time.",
       },
     ],
     servicesHeading: "Services for clients from Warsak Road",

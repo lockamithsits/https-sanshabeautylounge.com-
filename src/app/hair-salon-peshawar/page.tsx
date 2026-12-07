@@ -108,7 +108,7 @@ export default function HairSalonPage() {
             Styling
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-200">
-            Haircuts, blow-dry, hair wash and styling at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — plus keratin, protein and hair colour. Walk in at any hour, or book your slot today on WhatsApp at 0313 9333377 or by calling 091-5839119.
+            Haircuts, blow-dry, hair wash and styling at SanSha A Beauty Lounge in Phase 2, Hayatabad, Peshawar — plus keratin, protein and hair colour. Walk in during opening hours, or book your slot today on WhatsApp at 0313 9333377 or by calling 091-5839119.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a
@@ -147,9 +147,7 @@ export default function HairSalonPage() {
               in Phase 2, Hayatabad.
             </li>
             <li>
-              <strong>Hours:</strong> open all day, every day of the
-              week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Good for:</strong> a regular trim, a new cut, a
               blow-dry before an event, or styling for a function.

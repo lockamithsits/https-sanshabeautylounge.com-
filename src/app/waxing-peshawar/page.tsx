@@ -152,9 +152,7 @@ export default function WaxingPage() {
               Hights, Phase 2, Hayatabad — the salon in Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> open around the clock, 24
-              hours a day, 7 days a week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>First time:</strong> tell the salon it is your
               first wax — it will explain what to expect.

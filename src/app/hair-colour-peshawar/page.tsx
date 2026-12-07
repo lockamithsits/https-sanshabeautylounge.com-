@@ -149,8 +149,7 @@ export default function HairColourPage() {
               Block A, Deans Hights, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> open 24 hours, 7 days a week.
-            </li>
+              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
             <li>
               <strong>Patch test:</strong> [CONFIRM — ask when you book
               whether a patch test is needed for your colour].

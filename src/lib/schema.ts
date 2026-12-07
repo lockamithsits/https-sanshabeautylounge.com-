@@ -7,8 +7,8 @@ import { SITE } from "@/data/siteConfig";
  * Deliberately OMITTED: Review / AggregateRating (the honest Google
  * figure 3.9★ / 92 reviews is visible TEXT only — never schema),
  * priceRange (no prices confirmed — G2), geo (coordinates
- * unconfirmed — G11). openingHoursSpecification is Open 24 hours,
- * 7 days a week (owner-confirmed 2026-11-14, G1 closed).
+ * unconfirmed — G11). openingHoursSpecification is 11:00–19:30 daily
+ * (owner-confirmed 2026-12-07, G1 corrected).
  */
 
 export interface BreadcrumbItem {
@@ -54,8 +54,8 @@ export function organizationJsonLd() {
           "Saturday",
           "Sunday",
         ],
-        opens: "00:00",
-        closes: "23:59",
+        opens: "11:00",
+        closes: "19:30",
       },
     ],
     areaServed: [
