@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { REVIEWS } from "@/data/reviews";
 import { SITE } from "@/data/siteConfig";
-import {OG_IMAGE} from "@/data/photos";
-import { SITE_HERO } from "@/data/serviceGallery";
+import { HERO_IMAGE, OG_IMAGE } from "@/data/photos";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
@@ -87,7 +86,7 @@ const FAQS: Faq[] = [
   },
 ];
 
-const RECEPTION = SITE_HERO;
+const RECEPTION = HERO_IMAGE;
 
 const GROUPS: {
   key: "hair" | "makeup" | "waxing" | "facial" | "visit";

@@ -88,7 +88,7 @@ const FAQS: Faq[] = [
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
 
-const ARCH = photo("bridal-mehndi-hands-sansha-hayatabad");
+const ARCH = photo("sansha-beauty-lounge-hero-medusa");
 
 export default function BridalMehndiPage() {
   return (

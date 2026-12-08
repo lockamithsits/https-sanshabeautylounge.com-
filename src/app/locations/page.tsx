@@ -110,7 +110,7 @@ const FAQS: Faq[] = [
 ];
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
-const HERO = photo("sansha-beauty-lounge-building-exterior-hayatabad");
+const HERO = photo("sansha-beauty-lounge-hero-medusa");
 
 export default function LocationsHubPage() {
   return (

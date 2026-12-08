@@ -88,7 +88,7 @@ const FAQS: Faq[] = [
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
 
-const PHOTO = photo("party-makeup-purple-saree-sansha-hayatabad");
+const PHOTO = photo("sansha-beauty-lounge-hero-medusa");
 
 export default function PartyMakeupPage() {
   return (

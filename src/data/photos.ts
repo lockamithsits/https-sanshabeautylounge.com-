@@ -1,5 +1,11 @@
 /**
- * Photo registry — 47 real photos.
+ * Photo registry — 47 real photos + 1 hero artwork (48 entries).
+ *
+ * Hero artwork (2026-12-08): the owner-supplied hero.webp — a dark
+ * luxury portrait illustration with gold Medusa line-art. It is a
+ * STYLISED ILLUSTRATION, not a real photo of the salon or a client,
+ * and it is the hero background on every page. Its alt/caption say
+ * so plainly. It is NOT the og:image (that stays the haircut photo).
  *
  * Batch 1 (2026-11-14): the 19 salon photos the owner supplied —
  * rooms, reception, signboard, entrance. No client faces in focus.
@@ -34,7 +40,7 @@
  *
  * heroPages: routes that show this photo (the sitemap lists each photo
  * as an <image:image> entry on those routes; home lists the 14 work
- * photos + the 14 interior photos, the gallery lists all 47).
+ * photos + the 14 interior photos, the gallery lists all 48).
  */
 
 export interface Photo {
@@ -531,4 +537,44 @@ export const PHOTOS: Photo[] = [
     caption: "Hair colour products on the salon shelf.",
     heroPages: ["/", "/gallery/", "/hair-colour-peshawar/"],
   },
+  {
+    slug: "sansha-beauty-lounge-hero-medusa",
+    source: "hero.webp (owner-supplied 2026-12-08)",
+    nativeW: 1280,
+    nativeH: 690,
+    widths: [400, 680, 1280],
+    alt: "Dark luxury portrait illustration — a woman's face in shadow beside gold Medusa line-art on a black background",
+    caption:
+      "Stylised illustration for the salon — a dark portrait with gold Medusa line-art. Not a photo of the salon or a client.",
+    heroPages: [
+      "/",
+      "/body-spa-peshawar/",
+      "/bridal-makeup-peshawar/",
+      "/bridal-mehndi-peshawar/",
+      "/contact/",
+      "/cookies/",
+      "/facial-peshawar/",
+      "/gallery/",
+      "/hair-colour-peshawar/",
+      "/hair-salon-peshawar/",
+      "/keratin-treatment-peshawar/",
+      "/laser-hair-removal-peshawar/",
+      "/lashes-peshawar/",
+      "/locations/",
+      "/mani-pedi-peshawar/",
+      "/massage-peshawar/",
+      "/nails-peshawar/",
+      "/party-makeup-peshawar/",
+      "/privacy-policy/",
+      "/reviews/",
+      "/terms/",
+      "/tinting-peshawar/",
+      "/waxing-peshawar/",
+    ],
+  },
 ];
+
+/** Hero background for every page — owner-supplied 2026-12-08 (hero.webp). */
+export const HERO_IMAGE: Photo = PHOTOS.find(
+  (p) => p.slug === "sansha-beauty-lounge-hero-medusa",
+)!;
