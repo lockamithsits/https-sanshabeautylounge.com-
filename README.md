@@ -125,8 +125,7 @@ live URL after deploying.**
 
 Current prices (G2 — call/WhatsApp for prices throughout, unchanged) ·
 domain DNS (G6) · GBP claim (G10) · map geo (G11) · service
-confirmations (G12: massage types, nails, mehndi application,
-piercing) · deals (G13) · staff spellings (G3) · WhatsApp Business
+confirmations (G12: massage types, nails, mehndi application) · deals (G13) · staff spellings (G3) · WhatsApp Business
 status (G15) · booking policy (G16: walk-in vs appointment,
 ladies-only, Friday prayer break).
 **Closed for v1:** G1 hours (Open 24 hours) · G4 email

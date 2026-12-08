@@ -26,6 +26,8 @@ export const dynamic = "force-static";
  * = 24 pages.
  * Locations (L1, 2026-11-29): + /locations/ + 20 location pages
  * = 42 pages.
+ * Services removed 2026-12-08 (owner): - /piercing-peshawar/
+ * - /tag-wart-removal-peshawar/ = 40 pages.
  */
 const ROUTES: { path: string; priority: number }[] = [
   { path: "/", priority: 1.0 },
@@ -43,8 +45,6 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: "/body-spa-peshawar/", priority: 0.8 },
   { path: "/lashes-peshawar/", priority: 0.8 },
   { path: "/tinting-peshawar/", priority: 0.8 },
-  { path: "/piercing-peshawar/", priority: 0.8 },
-  { path: "/tag-wart-removal-peshawar/", priority: 0.8 },
   { path: "/nails-peshawar/", priority: 0.8 },
   { path: "/contact/", priority: 0.7 },
   { path: "/reviews/", priority: 0.6 },

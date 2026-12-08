@@ -1,19 +1,18 @@
 import type { Photo } from "@/data/photos";
 
 /**
- * Service gallery — 38 owner-supplied service illustrations, shown in
+ * Service gallery — 36 owner-supplied service illustrations, shown in
  * the "Our services in pictures" gallery directly below the hero on
  * the home page. Batch 1: 20 illustrations. Batch 2 (2026-11-16):
  * +18 — 13 confirmed services plus 5 more the owner confirmed the
  * same day (Piercing, Lashes, Tinting, Acrylic & Gel Nails).
  * Two services were removed 2026-11-18 at the owner's request —
- * their cards and pages are gone. Two more owner-supplied images
+ * their cards and pages are gone. Two more were removed 2026-12-08
+ * (Piercing, Tag/Wart Removal) at the owner's request — their cards
+ * and pages are gone. Two more owner-supplied images
  * (HydraFacial, skin peel) are NOT in the owner's confirmed list:
  * processed and staged in
  * ~/workspace/sansha-beauty-lounge/images-batch2-held/, no cards.
- * Tag/Wart Removal had a text-only card until 2026-11-16, when
- * the owner sent a photo (images.jpg, 199x185 native — never
- * upscaled); it is now a full image card in SERVICE_GALLERY.
  *
  * These are NOT the salon's real photos: they are pictures the owner
  * supplied showing what each service looks like, so a customer can
@@ -44,8 +43,8 @@ import type { Photo } from "@/data/photos";
  * [400, 800]); the glabella files stay in public/images, unreferenced.
  * Tag/Wart Removal photo (2026-11-16): the owner's images.jpg is
  * 199x185 native — kept at native size, never upscaled, widths [199].
- * It is small and will look soft on large desktop screens, but is
- * sharp on mobile where gallery cards are ~170px wide.
+ * The service was removed 2026-12-08 at the owner's request, so the
+ * file stays in public/images, unreferenced.
  *
  * One image shows branded tools (a straightener and a styling
  * spray). No brand name from that photo appears anywhere on the
@@ -496,19 +495,6 @@ export const SERVICE_GALLERY: GalleryItem[] = [
   },
   // ---- Batch 2, newly confirmed 2026-11-16 (owner's list of 20) ----
   {
-    slug: "ear-piercing-sansha-hayatabad",
-    source: "ear-piercing-3.webp",
-    nativeW: 330,
-    nativeH: 220,
-    widths: [330],
-    alt: "An ear piercing being done with a piercing gun",
-    caption: "An ear piercing in progress.",
-    heroPages: ["/"],
-    service: "Piercing",
-    text: "Ear piercing, done at the salon — ask on call or WhatsApp.",
-    href: "/piercing-peshawar/",
-  },
-  {
     slug: "lash-extensions-sansha-hayatabad",
     source: "lashes-serv-card-330x220-01.webp",
     nativeW: 330,
@@ -547,19 +533,6 @@ export const SERVICE_GALLERY: GalleryItem[] = [
     text: "Acrylic and gel nails, shaped and finished — ask on call or WhatsApp.",
     href: "/nails-peshawar/",
   },
-  {
-    slug: "tag-wart-removal-sansha-hayatabad",
-    source: "images.jpg",
-    nativeW: 199,
-    nativeH: 185,
-    widths: [199],
-    alt: "A pen-like device held against a small brown mole on a woman's cheek during a tag removal treatment",
-    caption: "A device on a small mole on the cheek.",
-    heroPages: ["/"],
-    service: "Tag/Wart Removal",
-    text: "Tag and wart removal — ask on call or WhatsApp for details.",
-    href: "/tag-wart-removal-peshawar/",
-  },
 ];
 
 /**
@@ -579,9 +552,9 @@ export const SITE_HERO = SERVICE_GALLERY.find(
  * Shown in the same "Our services in pictures" grid, styled like the
  * image cards but without a photo. No wrong image is used for them.
  * As of 2026-11-16 every confirmed service has a photo, so this list
- * is empty. Tag/Wart Removal was a text-only card until the owner
- * sent a photo (images.jpg, 199x185 native) — it is now an image
- * card above.
+ * is empty. (Tag/Wart Removal was a text-only card until the owner
+ * sent a photo, then an image card — removed 2026-12-08 at the
+ * owner's request.)
  */
 export interface TextCard {
   service: string;

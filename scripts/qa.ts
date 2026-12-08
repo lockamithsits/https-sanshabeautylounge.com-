@@ -183,8 +183,6 @@ const EXPECTED_TITLES: Record<string, string> = {
   "/bridal-mehndi-peshawar/": "Bridal Mehndi in Hayatabad, Peshawar | SanSha Beauty Lounge",
   "/lashes-peshawar/": "Lash Extensions in Peshawar | SanSha Beauty Lounge",
   "/tinting-peshawar/": "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
-  "/piercing-peshawar/": "Ear Piercing in Hayatabad Peshawar | SanSha Beauty Lounge",
-  "/tag-wart-removal-peshawar/": "Tag & Wart Removal in Peshawar | SanSha Beauty Lounge",
   "/nails-peshawar/": "Acrylic & Gel Nails in Peshawar | SanSha Beauty Lounge",
   "/gallery/": "Salon Gallery | SanSha Beauty Lounge, Hayatabad",
   "/contact/": "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
@@ -284,16 +282,6 @@ const EXPECTED_OTHER_METAS: Record<string, { text: string; min: number; max: num
     min: 140,
     max: 155,
   },
-  "/piercing-peshawar/": {
-    text: "Ear piercing in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
-    min: 140,
-    max: 155,
-  },
-  "/tag-wart-removal-peshawar/": {
-    text: "Tag and wart removal in Hayatabad, Peshawar — done at the salon in Phase 2, Hayatabad. Call 091-5839119 or WhatsApp 0313 9333377 to book a slot today.",
-    min: 140,
-    max: 155,
-  },
   "/nails-peshawar/": {
     text: "Acrylic and gel nails in Hayatabad, Peshawar — shaped and finished at the salon. Call 091-5839119 or WhatsApp 0313 9333377 to book your slot today.",
     min: 140,
@@ -367,8 +355,8 @@ for (const [route, html] of htmlByPath) {
   }
 }
 console.log(`FAQ pages: ${faqPages}, total FAQ answers: ${faqTotal}`);
-if (faqTotal !== 202) fail(`expected 202 FAQ answers (139 + 21 location pages × 3), got ${faqTotal}`);
-else pass("139 FAQ answers total (109 + 5 new pages × 6)");
+if (faqTotal !== 190) fail(`expected 190 FAQ answers (127 + 21 location pages × 3), got ${faqTotal}`);
+else pass("127 FAQ answers total (139 minus 2 removed pages × 6)");
 
 // ---------- 3. broken internal links ----------
 section("3. Broken internal links");
@@ -766,8 +754,8 @@ section("12. Images (photos + og image)");
   const GALLERY: RegPhoto[] = parseRegistry(galleryText);
   if (PHOTOS.length === 47) pass("photo registry: 47 photos (33 salon + 14 work)");
   else fail(`photo registry: ${PHOTOS.length} photos (expected 47)`);
-  if (GALLERY.length === 38) pass("gallery registry: 38 illustrations");
-  else fail(`gallery registry: ${GALLERY.length} illustrations (expected 38)`);
+  if (GALLERY.length === 36) pass("gallery registry: 36 illustrations");
+  else fail(`gallery registry: ${GALLERY.length} illustrations (expected 36)`);
   PHOTOS.push(...GALLERY);
   const bySlug = new Map(PHOTOS.map((p) => [p.slug, p]));
 

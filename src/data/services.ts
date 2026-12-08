@@ -1,12 +1,13 @@
 /**
- * The 18 confirmed services — the owner's list, 2026-11-16,
- * minus two removed 2026-11-18 at the owner's request.
+ * The 16 confirmed services — the owner's list, 2026-11-16,
+ * minus two removed 2026-11-18 and two more removed 2026-12-08
+ * (Piercing, Tag/Wart Removal) at the owner's request.
  *
  * SINGLE SOURCE OF TRUTH for the service links in the header menu
  * (Services dropdown + mobile accordion) and the footer Services
  * column, so the two never drift apart.
  *
- * 17 service pages exist. Each service links to its own page
+ * 15 service pages exist. Each service links to its own page
  * where one exists; the other 7 link to the CLOSEST existing page
  * (marked below) — never to a page that does not exist. Those 7
  * need dedicated pages if the owner wants them; this file only
@@ -43,7 +44,5 @@ export const SERVICE_NAV_LINKS: ServiceNavLink[] = [
   { label: "Makeup", href: "/party-makeup-peshawar/", closestPage: false },
   { label: "Face Laser", href: "/laser-hair-removal-peshawar/", closestPage: false },
   { label: "Body Laser", href: "/laser-hair-removal-peshawar/", closestPage: false },
-  { label: "Piercing", href: "/piercing-peshawar/", closestPage: false },
   { label: "Mehndi", href: "/bridal-mehndi-peshawar/", closestPage: false },
-  { label: "Tag/Wart Removal", href: "/tag-wart-removal-peshawar/", closestPage: false },
 ];

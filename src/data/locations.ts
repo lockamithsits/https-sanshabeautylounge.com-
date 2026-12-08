@@ -85,7 +85,6 @@ function groups(
         "Threading",
         "Face Laser",
         "Body Laser",
-        "Tag/Wart Removal",
       ].map(serviceByLabel),
     },
     {
@@ -98,7 +97,7 @@ function groups(
     {
       heading: "Makeup & more",
       intro: makeupIntro,
-      services: ["Makeup", "Mehndi", "Lashes", "Tinting", "Piercing"].map(
+      services: ["Makeup", "Mehndi", "Lashes", "Tinting"].map(
         serviceByLabel,
       ),
     },
@@ -158,7 +157,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, colour and keratin treatments, booked by clients from Hayatabad.",
       "Facials, waxing, threading and laser, done for clients from Hayatabad.",
       "Manicures, pedicures, nails and massage for clients from Hayatabad.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Hayatabad.",
+      "Makeup, mehndi, lashes, tinting for clients from Hayatabad.",
     ),
     faqs: [
       {
@@ -234,7 +233,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Phase 1 come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Phase 1.",
       "Manicure, pedicure, nails and massage, booked by clients from Phase 1.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Phase 1.",
+      "Makeup, mehndi, lashes, tinting for clients from Phase 1.",
     ),
     faqs: [
       {
@@ -310,7 +309,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, styling, colour and keratin — done in Phase 2, for clients from Phase 2.",
       "Facials, waxing, threading and laser at the salon in Phase 2.",
       "Manicures, pedicures, nails and massage for clients from Phase 2.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Phase 2.",
+      "Makeup, mehndi, lashes, tinting for clients from Phase 2.",
     ),
     faqs: [
       {
@@ -386,7 +385,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Phase 3.",
       "From Phase 3, clients come for facials, waxing, threading and laser.",
       "Manicure, pedicure, nails and massage for clients from Phase 3.",
-      "Makeup, mehndi, lashes, tinting and piercing, booked by clients from Phase 3.",
+      "Makeup, mehndi, lashes, tinting, booked by clients from Phase 3.",
     ),
     faqs: [
       {
@@ -462,7 +461,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Phase 4 come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Phase 4.",
       "Manicure, pedicure, nails and massage, booked by clients from Phase 4.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Phase 4.",
+      "Makeup, mehndi, lashes, tinting for clients from Phase 4.",
     ),
     faqs: [
       {
@@ -538,7 +537,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Phase 5.",
       "Facials, waxing, threading and laser, done for clients from Phase 5.",
       "From Phase 5, clients come for manicure, pedicure, nails and massage.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Phase 5.",
+      "Makeup, mehndi, lashes, tinting for clients from Phase 5.",
     ),
     faqs: [
       {
@@ -614,7 +613,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Phase 6 come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Phase 6.",
       "Manicure, pedicure, nails and massage, booked by clients from Phase 6.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Phase 6.",
+      "Makeup, mehndi, lashes, tinting for clients from Phase 6.",
     ),
     faqs: [
       {
@@ -690,7 +689,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Phase 7.",
       "Facials, waxing, threading and laser, done for clients from Phase 7.",
       "Manicure, pedicure, nails and massage for clients from Phase 7.",
-      "From Phase 7, clients come for makeup, mehndi, lashes, tinting and piercing.",
+      "From Phase 7, clients come for makeup, mehndi, lashes and tinting.",
     ),
     faqs: [
       {
@@ -766,7 +765,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Karkhano Market.",
       "Facials, waxing, threading and laser, done for clients from Karkhano Market.",
       "Manicure, pedicure, nails and massage for clients from Karkhano Market.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Karkhano Market.",
+      "Makeup, mehndi, lashes, tinting for clients from Karkhano Market.",
     ),
     faqs: [
       {
@@ -842,7 +841,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Jamrud Road come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Jamrud Road.",
       "Manicure, pedicure, nails and massage, booked by clients from Jamrud Road.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Jamrud Road.",
+      "Makeup, mehndi, lashes, tinting for clients from Jamrud Road.",
     ),
     faqs: [
       {
@@ -918,7 +917,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Regi Model Town.",
       "Facials, waxing, threading and laser, done for clients from Regi Model Town.",
       "Manicure, pedicure, nails and massage for clients from Regi Model Town.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Regi Model Town.",
+      "Makeup, mehndi, lashes, tinting for clients from Regi Model Town.",
     ),
     faqs: [
       {
@@ -994,7 +993,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Regi Lalma come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Regi Lalma.",
       "Manicure, pedicure, nails and massage, booked by clients from Regi Lalma.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Regi Lalma.",
+      "Makeup, mehndi, lashes, tinting for clients from Regi Lalma.",
     ),
     faqs: [
       {
@@ -1070,7 +1069,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from University Town.",
       "Facials, waxing, threading and laser, done for clients from University Town.",
       "Manicure, pedicure, nails and massage for clients from University Town.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from University Town.",
+      "Makeup, mehndi, lashes, tinting for clients from University Town.",
     ),
     faqs: [
       {
@@ -1146,7 +1145,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Tehkal come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Tehkal.",
       "Manicure, pedicure, nails and massage, booked by clients from Tehkal.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Tehkal.",
+      "Makeup, mehndi, lashes, tinting for clients from Tehkal.",
     ),
     faqs: [
       {
@@ -1222,7 +1221,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Board Bazar.",
       "Facials, waxing, threading and laser, done for clients from Board Bazar.",
       "Manicure, pedicure, nails and massage for clients from Board Bazar.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Board Bazar.",
+      "Makeup, mehndi, lashes, tinting for clients from Board Bazar.",
     ),
     faqs: [
       {
@@ -1298,7 +1297,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from DHA Peshawar come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from DHA Peshawar.",
       "Manicure, pedicure, nails and massage, booked by clients from DHA Peshawar.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from DHA Peshawar.",
+      "Makeup, mehndi, lashes, tinting for clients from DHA Peshawar.",
     ),
     faqs: [
       {
@@ -1374,7 +1373,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Peshawar Cantt.",
       "Facials, waxing, threading and laser, done for clients from Peshawar Cantt.",
       "Manicure, pedicure, nails and massage for clients from Peshawar Cantt.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Peshawar Cantt.",
+      "Makeup, mehndi, lashes, tinting for clients from Peshawar Cantt.",
     ),
     faqs: [
       {
@@ -1450,7 +1449,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Gulbahar come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Gulbahar.",
       "Manicure, pedicure, nails and massage, booked by clients from Gulbahar.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Gulbahar.",
+      "Makeup, mehndi, lashes, tinting for clients from Gulbahar.",
     ),
     faqs: [
       {
@@ -1526,7 +1525,7 @@ export const LOCATIONS: LocationData[] = [
       "Haircuts, hair colour and keratin, booked by clients from Saddar.",
       "Facials, waxing, threading and laser, done for clients from Saddar.",
       "Manicure, pedicure, nails and massage for clients from Saddar.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Saddar.",
+      "Makeup, mehndi, lashes, tinting for clients from Saddar.",
     ),
     faqs: [
       {
@@ -1602,7 +1601,7 @@ export const LOCATIONS: LocationData[] = [
       "Clients from Warsak Road come for haircuts, colour and keratin.",
       "Facials, waxing, threading and laser for clients from Warsak Road.",
       "Manicure, pedicure, nails and massage, booked by clients from Warsak Road.",
-      "Makeup, mehndi, lashes, tinting and piercing for clients from Warsak Road.",
+      "Makeup, mehndi, lashes, tinting for clients from Warsak Road.",
     ),
     faqs: [
       {
