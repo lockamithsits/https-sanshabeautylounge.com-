@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SITE } from "@/data/siteConfig";
 import { OG_IMAGE, PHOTOS } from "@/data/photos";
 import { REVIEWS } from "@/data/reviews";
-import {SERVICE_GALLERY, SERVICE_TEXT_CARDS, SITE_HERO} from "@/data/serviceGallery";
+import {HOME_GALLERY, SERVICE_GALLERY, SERVICE_TEXT_CARDS, SITE_HERO} from "@/data/serviceGallery";
 import JsonLd from "@/components/JsonLd";
 import FAQSection from "@/components/FAQ";
 import CallCTA from "@/components/CallCTA";
@@ -330,12 +330,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our services in pictures — 38 owner-supplied service
-          illustrations, directly below the hero. Each image card:
-          image + accurate service name + a short description of the
-          service + a link to the service page. Every service on the
-          owner's list now has its own page, so every card links.
-          The intro says plainly that these are pictures of the
+      {/* Our services in pictures — the owner's 7 best service
+          illustrations, directly below the hero (owner order
+          2026-12-08). The other 29 illustrations live on the gallery
+          page. Each image card: image + accurate service name + a
+          short description of the service + a link to the service
+          page. The intro says plainly that these are pictures of the
           service, not photos of this salon's work — the salon's real
           photos of its work are in "Our recent work" further down the page. */}
       <section className="mx-auto max-w-6xl px-4 pt-12">
@@ -352,11 +352,15 @@ export default function HomePage() {
           <Link href="#recent-work" className="font-medium text-brand-700 underline hover:text-brand-900">
             Our recent work
           </Link>{" "}
-          further down this page. Every service on our list has a
-          photo below.
+          further down this page. Seven of our best are below. The
+          other 29 services are pictured in the{" "}
+          <Link href="/gallery/" className="font-medium text-brand-700 underline hover:text-brand-900">
+            salon gallery
+          </Link>
+          .
         </p>
         <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {SERVICE_GALLERY.map((g) => {
+          {HOME_GALLERY.map((g) => {
             const card = (
               <>
                 <div className="lux-img-zoom">

@@ -548,6 +548,29 @@ export const SITE_HERO = SERVICE_GALLERY.find(
 )!;
 
 /**
+ * Home page shows only the owner's 7 best service illustrations
+ * (owner order 2026-12-08). The other 29 live on the gallery page.
+ * The registry stays 36 — this only controls where each card renders.
+ */
+export const HOME_GALLERY_SLUGS: string[] = [
+  "bridal-makeup-sansha-hayatabad",
+  "bridal-mehndi-hand-sansha-hayatabad",
+  "party-makeup-application-sansha-hayatabad",
+  "balayage-hair-colour-sansha-hayatabad",
+  "spa-facial-treatment-sansha-hayatabad",
+  "lash-extensions-sansha-hayatabad",
+  "acrylic-gel-nails-sansha-hayatabad",
+];
+
+export const HOME_GALLERY: GalleryItem[] = SERVICE_GALLERY.filter((g) =>
+  HOME_GALLERY_SLUGS.includes(g.slug),
+);
+
+export const GALLERY_REST: GalleryItem[] = SERVICE_GALLERY.filter(
+  (g) => !HOME_GALLERY_SLUGS.includes(g.slug),
+);
+
+/**
  * Text-only gallery cards — confirmed services with no image supplied.
  * Shown in the same "Our services in pictures" grid, styled like the
  * image cards but without a photo. No wrong image is used for them.

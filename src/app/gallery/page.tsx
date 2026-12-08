@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/data/siteConfig";
 import { OG_IMAGE, PHOTOS } from "@/data/photos";
-import { SITE_HERO } from "@/data/serviceGallery";
+import { GALLERY_REST, SITE_HERO } from "@/data/serviceGallery";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
@@ -405,13 +405,21 @@ export default function GalleryPage() {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href="#service-illustrations"
+                className="inline-flex min-h-11 items-center rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-brand-900 transition-colors hover:border-accent-500"
+              >
+                Service illustrations
+              </a>
+            </li>
           </ul>
         </nav>
 
         <div className="page-content">
           <h2>What you will see in these photos</h2>
           <p>
-            Every photo on this page was taken inside or outside the
+            Every photo in the groups below was taken inside or outside the
             salon in Phase 2, Hayatabad — the same rooms you will sit
             in when you visit. There are no stock photos here, and no
             photos borrowed from another salon: the arch over the
@@ -455,6 +463,91 @@ export default function GalleryPage() {
             </div>
           </div>
         ))}
+
+        {/* Service illustrations — the 29 services not on the home
+            page (owner order 2026-12-08: only the 7 best on home).
+            These are illustrations of what each service looks like,
+            NOT photos of the salon or its clients — the real photos
+            are in the groups above. Same card as the home grid. */}
+        <div id="service-illustrations" className="mt-12 scroll-mt-40">
+          <h2 className="lux-h2">
+            Service illustrations
+          </h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            The other 29 services, in pictures. These are illustrations
+            of what each service looks like — not photos of our salon
+            or our clients. The seven best are on the{" "}
+            <Link href="/" className="font-medium text-brand-700 underline hover:text-brand-900">
+              home page
+            </Link>
+            ; these are the rest. Each one links to its service page.
+          </p>
+          <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+            {GALLERY_REST.map((g) => {
+              const card = (
+                <>
+                  <div className="lux-img-zoom">
+                    <Photo
+                      photo={g}
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
+                      className="aspect-[4/5] w-full object-cover"
+                    />
+                  </div>
+                  <span className="flex flex-col p-4">
+                    <span className="text-base font-bold text-brand-900">
+                      {g.service}
+                    </span>
+                    <span className="mt-1 text-xs font-semibold tracking-wide text-accent-600 uppercase">
+                      Illustration
+                    </span>
+                    <span className="mt-1 text-sm leading-relaxed text-ink">
+                      {g.text}
+                    </span>
+                    {g.href && (
+                      <span className="mt-2 text-sm font-semibold text-accent-600">
+                        Learn more →
+                      </span>
+                    )}
+                  </span>
+                </>
+              );
+              const booking = (
+                <div className="mt-auto flex flex-wrap items-center gap-1 border-t border-slate-200 px-4 py-1 text-sm font-semibold">
+                  <a
+                    href={SITE.phoneHref}
+                    className="inline-flex min-h-11 items-center text-accent-600 hover:text-brand-900"
+                  >
+                    Call to book
+                  </a>
+                  <span aria-hidden="true" className="text-slate-400">
+                    ·
+                  </span>
+                  <a
+                    href={SITE.whatsappHref}
+                    className="inline-flex min-h-11 items-center text-accent-600 hover:text-brand-900"
+                  >
+                    WhatsApp
+                  </a>
+                </div>
+              );
+              const cardClass =
+                "lux-card lux-lift flex min-h-11 flex-col overflow-hidden hover:border-accent-500";
+              return g.href ? (
+                <article key={g.slug} className={cardClass}>
+                  <Link href={g.href} className="flex flex-col">
+                    {card}
+                  </Link>
+                  {booking}
+                </article>
+              ) : (
+                <article key={g.slug} className={cardClass}>
+                  {card}
+                  {booking}
+                </article>
+              );
+            })}
+          </div>
+        </div>
 
         <div className="page-content">
           <h2>Planning your visit from the photos</h2>
