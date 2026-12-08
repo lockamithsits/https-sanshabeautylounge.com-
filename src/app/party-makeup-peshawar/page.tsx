@@ -151,7 +151,7 @@ export default function PartyMakeupPage() {
               Shop No. 4, Block A, Deans Hights.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Group bookings:</strong> [CONFIRM — ask on
               WhatsApp if you want makeup for more than one person].

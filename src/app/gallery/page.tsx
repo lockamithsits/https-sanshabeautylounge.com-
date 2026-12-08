@@ -56,7 +56,7 @@ const FAQS: Faq[] = [
   {
     question: "Can I visit the salon before I book?",
     answer:
-      "Yes — walk in during opening hours. The salon is open daily 11:00 am – 7:30 pm, 7 days a week, and you can look around, ask about a service and get a price before you decide. If you want to see a particular room, ask when you arrive and the salon will show you.",
+      "Yes — walk in during opening hours. The salon is open daily 10:00 am – 7:30 pm, 7 days a week, and you can look around, ask about a service and get a price before you decide. If you want to see a particular room, ask when you arrive and the salon will show you.",
   },
   {
     question: "Do the photos show treatments being done?",
@@ -81,7 +81,7 @@ const FAQS: Faq[] = [
   {
     question: "Where is the salon?",
     answer:
-      "The salon is in Phase 2, Hayatabad — Shop No. 4, Block A, Deans Hights, Peshawar 25124. Ring 091-5839119 or WhatsApp 0313 9333377 and the salon will talk you in, or open the map on the contact page. It is open daily 11:00 am – 7:30 pm, 7 days a week, so come during opening hours.",
+      "The salon is in Phase 2, Hayatabad — Shop No. 4, Block A, Deans Hights, Peshawar 25124. Ring 091-5839119 or WhatsApp 0313 9333377 and the salon will talk you in, or open the map on the contact page. It is open daily 10:00 am – 7:30 pm, 7 days a week, so come during opening hours.",
   },
 ];
 
@@ -230,7 +230,7 @@ const GROUPS: {
     id: "the-entrance",
     heading: "The entrance",
     intro:
-      "The salon's entrance is dressed with a flower arch and fairy lights, and at night it is the brightest thing on the street. These photos were taken after dark, when the arch is lit — it is the same arch on the home page, and it is how most clients first find the salon. The board by the door says the salon is open, and it is: daily 11:00 am – 7:30 pm.",
+      "The salon's entrance is dressed with a flower arch and fairy lights, and at night it is the brightest thing on the street. These photos were taken after dark, when the arch is lit — it is the same arch on the home page, and it is how most clients first find the salon. The board by the door says the salon is open, and it is: daily 10:00 am – 7:30 pm.",
     photos: [
       {
         slug: "sansha-beauty-lounge-entrance-floral-arch-night",
@@ -388,7 +388,7 @@ export default function GalleryPage() {
               4, Block A, Deans Hights, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
           </ul>
         </div>
 
@@ -488,7 +488,7 @@ export default function GalleryPage() {
             for the services themselves.
           </p>
           <p>
-            The salon is open daily 11:00 am – 7:30 pm, 7 days a week. The arch is lit after dark, and the rooms are the same rooms whenever you visit.
+            The salon is open daily 10:00 am – 7:30 pm, 7 days a week. The arch is lit after dark, and the rooms are the same rooms whenever you visit.
             If you want to see a particular room before you book,
             ask when you arrive and the salon will show you. And if
             you take a photo of your own hair or makeup after your

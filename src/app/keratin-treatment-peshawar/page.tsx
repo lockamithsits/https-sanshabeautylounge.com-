@@ -151,7 +151,7 @@ export default function KeratinPage() {
               us at Shop No. 4, Block A, Deans Hights.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Hair spa:</strong> [CONFIRM — ask when you book;
               not confirmed as a standing offer yet].

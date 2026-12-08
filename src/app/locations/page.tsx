@@ -100,7 +100,7 @@ const FAQS: Faq[] = [
   {
     question: "Can I just walk in?",
     answer:
-      "Walk in during opening hours — open daily 11:00 am – 7:30 pm, 7 days a week. If a wedding or Eid is coming, or you want a set time, book ahead on call or WhatsApp and the salon will keep your slot. Say what you want when you book, and the salon confirms the time and the price.",
+      "Walk in during opening hours — open daily 10:00 am – 7:30 pm, 7 days a week. If a wedding or Eid is coming, or you want a set time, book ahead on call or WhatsApp and the salon will keep your slot. Say what you want when you book, and the salon confirms the time and the price.",
   },
   {
     question: "How much does a service cost?",
@@ -187,7 +187,7 @@ export default function LocationsHubPage() {
         <div className="mt-12">
           <CallCTA
             heading="Visit the salon"
-            text="Walk in during opening hours — the salon is open daily 11:00 am – 7:30 pm, 7 days a week. Or call or WhatsApp and we will keep a time for you."
+            text="Walk in during opening hours — the salon is open daily 10:00 am – 7:30 pm, 7 days a week. Or call or WhatsApp and we will keep a time for you."
           />
         </div>
       </div>

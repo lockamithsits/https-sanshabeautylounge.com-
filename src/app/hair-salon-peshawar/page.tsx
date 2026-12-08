@@ -147,7 +147,7 @@ export default function HairSalonPage() {
               in Phase 2, Hayatabad.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Good for:</strong> a regular trim, a new cut, a
               blow-dry before an event, or styling for a function.

@@ -141,7 +141,7 @@ export default function TintingPage() {
               <strong>Prices:</strong> the salon prices a tint when you book — there is no set list.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Tint shades:</strong> [CONFIRM — ask when you
               book which tint shades you can choose from].

@@ -15,8 +15,8 @@
  *
  * OWNER-CONFIRMED 2026-11-14 (G1 hours, G4 email, G5 spelling —
  * all closed):
- * - Hours: Open daily 11:00 am – 7:30 pm, 7 days a week — CORRECTED 2026-12-07 (G1 corrected; owner's word
- *   supersedes the conflicting Weddme / Peekaboo / Google Maps hours).
+ * - Hours: Open daily 10:00 am – 7:30 pm, 7 days a week — opening CORRECTED to 10:00 am 2026-12-08 (owner's word;
+ *   supersedes 11:00 am from 2026-12-07, G1).
  * - Address spelling "Deans Hights" — RESOLVED 2026-11-14 (G5 closed:
  *   owner pasted the Google listing: "Deans Hights, Phase-2 Phase 2
  *   Hayatabad, Peshawar, 25124"). NAP matches the Google profile; the
@@ -48,19 +48,19 @@ export const SITE = {
   email: "sansha.lounge@gmail.com",
   emailHref: "mailto:sansha.lounge@gmail.com",
 
-  /** Opening hours — open daily 11:00 am – 7:30 pm, 7 days a week.
+  /** Opening hours — open daily 10:00 am – 7:30 pm, 7 days a week.
    *  Owner-confirmed 2026-12-07 (GBP hours; G1 corrected — the old
    *  24-hour claim was wrong). */
-  hours: "Open daily 11:00 am – 7:30 pm",
-  hoursLong: "Open daily 11:00 am – 7:30 pm, 7 days a week",
+  hours: "Open daily 10:00 am – 7:30 pm",
+  hoursLong: "Open daily 10:00 am – 7:30 pm, 7 days a week",
   hoursTable: [
-    { day: "Monday", hours: "11:00 am – 7:30 pm" },
-    { day: "Tuesday", hours: "11:00 am – 7:30 pm" },
-    { day: "Wednesday", hours: "11:00 am – 7:30 pm" },
-    { day: "Thursday", hours: "11:00 am – 7:30 pm" },
-    { day: "Friday", hours: "11:00 am – 7:30 pm" },
-    { day: "Saturday", hours: "11:00 am – 7:30 pm" },
-    { day: "Sunday", hours: "11:00 am – 7:30 pm" },
+    { day: "Monday", hours: "10:00 am – 7:30 pm" },
+    { day: "Tuesday", hours: "10:00 am – 7:30 pm" },
+    { day: "Wednesday", hours: "10:00 am – 7:30 pm" },
+    { day: "Thursday", hours: "10:00 am – 7:30 pm" },
+    { day: "Friday", hours: "10:00 am – 7:30 pm" },
+    { day: "Saturday", hours: "10:00 am – 7:30 pm" },
+    { day: "Sunday", hours: "10:00 am – 7:30 pm" },
   ] as const,
 
   /** Walk-in salon (clients come to the salon) — never claim home

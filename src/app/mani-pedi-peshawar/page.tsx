@@ -151,7 +151,7 @@ export default function ManiPediPage() {
               Block A, Deans Hights, Phase 2, Hayatabad, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Nail art:</strong> [CONFIRM — ask on WhatsApp
               before you book whether nail art is available].

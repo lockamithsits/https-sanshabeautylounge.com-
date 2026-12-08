@@ -151,7 +151,7 @@ export default function FacialsPage() {
               Hights, Phase 2, Hayatabad, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Facial menu:</strong> [CONFIRM — ask when you
               book whether the facial you want is on the current menu].

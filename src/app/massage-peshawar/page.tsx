@@ -63,7 +63,7 @@ const FAQS: Faq[] = [
   {
     question: "How do I book a massage?",
     answer:
-      "Choose a day, then call 091-5839119 or send a WhatsApp message to 0313 9333377. The salon confirms the time and gives you the price first, so there is nothing extra to pay when you arrive. Walk in if you prefer — the salon is open daily 11:00 am – 7:30 pm, 7 days a week.",
+      "Choose a day, then call 091-5839119 or send a WhatsApp message to 0313 9333377. The salon confirms the time and gives you the price first, so there is nothing extra to pay when you arrive. Walk in if you prefer — the salon is open daily 10:00 am – 7:30 pm, 7 days a week.",
   },
   {
     question: "Can I book a massage before a wedding or Eid?",
@@ -149,7 +149,7 @@ export default function MassagePage() {
               Hights, Phase 2, Hayatabad, Peshawar.
             </li>
             <li>
-              <strong>Hours:</strong> Open daily 11:00 am – 7:30 pm.</li>
+              <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>
             <li>
               <strong>Massage types:</strong> [CONFIRM — ask when you
               book which massages the salon offers].
