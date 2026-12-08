@@ -37,8 +37,20 @@ export default function Header() {
 
   // Shrink the header on scroll: logo 96px -> 64px, tighter row padding.
   // The at-top size stays 96px — the owner asked a third time for a bigger logo.
+  // HYSTERESIS (2026-12-08, desktop tremble fix): the old single
+  // threshold (scrollY > 24) flipped the header every time the scroll
+  // position wobbled across 24px — a trackpad slow-scroll or small
+  // wheel deltas near the top made the header grow/shrink 20+ times
+  // in 2 seconds, and the whole page bobbed with it (the header is
+  // sticky and in-flow, so every 40px height change moves all content
+  // below it). Shrink only past 48px, grow back only below 16px: the
+  // 32px dead band means small wobbles can never flip it twice, and
+  // the two visual states (96px at top, 64px scrolled) are unchanged.
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled((prev) => (prev ? y > 16 : y > 48));
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
