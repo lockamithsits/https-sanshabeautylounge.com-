@@ -52,6 +52,11 @@ export interface Photo {
   nativeH: number;
   /** Widths generated (never above nativeW). */
   widths: number[];
+  /** Slug of a portrait crop served on small screens via art
+   * direction (<source media>), when set. The hero Medusa has one
+   * (2026-12-08): the landscape portrait is sliced to a thin strip
+   * on phones, so the mobile crop keeps the face fully visible. */
+  mobileSlug?: string;
   alt: string;
   caption: string;
   /** Routes that show this photo. */
@@ -543,7 +548,43 @@ export const PHOTOS: Photo[] = [
     nativeW: 1280,
     nativeH: 690,
     widths: [400, 680, 1280],
+    mobileSlug: "sansha-beauty-lounge-hero-medusa-mobile",
     alt: "Dark luxury portrait illustration — a woman's face in shadow beside gold Medusa line-art on a black background",
+    caption:
+      "Stylised illustration for the salon — a dark portrait with gold Medusa line-art. Not a photo of the salon or a client.",
+    heroPages: [
+      "/",
+      "/body-spa-peshawar/",
+      "/bridal-makeup-peshawar/",
+      "/bridal-mehndi-peshawar/",
+      "/contact/",
+      "/cookies/",
+      "/facial-peshawar/",
+      "/gallery/",
+      "/hair-colour-peshawar/",
+      "/hair-salon-peshawar/",
+      "/keratin-treatment-peshawar/",
+      "/laser-hair-removal-peshawar/",
+      "/lashes-peshawar/",
+      "/locations/",
+      "/mani-pedi-peshawar/",
+      "/massage-peshawar/",
+      "/nails-peshawar/",
+      "/party-makeup-peshawar/",
+      "/privacy-policy/",
+      "/reviews/",
+      "/terms/",
+      "/tinting-peshawar/",
+      "/waxing-peshawar/",
+    ],
+  },
+  {
+    slug: "sansha-beauty-lounge-hero-medusa-mobile",
+    source: "hero.webp (owner-supplied 2026-12-08) — portrait crop for phones, 2026-12-08",
+    nativeW: 800,
+    nativeH: 1000,
+    widths: [400, 800],
+    alt: "Dark luxury portrait illustration — a woman's face in shadow with gold Medusa line-art at the edge, cropped for phones",
     caption:
       "Stylised illustration for the salon — a dark portrait with gold Medusa line-art. Not a photo of the salon or a client.",
     heroPages: [

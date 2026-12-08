@@ -84,11 +84,11 @@ const HERO = photo("sansha-beauty-lounge-hero-medusa");
 /**
  * Service categories — SanSha's 16 services grouped into six
  * categories (luxury black home redesign, owner order 2026-12-08).
- * Each card links to the category's main service page. The images
- * are the owner's service illustrations, labelled "Illustration"
- * on the card — five are from the 7 on home; Waxing uses the
- * leg-waxing illustration already shown on home. The 7-best grid
- * below shows all seven.
+ * Each card links to the category's main service page. The cards
+ * are text-only (owner order 2026-12-08: home keeps only the
+ * important images) — the service illustrations live in the
+ * 7-best grid below and on the gallery page, so the category
+ * images are not repeated here.
  */
 const CATEGORIES = [
   {
@@ -96,42 +96,36 @@ const CATEGORIES = [
     tagline: "Cut, colour, styling and keratin",
     services: ["Haircut & Styling", "Hair Colour & Balayage", "Keratin Treatment", "Hair Treatment"],
     href: "/hair-salon-peshawar/",
-    photo: "balayage-hair-colour-sansha-hayatabad",
   },
   {
     label: "Nails",
     tagline: "Manicure, pedicure and nails",
     services: ["Manicure", "Pedicure", "Acrylic & Gel Nails"],
     href: "/mani-pedi-peshawar/",
-    photo: "acrylic-gel-nails-sansha-hayatabad",
   },
   {
     label: "Brows & Lashes",
     tagline: "Lash extensions, brow tinting and threading",
     services: ["Lash Extensions", "Eyebrow Tinting", "Threading"],
     href: "/lashes-peshawar/",
-    photo: "lash-extensions-sansha-hayatabad",
   },
   {
     label: "Makeup",
     tagline: "Bridal, party and everyday makeup",
     services: ["Bridal Makeup", "Party Makeup", "Bridal Mehndi"],
     href: "/bridal-makeup-peshawar/",
-    photo: "bridal-makeup-sansha-hayatabad",
   },
   {
     label: "Waxing",
     tagline: "Waxing for arms, legs, face and underarms",
     services: ["Waxing"],
     href: "/waxing-peshawar/",
-    photo: "leg-waxing-sansha-hayatabad",
   },
   {
     label: "Facial & Skin",
     tagline: "Facials, laser and massage",
     services: ["Facial", "Face Laser", "Body Laser", "Massage"],
     href: "/facial-peshawar/",
-    photo: "spa-facial-treatment-sansha-hayatabad",
   },
 ];
 
@@ -150,44 +144,16 @@ const HOME_REVIEWS = REVIEWS.filter((r) =>
   ].includes(r.name),
 );
 
-/** Our recent work: 14 real photos of the salon's work — bridal
- * looks, hair colour, curls and mehndi — each tagged with the
- * service it shows. */
+/** Our recent work — four highlights of the salon's real work
+ * (owner order 2026-12-08: home keeps only the important images).
+ * One bridal look, one mehndi, one hair colour, one curls/blowdry
+ * — each tagged with the service it shows. The other ten recent-work
+ * photos live on the gallery page. */
 const COLLECTIONS: { slug: string; service: string }[] = [
-  { slug: "bridal-makeup-nath-sansha-hayatabad", service: "Bridal Makeup" },
-  { slug: "bridal-makeup-hairdo-sansha-hayatabad", service: "Bridal Makeup" },
   { slug: "bridal-makeup-green-lehenga-sansha-hayatabad", service: "Bridal Makeup" },
-  { slug: "bridal-makeup-red-sansha-hayatabad", service: "Bridal Makeup" },
-  { slug: "bridal-makeup-maroon-velvet-sansha-hayatabad", service: "Bridal Makeup" },
-  { slug: "party-makeup-purple-saree-sansha-hayatabad", service: "Party Makeup" },
-  { slug: "party-makeup-purple-saree-door-sansha-hayatabad", service: "Party Makeup" },
   { slug: "bridal-mehndi-hands-sansha-hayatabad", service: "Bridal Mehndi" },
-  { slug: "bridal-mehndi-feet-sansha-hayatabad", service: "Bridal Mehndi" },
   { slug: "hair-colour-red-sansha-hayatabad", service: "Hair Colour & Balayage" },
-  { slug: "hair-colour-highlights-sansha-hayatabad", service: "Hair Colour & Balayage" },
   { slug: "hair-curls-blowdry-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "haircut-short-bob-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "hair-blowdry-smooth-sansha-hayatabad", service: "Hair Salon" },
-];
-
-/** Inside the salon: 14 new interior photos the owner supplied
- * 2026-11-20 — styling chairs, laser room, facial/waxing/pedicure
- * rooms and product shelves — each tagged with the service it shows. */
-const INSIDE_SALON: { slug: string; service: string }[] = [
-  { slug: "salon-hair-styling-floor-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-hair-chairs-mirror-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-hair-floor-wide-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-hair-products-shelf-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-laser-treatment-room-sansha-hayatabad", service: "Laser Hair Removal" },
-  { slug: "salon-hair-chairs-close-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-hair-styling-station-sansha-hayatabad", service: "Hair Salon" },
-  { slug: "salon-bridal-lehenga-sansha-hayatabad", service: "Bridal Makeup" },
-  { slug: "salon-facial-room-bed-sansha-hayatabad", service: "Facials" },
-  { slug: "salon-waxing-room-bed-sansha-hayatabad", service: "Waxing & Threading" },
-  { slug: "salon-pedicure-room-chairs-sansha-hayatabad", service: "Manicure & Pedicure" },
-  { slug: "salon-facial-room-sink-sansha-hayatabad", service: "Facials" },
-  { slug: "salon-facial-room-towels-sansha-hayatabad", service: "Facials" },
-  { slug: "salon-hair-colour-products-sansha-hayatabad", service: "Hair Colour & Balayage" },
 ];
 
 export default function HomePage() {
@@ -253,19 +219,9 @@ export default function HomePage() {
               className="lux-card-dark lux-lift flex min-h-11 flex-col overflow-hidden hover:border-accent-500"
             >
               <Link href={c.href} className="flex flex-col">
-                <div className="lux-img-zoom">
-                  <Photo
-                    photo={photo(c.photo)}
-                    sizes="(max-width: 640px) 100vw, 400px"
-                    className="aspect-[4/3] w-full object-cover"
-                  />
-                </div>
                 <span className="flex flex-col p-5">
                   <span className="text-xl font-bold text-[#f6f1e7]">
                     {c.label}
-                  </span>
-                  <span className="mt-1 text-xs font-semibold tracking-wide text-amber-300 uppercase">
-                    Illustration
                   </span>
                   <span className="mt-1 text-sm leading-relaxed text-slate-300">
                     {c.tagline}
@@ -450,18 +406,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our Work — 14 real photos of the salon's work, plus the
-          14 interior photos. Real photos only; the illustrations
-          are in the section above. */}
+      {/* Our Work — four highlights of the salon's real work.
+          Real photos only; the illustrations are in the section
+          above. The full set — all 47 photos — is on the gallery
+          page. */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <p className="lux-eyebrow-on-dark">Our Work</p>
         <h2 className="lux-h2-dark mt-2">
           Real beauty. Real results.
         </h2>
         <p className="mt-3 max-w-2xl leading-relaxed text-slate-300">
-          Real photos of our work — bridal looks, hair colour, curls
-          and mehndi — taken at SanSha Beauty Lounge in Phase 2,
-          Hayatabad, Peshawar.
+          A few of our recent looks — bridal, mehndi, hair colour and
+          curls — taken at SanSha Beauty Lounge in Phase 2, Hayatabad,
+          Peshawar. See the full gallery for the rest.
         </p>
         <div className="mt-6">
           <Link
@@ -474,38 +431,6 @@ export default function HomePage() {
         <div id="recent-work" className="mt-10 scroll-mt-40">
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
             {COLLECTIONS.map(({ slug, service }) => {
-              const p = photo(slug);
-              return (
-                <figure key={slug}>
-                  <div className="lux-img-zoom rounded-xl">
-                    <Photo
-                      photo={p}
-                      sizes="(max-width: 640px) 50vw, 320px"
-                      className="aspect-[4/3] w-full rounded-xl object-cover"
-                    />
-                  </div>
-                  <figcaption className="mt-2 text-xs leading-relaxed text-slate-400">
-                    <span className="font-semibold text-[#f6f1e7]">{service}</span>
-                    {" — "}
-                    {p.caption}
-                  </figcaption>
-                </figure>
-              );
-            })}
-          </div>
-        </div>
-        <h3 className="mt-14 text-2xl font-bold text-[#f6f1e7]">
-          Inside the salon
-        </h3>
-        <p className="mt-3 max-w-2xl leading-relaxed text-slate-300">
-          See the salon before you visit — the styling floor, the laser
-          room, the facial, waxing and pedicure rooms, and the shelves
-          of products we use. All fourteen photos were taken inside
-          SanSha Beauty Lounge in Phase 2, Hayatabad, Peshawar.
-        </p>
-        <div id="inside-the-salon" className="mt-6 scroll-mt-40">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
-            {INSIDE_SALON.map(({ slug, service }) => {
               const p = photo(slug);
               return (
                 <figure key={slug}>
@@ -630,8 +555,11 @@ export default function HomePage() {
       </section>
 
       {/* Bridal & wedding */}
+      {/* Bridal & wedding — text only (owner order 2026-12-08:
+          home keeps only the important images). The bridal photos
+          live in Our Work above and on the gallery page. */}
       <section className="mx-auto max-w-6xl px-4 py-16">
-        <div className="grid gap-8 md:grid-cols-2 md:items-center">
+        <div>
           <div>
             <p className="lux-eyebrow-on-dark">Weddings</p>
             <h2 className="lux-h2-dark mt-2">
@@ -677,18 +605,12 @@ export default function HomePage() {
               for your package.
             </p>
           </div>
-          <div className="lux-img-zoom rounded-2xl">
-            <Photo
-              photo={photo("bridal-makeup-green-lehenga-sansha-hayatabad")}
-              sizes="(max-width: 640px) 100vw, 680px"
-              className="w-full rounded-2xl object-cover"
-              caption="A bride in a light green lehenga with henna on her hands."
-            />
-          </div>
         </div>
       </section>
 
-      {/* Hair */}
+      {/* Hair — text only (owner order 2026-12-08: home keeps only
+          the important images). The hair photos live in Our Work
+          above and on the gallery page. */}
       <section className="bg-brand-900">
         <div className="mx-auto max-w-6xl px-4 py-16">
           <p className="lux-eyebrow-on-dark">Hair</p>
@@ -700,40 +622,6 @@ export default function HomePage() {
             protein treatments and hair colour — dye, balayage, streaks and
             highlights. Walk in for a cut, or book your slot on WhatsApp.
           </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <div className="lux-img-zoom rounded-2xl">
-              <Photo
-                photo={photo("hair-curls-blowdry-sansha-hayatabad")}
-                sizes="(max-width: 640px) 100vw, 680px"
-                className="w-full rounded-2xl object-cover"
-                caption="Long hair curled, seen from behind."
-              />
-            </div>
-            <div className="lux-img-zoom rounded-2xl">
-              <Photo
-                photo={photo("haircut-short-bob-sansha-hayatabad")}
-                sizes="(max-width: 640px) 100vw, 680px"
-                className="w-full rounded-2xl object-cover"
-                caption="A short bob haircut with a side fringe."
-              />
-            </div>
-            <div className="lux-img-zoom rounded-2xl">
-              <Photo
-                photo={photo("hair-blowdry-smooth-sansha-hayatabad")}
-                sizes="(max-width: 640px) 100vw, 680px"
-                className="w-full rounded-2xl object-cover"
-                caption="Long hair blow-dried with soft waves."
-              />
-            </div>
-            <div className="lux-img-zoom rounded-2xl">
-              <Photo
-                photo={photo("hair-colour-red-sansha-hayatabad")}
-                sizes="(max-width: 640px) 100vw, 680px"
-                className="w-full rounded-2xl object-cover"
-                caption="Long hair coloured red, styled with soft waves."
-              />
-            </div>
-          </div>
           <p className="mt-6 leading-relaxed text-slate-300">
             <Link href="/hair-salon-peshawar/" className="font-medium text-amber-300 underline hover:text-amber-200">
               Hair salon in Hayatabad
@@ -750,7 +638,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Skin & grooming + laser */}
+      {/* Skin & grooming + laser — text only (owner order
+          2026-12-08: home keeps only the important images). The
+          facial and laser illustrations live in the 7-best grid
+          above and on the gallery page. */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <p className="lux-eyebrow-on-dark">Skin</p>
         <h2 className="lux-h2-dark mt-2">
@@ -765,32 +656,6 @@ export default function HomePage() {
           </Link>{" "}
           explains the difference.
         </p>
-        <div className="mt-6 grid gap-4 sm:grid-cols-3">
-          <div className="lux-img-zoom rounded-2xl">
-            <Photo
-              photo={photo("spa-facial-treatment-sansha-hayatabad")}
-              sizes="(max-width: 640px) 100vw, 400px"
-              className="w-full rounded-2xl object-cover"
-              caption="A facial with a steamer."
-            />
-          </div>
-          <div className="lux-img-zoom rounded-2xl">
-            <Photo
-              photo={photo("facial-mask-sansha-hayatabad")}
-              sizes="(max-width: 640px) 100vw, 400px"
-              className="w-full rounded-2xl object-cover"
-              caption="A face mask during a facial."
-            />
-          </div>
-          <div className="lux-img-zoom rounded-2xl">
-            <Photo
-              photo={photo("face-laser-sansha-hayatabad")}
-              sizes="(max-width: 640px) 100vw, 400px"
-              className="w-full rounded-2xl object-cover"
-              caption="A laser device on the upper lip."
-            />
-          </div>
-        </div>
         <p className="mt-6 leading-relaxed text-slate-300">
           <Link href="/facial-peshawar/" className="font-medium text-amber-300 underline hover:text-amber-200">
             Facials in Hayatabad
