@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/data/siteConfig";
-import { OG_IMAGE } from "@/data/photos";
-import {SITE_HERO} from "@/data/serviceGallery";
+import { HERO_IMAGE, OG_IMAGE } from "@/data/photos";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
@@ -81,14 +80,14 @@ const FAQS: Faq[] = [
   },
 ];
 
-const HERO = SITE_HERO;
+const HERO = HERO_IMAGE;
 
 export default function LashesPage() {
   return (
     <div>
       <HeroBackground
         photo={HERO}
-        caption={`${HERO.caption} Photo is an illustration, not a photo taken at the salon.`}
+        caption={HERO.caption}
       >
         <Breadcrumbs
           items={[

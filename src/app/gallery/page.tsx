@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/data/siteConfig";
 import { OG_IMAGE, PHOTOS } from "@/data/photos";
-import { GALLERY_REST, SITE_HERO } from "@/data/serviceGallery";
+import { GALLERY_REST } from "@/data/serviceGallery";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQ";
@@ -86,7 +86,7 @@ const FAQS: Faq[] = [
 ];
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
-const ARCH = SITE_HERO;
+const ARCH = photo("sansha-beauty-lounge-hero-medusa");
 
 /** Gallery groups: each photo with its own caption, written for this
  * page — describing only what the photo shows, never a treatment it

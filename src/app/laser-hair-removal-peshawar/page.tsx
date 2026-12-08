@@ -87,7 +87,7 @@ const FAQS: Faq[] = [
 ];
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
-const PHOTO = photo("salon-laser-treatment-room-sansha-hayatabad");
+const PHOTO = photo("sansha-beauty-lounge-hero-medusa");
 
 export default function LaserPage() {
   return (

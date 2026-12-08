@@ -87,7 +87,7 @@ const FAQS: Faq[] = [
 ];
 
 const photo = (slug: string) => PHOTOS.find((p) => p.slug === slug)!;
-const PHOTO = photo("hair-blowdry-smooth-sansha-hayatabad");
+const PHOTO = photo("sansha-beauty-lounge-hero-medusa");
 
 export default function KeratinPage() {
   return (

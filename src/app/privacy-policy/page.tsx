@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { SITE } from "@/data/siteConfig";
-import {OG_IMAGE} from "@/data/photos";
-import { SITE_HERO } from "@/data/serviceGallery";
+import { HERO_IMAGE, OG_IMAGE } from "@/data/photos";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import HeroBackground from "@/components/HeroBackground";
@@ -39,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const HERO = SITE_HERO;
+const HERO = HERO_IMAGE;
 
 export default function PrivacyPage() {
   return (
