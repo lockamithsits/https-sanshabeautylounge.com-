@@ -54,7 +54,7 @@ const ONE_LINERS: Record<string, string> = {
   "hayatabad-phase-1":
     "The first phase of the township, on the city side, next to Phase 2.",
   "hayatabad-phase-2":
-    "The phase the salon calls home — Shop No. 4, Block A, Deans Hights.",
+    "The phase the salon calls home — Deans Hights.",
   "hayatabad-phase-3":
     "One of the seven phases, next to Phase 2 on the far side from the city.",
   "hayatabad-phase-4":
@@ -95,7 +95,7 @@ const FAQS: Faq[] = [
   {
     question: "Where is SanSha Beauty Lounge?",
     answer:
-      "Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — that is where SanSha Beauty Lounge is. Clients come from all 20 areas listed on this page — every phase of Hayatabad, and the areas around it. Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book.",
+      "Deans Hights, Phase 2, Hayatabad, Peshawar, 25124 — that is where SanSha Beauty Lounge is. Clients come from all 20 areas listed on this page — every phase of Hayatabad, and the areas around it. Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book.",
   },
   {
     question: "Can I just walk in?",
@@ -144,7 +144,7 @@ export default function LocationsHubPage() {
         <div className="page-content">
           <h2>All 20 areas</h2>
           <p>
-            The salon has one address — Shop No. 4, Block A, Deans Hights,
+            The salon has one address — Deans Hights,
             Phase 2, Hayatabad — and clients travel to it from every part
             of the city listed here. There is no branch in any of these
             areas: each page below tells you what the area is like and how
@@ -164,8 +164,7 @@ export default function LocationsHubPage() {
           <h2>Find us</h2>
           <p>
             <strong>Address:</strong> {SITE.streetAddress},{" "}
-            {SITE.addressLocality}, {SITE.addressRegion} {SITE.postalCode},{" "}
-            {SITE.country}
+            {SITE.addressLocality}, {SITE.addressRegion}, {SITE.postalCode}
           </p>
           <p>
             <strong>Call:</strong>{" "}

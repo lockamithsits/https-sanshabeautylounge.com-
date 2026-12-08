@@ -60,7 +60,7 @@ const FAQS: Faq[] = [
   {
     question: "Where is the salon?",
     answer:
-      "You will find the salon in Phase 2, Hayatabad — Shop No. 4, Block A, Deans Hights, Peshawar 25124. The map on this page shows where it is, and the salon's Google profile has directions too. If you are unsure, call or WhatsApp and the salon will guide you in.",
+      "You will find the salon in Phase 2, Hayatabad — Deans Hights, Peshawar, 25124. The map on this page shows where it is, and the salon's Google profile has directions too. If you are unsure, call or WhatsApp and the salon will guide you in.",
   },
   {
     question: "Is there parking at the salon?",
@@ -104,7 +104,7 @@ export default function ContactPage() {
           Contact {SITE.fullName}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-200">
-            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124 — open daily 10:00 am – 7:30 pm, 7 days a week, and the salon will confirm your slot.
+            Walk in, or call 091-5839119 or WhatsApp 0313 9333377 to book. SanSha Beauty Lounge is at Deans Hights, Phase 2, Hayatabad, Peshawar, 25124 — open daily 10:00 am – 7:30 pm, 7 days a week, and the salon will confirm your slot.
           </p>
       </HeroBackground>
 
@@ -115,8 +115,7 @@ export default function ContactPage() {
           </p>
           <ul className="mt-3 space-y-2 leading-relaxed text-slate-700">
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans
-              Hights, Phase 2, Hayatabad, Peshawar 25124.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
             <li>
               <strong>Call:</strong> 091-5839119.{" "}
@@ -231,8 +230,8 @@ export default function ContactPage() {
               How to find us
             </h2>
             <p className="mt-3 leading-relaxed text-slate-700">
-              The salon sits in Phase 2, Hayatabad — Shop No. 4,
-              Block A, Deans Hights, Peshawar 25124. The map on this
+              The salon sits in Phase 2, Hayatabad,
+              Deans Hights, Peshawar, 25124. The map on this
               page shows the spot, and the salon&apos;s Google profile
               carries directions from anywhere in Peshawar. If the
               map looks unclear, message the salon on WhatsApp and
@@ -263,7 +262,7 @@ export default function ContactPage() {
             </h2>
             <address className="mt-3 text-lg leading-relaxed not-italic text-slate-700">
               {SITE.streetAddress}, {SITE.addressLocality},{" "}
-              {SITE.addressRegion} {SITE.postalCode}, {SITE.country}
+              {SITE.addressRegion}, {SITE.postalCode}
             </address>
             <p className="mt-3 leading-relaxed text-slate-700">
               <a

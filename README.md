@@ -6,10 +6,11 @@ Static Next.js site for **SanSha Beauty Lounge**
 ## Locked facts (owner-confirmed 2026-11-14)
 
 - **Brand:** SanSha Beauty Lounge (Google listing name, G5 closed)
-- **Address:** Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad,
-  Peshawar 25124, Pakistan (spelling "Deans Hights" per the Google
-  listing, G5 closed; the listing's duplicated "Phase-2 Phase 2" is
-  collapsed to one "Phase 2"). NAP matches the Google profile.
+- **Address:** Deans Hights, Phase 2, Hayatabad, Peshawar, 25124
+  (owner order 2026-12-08 — the former shop-number/block prefix
+  dropped; the address is ONLY this string; spelling "Deans Hights"
+  per the Google listing, G5 closed; the listing's duplicated
+  "Phase-2 Phase 2" is collapsed to one "Phase 2"). NAP matches the Google profile.
   Walk-in salon — clients come to the salon; NO home service.
 - **Phone:** call 091-5839119 · WhatsApp +92 313 9333377 (display 0313
   9333377) · **CTA:** call + WhatsApp both

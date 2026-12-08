@@ -7,8 +7,9 @@
  * change it here and it flows to every page, link and schema.
  *
  * Locked facts (owner-confirmed 2026-11-14): domain (apex canonical),
- * brand "SanSha Beauty Lounge", address Shop No. 4, Block A,
- * Deans Hights, Phase 2, Hayatabad, Peshawar 25124, call
+ * brand "SanSha Beauty Lounge", address Deans Hights, Phase 2,
+ * Hayatabad, Peshawar, 25124 (owner order 2026-12-08 — the former
+ * shop-number and block prefix DROPPED; the address is ONLY this string), call
  * 091-5839119, WhatsApp +92 313 9333377, CTA call + WhatsApp both.
  * Google rating 3.9★ / 92 reviews (visible text only — NO
  * aggregateRating / Review schema anywhere).
@@ -21,6 +22,11 @@
  *   owner pasted the Google listing: "Deans Hights, Phase-2 Phase 2
  *   Hayatabad, Peshawar, 25124"). NAP matches the Google profile; the
  *   listing's duplicated "Phase-2 Phase 2" is collapsed to one "Phase 2".
+ *   ADDRESS CORRECTED 2026-12-08 (owner's word: "mera physical address
+ *   sirf yh he hy"): the former shop-number and block prefix DROPPED
+ *   everywhere — the address is ONLY "Deans Hights, Phase 2, Hayatabad, Peshawar, 25124".
+ *   The doubled "Phase-2 Phase 2" in his paste is the same typo as the
+ *   2026-11-14 listing; collapsed to one "Phase 2" again.
  * - Email sansha.lounge@gmail.com — RESOLVED 2026-11-14 (G4 closed).
  * - GSC + GTM: SUPPLIED 2026-11-14 (G9 filled) — GSC meta
  *   EcG3z_LiiugVp7Pq_E_8TK0lFiGBICYvk-e5kDGkXPI + file
@@ -66,7 +72,7 @@ export const SITE = {
   /** Walk-in salon (clients come to the salon) — never claim home
    *  service, men's/barber service, or courses. */
   businessModel: "walk-in",
-  streetAddress: "Shop No. 4, Block A, Deans Hights, Phase 2",
+  streetAddress: "Deans Hights, Phase 2",
   addressLocality: "Hayatabad",
   addressRegion: "Peshawar",
   postalCode: "25124",
@@ -91,7 +97,7 @@ export const SITE = {
    *  profile is unclaimed — G10. Replace with the GBP share URL
    *  once the owner claims it). */
   googleMaps:
-    "https://www.google.com/maps/search/SanSha+A+Beauty+Lounge+Hayatabad+Peshawar",
+    "https://www.google.com/maps/search/SanSha+Beauty+Lounge+Hayatabad+Peshawar",
 
   /** Real content date — drives sitemap lastmod. */
   lastUpdated: "2026-11-18",

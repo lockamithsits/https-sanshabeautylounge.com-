@@ -144,8 +144,7 @@ export default function MassagePage() {
               you the price when you book.
             </li>
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans
-              Hights, Phase 2, Hayatabad, Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

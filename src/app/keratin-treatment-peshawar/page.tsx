@@ -148,7 +148,7 @@ export default function KeratinPage() {
             </li>
             <li>
               <strong>Where:</strong> Phase 2, Hayatabad, Peshawar — find
-              us at Shop No. 4, Block A, Deans Hights.
+              us at Deans Hights.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

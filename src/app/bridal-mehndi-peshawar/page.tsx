@@ -149,8 +149,7 @@ export default function BridalMehndiPage() {
               salon will give you the figure.
             </li>
             <li>
-              <strong>Where:</strong> Phase 2, Hayatabad — Shop No.
-              4, Block A, Deans Hights, Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

@@ -56,7 +56,7 @@ export default function Footer() {
           </p>
           <address className="mt-3 text-sm not-italic leading-relaxed">
             {SITE.streetAddress}, {SITE.addressLocality},{" "}
-            {SITE.addressRegion} {SITE.postalCode}, {SITE.country}
+            {SITE.addressRegion}, {SITE.postalCode}
           </address>
           <p className="mt-3 text-sm">
             <a href={SITE.emailHref} className="flex min-h-11 items-center font-semibold text-amber-300 underline">

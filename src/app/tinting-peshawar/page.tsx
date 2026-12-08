@@ -146,8 +146,7 @@ export default function TintingPage() {
               book which tint shades you can choose from].
             </li>
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans
-              Hights, Phase 2, Hayatabad, Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
           </ul>
         </div>

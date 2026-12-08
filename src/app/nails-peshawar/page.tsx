@@ -149,8 +149,7 @@ export default function NailsPage() {
               <strong>Types:</strong> [CONFIRM — ask the salon which acrylic and gel finishes are available].
             </li>
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans
-              Hights, Phase 2, Hayatabad, Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
           </ul>
         </div>

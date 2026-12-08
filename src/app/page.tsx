@@ -47,12 +47,12 @@ const FAQS: Faq[] = [
   {
     question: "Where is SanSha Beauty Lounge?",
     answer:
-      "SanSha Beauty Lounge is at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad, Peshawar 25124, Pakistan. The salon is in Phase 2 of Hayatabad, close to the main Phase 2 market. Call 091-5839119 or message on WhatsApp if you need directions before you come.",
+      "SanSha Beauty Lounge is at Deans Hights, Phase 2, Hayatabad, Peshawar, 25124. The salon is in Phase 2 of Hayatabad, close to the main Phase 2 market. Call 091-5839119 or message on WhatsApp if you need directions before you come.",
   },
   {
     question: "Do I need an appointment or can I walk in?",
     answer:
-      "You can walk in — the salon is a walk-in salon at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad. For bridal makeup or a longer treatment, a call or a WhatsApp message first keeps a time for you, so you do not have to wait.",
+      "You can walk in — the salon is a walk-in salon at Deans Hights, Phase 2, Hayatabad. For bridal makeup or a longer treatment, a call or a WhatsApp message first keeps a time for you, so you do not have to wait.",
   },
   {
     question: "How do I book — call or WhatsApp?",
@@ -765,8 +765,7 @@ export default function HomePage() {
             Where we are
           </h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-slate-300">
-            The salon is in Phase 2, Hayatabad, Peshawar — at Shop No. 4,
-            Block A, Deans Hights, close to the main Phase 2 market.
+            The salon is in Phase 2, Hayatabad, Peshawar — at Deans Hights, close to the main Phase 2 market.
             Clients come to the salon, and the map further down this
             page shows where to find us. Walk in, or call or WhatsApp
             for directions before you come.
@@ -789,7 +788,7 @@ export default function HomePage() {
           <div>
             <address className="text-lg leading-relaxed not-italic text-slate-200">
               {SITE.streetAddress}, {SITE.addressLocality},{" "}
-              {SITE.addressRegion} {SITE.postalCode}, {SITE.country}
+              {SITE.addressRegion}, {SITE.postalCode}
             </address>
             <p className="mt-4 leading-relaxed text-slate-300">
               Walk in, or call or WhatsApp to book. Hours: {SITE.hoursLong}.
@@ -861,8 +860,8 @@ export default function HomePage() {
               laser and mani-pedi.
             </li>
             <li>
-              <strong className="text-[#f6f1e7]">Where:</strong> Shop No. 4, Block A, Deans Hights,
-              Phase 2, Hayatabad, Peshawar 25124.
+              <strong className="text-[#f6f1e7]">Where:</strong> Deans Hights,
+              Phase 2, Hayatabad, Peshawar, 25124.
             </li>
             <li>
               <strong className="text-[#f6f1e7]">Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

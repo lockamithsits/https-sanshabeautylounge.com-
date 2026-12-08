@@ -52,7 +52,7 @@ const FAQS: Faq[] = [
   {
     question: "Do I need an appointment for a haircut?",
     answer:
-      "No — you can walk in to the salon at Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad. If you are coming at a busy time, or you want a cut and blow-dry before an event, it is worth calling or sending a WhatsApp message first so a time is kept for you.",
+      "No — you can walk in to the salon at Deans Hights, Phase 2, Hayatabad. If you are coming at a busy time, or you want a cut and blow-dry before an event, it is worth calling or sending a WhatsApp message first so a time is kept for you.",
   },
   {
     question: "Can you cut and blow-dry my hair for an event?",
@@ -143,7 +143,7 @@ export default function HairSalonPage() {
               on the service and your hair; ask when you book.
             </li>
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans Hights
+              <strong>Where:</strong> Deans Hights
               in Phase 2, Hayatabad.
             </li>
             <li>

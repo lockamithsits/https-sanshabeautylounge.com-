@@ -148,8 +148,7 @@ export default function WaxingPage() {
               list — ask on WhatsApp or by phone for the price today.
             </li>
             <li>
-              <strong>Where:</strong> Shop No. 4, Block A, Deans
-              Hights, Phase 2, Hayatabad — the salon in Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad — the salon in Peshawar.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

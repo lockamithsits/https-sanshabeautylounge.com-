@@ -40,9 +40,10 @@ live URL after deploying.**
 - **Domain:** https://sanshabeautylounge.com/ (apex canonical).
   Does NOT resolve yet — registration/DNS pending (G6).
 - **Brand:** "SanSha Beauty Lounge" (Google listing name).
-- **Address:** Shop No. 4, Block A, Deans Hights, Phase 2, Hayatabad,
-  Peshawar 25124, Pakistan. Walk-in salon — clients come to the salon;
-  NO home service. NAP matches the Google profile exactly.
+- **Address:** Deans Hights, Phase 2, Hayatabad, Peshawar, 25124
+  (owner order 2026-12-08 — the former shop-number/block prefix
+  dropped; the address is ONLY this string). Walk-in salon — clients
+  come to the salon; NO home service. NAP matches the Google profile exactly.
 - **Phone:** call 091-5839119 (tel:+92915839119); WhatsApp
   +92 313 9333377 (wa.me/923139333377, display 0313 9333377).
   CTA: call + WhatsApp both.

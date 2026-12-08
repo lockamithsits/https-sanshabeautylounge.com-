@@ -71,7 +71,7 @@ const FAQS: Faq[] = [
   {
     question: "Is the salon easy to find?",
     answer:
-      "The salon is in Phase 2, Hayatabad, at Shop No. 4, Block A, Deans Hights, Peshawar 25124. The signboard photos on this page show what to look for from the street. The map on the contact page shows the location, and the salon will give directions on WhatsApp if you ask.",
+      "The salon is in Phase 2, Hayatabad, at Deans Hights, Peshawar, 25124. The signboard photos on this page show what to look for from the street. The map on the contact page shows the location, and the salon will give directions on WhatsApp if you ask.",
   },
   {
     question: "Can I take photos during my visit?",
@@ -81,7 +81,7 @@ const FAQS: Faq[] = [
   {
     question: "Where is the salon?",
     answer:
-      "The salon is in Phase 2, Hayatabad — Shop No. 4, Block A, Deans Hights, Peshawar 25124. Ring 091-5839119 or WhatsApp 0313 9333377 and the salon will talk you in, or open the map on the contact page. It is open daily 10:00 am – 7:30 pm, 7 days a week, so come during opening hours.",
+      "The salon is in Phase 2, Hayatabad — Deans Hights, Peshawar, 25124. Ring 091-5839119 or WhatsApp 0313 9333377 and the salon will talk you in, or open the map on the contact page. It is open daily 10:00 am – 7:30 pm, 7 days a week, so come during opening hours.",
   },
 ];
 
@@ -384,8 +384,7 @@ export default function GalleryPage() {
               is named.
             </li>
             <li>
-              <strong>Where:</strong> Phase 2, Hayatabad — Shop No.
-              4, Block A, Deans Hights, Peshawar.
+              <strong>Where:</strong> Deans Hights, Phase 2, Hayatabad, Peshawar, 25124.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

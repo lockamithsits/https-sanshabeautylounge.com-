@@ -170,7 +170,7 @@ if (briefTitles.length !== 11 || briefMetas.length !== 11) {
 
 // Titles: B1–B11 verbatim + contact/reviews/legal/gallery.
 const EXPECTED_TITLES: Record<string, string> = {
-  "/": "Beauty Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
+  "/": "SanSha Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
   "/bridal-makeup-peshawar/": "Bridal Makeup in Hayatabad, Peshawar | SanSha Beauty Lounge",
   "/party-makeup-peshawar/": "Party Makeup in Hayatabad Peshawar | SanSha Beauty Lounge",
   "/hair-salon-peshawar/": "Hair Salon in Hayatabad Peshawar | SanSha Beauty Lounge",
@@ -184,12 +184,12 @@ const EXPECTED_TITLES: Record<string, string> = {
   "/lashes-peshawar/": "Lash Extensions in Peshawar | SanSha Beauty Lounge",
   "/tinting-peshawar/": "Eyebrow Tinting in Peshawar | SanSha Beauty Lounge",
   "/nails-peshawar/": "Acrylic & Gel Nails in Peshawar | SanSha Beauty Lounge",
-  "/gallery/": "Salon Gallery | SanSha Beauty Lounge, Hayatabad",
+  "/gallery/": "Beauty Salon Gallery in Hayatabad | SanSha Beauty Lounge",
   "/contact/": "Contact SanSha Beauty Lounge | Hayatabad, Peshawar",
   "/reviews/": "Beauty Salon Reviews in Peshawar | SanSha Beauty Lounge",
-  "/privacy-policy/": "Privacy Policy | SanSha Beauty Lounge",
-  "/terms/": "Terms of Service | SanSha Beauty Lounge",
-  "/cookies/": "Cookie Policy | SanSha Beauty Lounge",
+  "/privacy-policy/": "Privacy Policy | SanSha Beauty Lounge, Hayatabad Peshawar",
+  "/terms/": "Terms | SanSha Beauty Lounge, Hayatabad Peshawar",
+  "/cookies/": "Cookie Policy | SanSha Beauty Lounge, Hayatabad Peshawar",
 };
 for (const [route, expected] of Object.entries(EXPECTED_TITLES)) {
   const html = htmlByPath.get(route);
@@ -258,17 +258,17 @@ const EXPECTED_OTHER_METAS: Record<string, { text: string; min: number; max: num
     max: 155,
   },
   "/privacy-policy/": {
-    text: "Privacy policy for SanSha Beauty Lounge. What data this website collects, why, and how to contact us about your data.",
+    text: "Privacy policy for SanSha Beauty Lounge in Hayatabad, Peshawar. What data this website collects, why, and how to contact us about your data.",
     min: 0,
     max: 155,
   },
   "/terms/": {
-    text: "Terms of service for SanSha Beauty Lounge. How bookings, prices and visits to the salon work.",
+    text: "Terms of service for SanSha Beauty Lounge in Hayatabad, Peshawar. How bookings, prices, visits, changes and cancellations at the salon work.",
     min: 0,
     max: 155,
   },
   "/cookies/": {
-    text: "Cookie policy for SanSha Beauty Lounge. What cookies this website uses, why, and how to control them in your browser.",
+    text: "Cookie policy for SanSha Beauty Lounge in Hayatabad, Peshawar. What cookies this website uses, why it uses them, and how to control them in your browser.",
     min: 0,
     max: 155,
   },

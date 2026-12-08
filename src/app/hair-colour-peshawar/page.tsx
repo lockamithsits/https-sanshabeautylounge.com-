@@ -145,8 +145,8 @@ export default function HairColourPage() {
               for today&apos;s price.
             </li>
             <li>
-              <strong>Where:</strong> in Phase 2, Hayatabad — Shop No. 4,
-              Block A, Deans Hights, Peshawar.
+              <strong>Where:</strong> in Phase 2, Hayatabad,
+              Deans Hights, Peshawar.
             </li>
             <li>
               <strong>Hours:</strong> Open daily 10:00 am – 7:30 pm.</li>

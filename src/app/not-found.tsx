@@ -10,7 +10,7 @@ export default function NotFound() {
       <p className="mt-4 leading-relaxed text-slate-700">
         The page you are looking for does not exist or has moved. If you
         are looking for a beauty salon in Hayatabad, Peshawar, call or
-        WhatsApp us — we are at Shop No. 4, Block A, Deans Hights,
+        WhatsApp us — we are at Deans Hights,
         Phase 2, Hayatabad.
       </p>
       <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
