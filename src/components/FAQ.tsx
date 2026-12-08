@@ -15,22 +15,30 @@ import type { Faq } from "@/lib/faq";
 export default function FAQSection({
   faqs,
   heading = "Frequently asked questions",
+  dark = false,
 }: {
   faqs: Faq[];
   heading?: string;
+  /** Dark variant — home page black theme only. Other pages use
+   *  the default light cards. */
+  dark?: boolean;
 }) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
     <section aria-label="Frequently asked questions" className="mx-auto max-w-3xl">
-      <h2 className="text-2xl font-bold text-brand-900 sm:text-3xl">{heading}</h2>
+      <h2 className={`text-2xl font-bold sm:text-3xl ${dark ? "text-[#f6f1e7]" : "text-brand-900"}`}>{heading}</h2>
       <dl className="mt-6 space-y-4">
         {faqs.map((faq, i) => {
           const isOpen = open === i;
           return (
             <div
               key={faq.question}
-              className="rounded-xl border border-slate-200 bg-white shadow-sm"
+              className={`rounded-xl border shadow-sm ${
+                dark
+                  ? "border-white/10 bg-brand-900"
+                  : "border-slate-200 bg-white"
+              }`}
             >
               <dt>
                 <button
@@ -38,7 +46,9 @@ export default function FAQSection({
                   onClick={() => setOpen(isOpen ? null : i)}
                   aria-expanded={isOpen}
                   aria-controls={`faq-answer-${i}`}
-                  className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl p-5 text-left text-lg font-semibold text-brand-900 hover:bg-cream-50"
+                  className={`flex min-h-11 w-full items-center justify-between gap-3 rounded-xl p-5 text-left text-lg font-semibold ${
+                    dark ? "text-[#f6f1e7] hover:bg-white/5" : "text-brand-900 hover:bg-cream-50"
+                  }`}
                 >
                   {faq.question}
                   <span
@@ -51,7 +61,7 @@ export default function FAQSection({
               </dt>
               <dd
                 id={`faq-answer-${i}`}
-                className={`px-5 pb-5 leading-relaxed text-slate-700 ${isOpen ? "" : "hidden"}`}
+                className={`px-5 pb-5 leading-relaxed ${dark ? "text-slate-300" : "text-slate-700"} ${isOpen ? "" : "hidden"}`}
               >
                 {faq.answer}
               </dd>

@@ -231,6 +231,16 @@
     @apply font-display text-3xl leading-tight font-bold tracking-[-0.01em] text-balance text-brand-900 sm:text-4xl;
   }
 
+  /* Serif H2 on dark — warm cream text (home page, black theme). */
+  .lux-h2-dark {
+    @apply font-display text-3xl leading-tight font-bold tracking-[-0.01em] text-balance text-[#f6f1e7] sm:text-4xl;
+  }
+
+  /* Dark card: near-black surface, faint warm border (home page). */
+  .lux-card-dark {
+    @apply rounded-card border border-white/10 bg-brand-900;
+  }
+
   /* Lede / intro paragraph under an H1 or H2. Uses the body-text
      token directly (same warm brown as the slate-700 remap). */
   .lede {

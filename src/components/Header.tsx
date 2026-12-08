@@ -144,10 +144,10 @@ export default function Header() {
               the sticky bar, the footer and every CallCTA. */}
           <a
             href={SITE.phoneHref}
-            aria-label={`Book an appointment — call ${SITE.phoneDisplay}`}
+            aria-label={`Book now — call ${SITE.phoneDisplay}`}
             className="btn-lux hidden px-5 text-sm sm:flex"
           >
-            Book
+            Book Now
           </a>
           <button
             type="button"
