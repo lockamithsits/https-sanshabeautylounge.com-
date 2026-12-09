@@ -74,3 +74,19 @@ if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)
   }, { threshold: 0.2 });
   document.querySelectorAll('.section-heading, .studio-copy').forEach(section => entrances.observe(section));
 }
+
+// Google reviews carousel (home page)
+document.querySelectorAll('.reviews-carousel').forEach((carousel) => {
+  const track = carousel.querySelector('.reviews-track');
+  const prev = carousel.querySelector('.prev');
+  const next = carousel.querySelector('.next');
+  const step = () => track.querySelector('.review-card').offsetWidth + 16;
+  const update = () => {
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  };
+  prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+  next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  track.addEventListener('scroll', update, { passive: true });
+  update();
+});
