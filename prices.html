@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse treatment categories and request current prices in PKR from SanSha Beauty Lounge.">
+  <title>Price List | SanSha Beauty Lounge</title>
+  <link rel="stylesheet" href="style.css?v=sansha-qa-1">
+  <script defer src="app.js"></script>
+  <script defer src="catalogue.js"></script>
+  <script defer src="prices.js?v=pkr-1"></script>
+</head>
+<body class="price-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="SanSha Beauty Lounge home"><span class="brand-logo"><img src="media/sansha-logo.jpg" alt="SanSha Beauty Lounge" width="120" height="119"></span></a>
+      <nav id="menu" aria-label="Main navigation">
+        <a href="services.html">Services</a><a href="prices.html" aria-current="page">Price list</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button outline" href="https://wa.me/923139333377">Book now <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap price-main" id="main">
+    <p class="page-back"><a class="text-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a></p>
+    <div class="price-title">
+      <h1>Price list</h1>
+      <a class="button outline" href="https://wa.me/923139333377">Request PKR quote <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="price-browser">
+      <h2>Browse services</h2>
+      <div class="price-columns">
+        <nav class="price-groups" aria-label="Treatment groups" hidden></nav>
+        <section class="price-results" aria-label="Treatment options">
+          <p class="price-status" role="status"></p>
+          <h3 id="group-heading" tabindex="-1"></h3>
+          <div id="treatments"></div>
+        </section>
+      </div>
+      <p class="price-note">Request a quote in Pakistani rupees (PKR), and confirm treatment options and availability with SanSha. The salon confirms appointments by WhatsApp.</p>
+      <noscript><p><a class="text-link" href="https://wa.me/923139333377">Ask SanSha for treatments and prices in PKR ↗</a></p></noscript>
+    </div>
+  </main>
+</body>
+</html>

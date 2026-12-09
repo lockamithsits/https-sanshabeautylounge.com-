@@ -1,0 +1,12 @@
+.git
+.github
+.gitattributes
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+scripts
+__pycache__
+*.py
+*.md
+wrangler.jsonc
