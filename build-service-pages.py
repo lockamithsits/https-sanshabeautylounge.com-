@@ -12,11 +12,11 @@ source = (site / "catalogue.js").read_text(encoding="utf-8-sig").strip()
 catalogue = json.loads(source.removeprefix("const catalogue = ").removesuffix(";"))
 
 categories = (
-    ("hair", "Hair", "Cut, colour and styling", "hair"),
-    ("nails", "Nails", "Manicures, pedicures, BIAB and nail art", "nails-hands"),
-    ("brows-lashes", "Brows & lashes", "Shaping, tinting, lifts and extensions", "brows"),
-    ("makeup", "Makeup", "Bridal and occasion looks", "makeup"),
-    ("waxing", "Waxing", "Face and body treatments", "waxing"),
+    ("hair", "Hair", "Cuts, colour and keratin", "hair"),
+    ("nails", "Nails", "Manicures, pedicures, gel and nail art", "nails-hands"),
+    ("brows-lashes", "Brows & lashes", "Threading, tints, lifts and extensions", "brows"),
+    ("makeup", "Makeup", "Bridal and party makeup", "makeup"),
+    ("waxing", "Waxing", "Ladies' face and body waxing", "waxing"),
 )
 pages = {slug: f"{slug}.html" for slug, *_ in categories}
 

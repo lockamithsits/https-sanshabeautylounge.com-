@@ -14,7 +14,8 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parent
 DOMAIN = "https://sanshabeautylounge.com"
-NAME = "SanSha Beauty Lounge"
+NAME = "SanSha A Beauty Lounge"
+ALT_NAMES = ["SanSha Beauty Lounge", "SanSha Parlour", "SanSha Beauty Salon"]
 GTM_ID = "GTM-TNQJ5FLL"
 GSC_META = "EcG3z_LiiugVp7Pq_E_8TK0lFiGBICYvk-e5kDGkXPI"
 PHONE = "+92-91-5839119"
@@ -35,19 +36,19 @@ SOCIALS = [
 
 # file: (path, title, description, image, alt for the page's main image)
 PAGES = {
-    "index.html": ("/", "SanSha Beauty Lounge | Beauty Salon in Hayatabad, Peshawar",
-        "Beauty salon in Deans Hights, Phase 2, Hayatabad, Peshawar. Haircuts, colour, keratin, nails, BIAB, lashes, bridal makeup and waxing. Book on WhatsApp.",
+    "index.html": ("/", "SanSha A Beauty Lounge | Salon & Parlour in Hayatabad, Peshawar",
+        "SanSha A Beauty Lounge: beauty salon and parlour at Deans Hights, Phase 2, Hayatabad, Peshawar. Hair, keratin, gel nails, BIAB, lashes, bridal makeup and waxing.",
         "hero-medivine.webp", "SanSha Beauty Lounge salon in Hayatabad, Peshawar"),
-    "services.html": ("/services", "Beauty Salon Services in Hayatabad, Peshawar | SanSha",
+    "services.html": ("/services", "Salon & Parlour Services in Hayatabad, Peshawar | SanSha",
         "Hair, nails, brows, lashes, bridal makeup and waxing at SanSha Beauty Lounge, Hayatabad Phase 2, Peshawar. See every treatment and book on WhatsApp.",
         "studio.webp", None),
-    "hair.html": ("/hair", "Hair Salon in Hayatabad, Peshawar | SanSha Beauty Lounge",
-        "Haircuts, hair colour, balayage, highlights, keratin, perms, extensions and men's grooming at SanSha Beauty Lounge, Hayatabad, Peshawar.",
+    "hair.html": ("/hair", "Hair Salon in Peshawar: Cuts, Colour & Keratin | SanSha",
+        "Ladies' and men's haircuts, hair colour, balayage, highlights, keratin, perms, blow dry and extensions at SanSha A Beauty Lounge, Hayatabad, Peshawar.",
         "hair.webp", "Hair styling at SanSha Beauty Lounge, Peshawar"),
-    "nails.html": ("/nails", "Nails, Manicure & Pedicure in Peshawar | SanSha Beauty Lounge",
-        "Manicures, pedicures, BIAB builder gel, nail extensions and nail art at SanSha Beauty Lounge in Hayatabad, Peshawar. Book on WhatsApp.",
+    "nails.html": ("/nails", "Nail Salon in Peshawar: Gel, BIAB & Mani-Pedi | SanSha",
+        "Manicure, pedicure, gel polish, BIAB builder gel and nail extensions at SanSha A Beauty Lounge, Hayatabad, Peshawar. Walk in or book on WhatsApp.",
         "nails-hands.webp", "Almond nails with nail art at SanSha Beauty Lounge, Peshawar"),
-    "brows-lashes.html": ("/brows-lashes", "Brows & Lashes in Hayatabad, Peshawar | SanSha Beauty Lounge",
+    "brows-lashes.html": ("/brows-lashes", "Lash Lift, Extensions & Threading in Peshawar | SanSha",
         "Eyebrow threading, brow and lash lift and tint, and eyelash extensions at SanSha Beauty Lounge, Hayatabad, Peshawar.",
         "brows.webp", "Eyebrow and lash treatment at SanSha Beauty Lounge, Peshawar"),
     "makeup.html": ("/makeup", "Bridal & Party Makeup in Peshawar | SanSha Beauty Lounge",
@@ -56,16 +57,16 @@ PAGES = {
     "waxing.html": ("/waxing", "Waxing in Hayatabad, Peshawar | SanSha Beauty Lounge",
         "Ladies' face and body waxing at SanSha Beauty Lounge, Deans Hights, Hayatabad Phase 2, Peshawar. Book on WhatsApp.",
         "waxing.webp", "Waxing treatment at SanSha Beauty Lounge, Peshawar"),
-    "prices.html": ("/prices", "Salon Price List in Peshawar (PKR) | SanSha Beauty Lounge",
+    "prices.html": ("/prices", "Salon Price List Peshawar (PKR) | SanSha A Beauty Lounge",
         "Browse hair, nails, lashes, makeup and waxing treatments at SanSha Beauty Lounge, Hayatabad, and request current prices in PKR on WhatsApp.",
         "cover.webp", None),
-    "gallery.html": ("/gallery", "Gallery: Hair, Nails & Makeup | SanSha Beauty Lounge Peshawar",
+    "gallery.html": ("/gallery", "SanSha A Beauty Lounge Photos | Hair, Nails & Makeup",
         "Photos of hair, nails, lashes and bridal makeup by SanSha Beauty Lounge in Hayatabad, Peshawar.",
         "cover.webp", None),
-    "about.html": ("/about", "About SanSha Beauty Lounge | Hayatabad, Peshawar",
+    "about.html": ("/about", "About SanSha A Beauty Lounge | Hayatabad, Peshawar",
         "SanSha Beauty Lounge is a hair and beauty salon at Deans Hights, Phase 2, Hayatabad, Peshawar: hair, nails, brows, lashes, makeup and waxing under one roof.",
         "studio.webp", None),
-    "contact.html": ("/contact", "Contact & Directions | SanSha Beauty Lounge, Hayatabad",
+    "contact.html": ("/contact", "SanSha Parlour Contact Number & Location | Hayatabad",
         "Find SanSha Beauty Lounge at Deans Hights, Phase 2, Hayatabad, Peshawar 25124. Call 091-5839119 or WhatsApp 0313 9333377 to book.",
         "studio.webp", None),
 }
@@ -81,6 +82,7 @@ def salon():
         "@type": "BeautySalon",
         "@id": f"{DOMAIN}/#salon",
         "name": NAME,
+        "alternateName": ALT_NAMES,
         "url": f"{DOMAIN}/",
         "logo": f"{DOMAIN}/media/sansha-logo.jpg",
         "image": f"{DOMAIN}/media/hero-medivine.webp",
