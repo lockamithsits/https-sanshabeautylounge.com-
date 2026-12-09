@@ -13,7 +13,7 @@ catalogue = json.loads(source.removeprefix("const catalogue = ").removesuffix(";
 
 categories = (
     ("hair", "Hair", "Cut, colour and styling", "hair"),
-    ("nails", "Nails", "Manicures, pedicures, BIAB and nail art", "nails"),
+    ("nails", "Nails", "Manicures, pedicures, BIAB and nail art", "nails-hands"),
     ("brows-lashes", "Brows & lashes", "Shaping, tinting, lifts and extensions", "brows"),
     ("makeup", "Makeup", "Bridal and occasion looks", "makeup"),
     ("waxing", "Waxing", "Face and body treatments", "waxing"),
