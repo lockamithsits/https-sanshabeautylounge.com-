@@ -19,4 +19,4 @@ To deploy from your own computer instead: `npx wrangler login` then `npx wrangle
 
 ## Checks (optional)
 
-Run `python3 scripts/verify_site.py` to check JavaScript syntax, that the generated service pages are up to date, and that every local link and asset exists.
+Run `python3 scripts/verify_site.py` to check that every page has one h1 and that every local link and asset exists.
