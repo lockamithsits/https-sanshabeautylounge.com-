@@ -83,3 +83,6 @@ for slug, title, description, image in categories:
     </div>
   </main>"""
     (site / pages[slug]).write_text(page_header + content + footer, encoding="utf-8")
+
+import seo  # keeps titles, canonicals, schema and GTM on the regenerated pages
+seo.apply()

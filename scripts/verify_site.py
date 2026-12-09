@@ -26,7 +26,7 @@ class Document(HTMLParser):
 
 
 def verify_local():
-    for page in sorted(ROOT.glob("*.html")):
+    for page in sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google")):
         document = Document()
         document.feed(page.read_text(encoding="utf-8-sig"))
         assert document.headings == 1, f"{page.name}: expected one h1"
@@ -36,7 +36,7 @@ def verify_local():
 
 
 def verify_live(base_url):
-    files = sorted(path.name for path in ROOT.glob("*.html"))
+    files = sorted(path.name for path in ROOT.glob("*.html") if not path.name.startswith("google"))
     files += ["style.css", "app.js", "prices.js", "catalogue.js", "media/hero-medivine.webp"]
     deadline = monotonic() + 150
     while True:
