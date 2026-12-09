@@ -103,7 +103,10 @@ address a:hover { text-decoration: underline; }
 .hours dd { margin: 0; white-space: nowrap; }
 body > footer { margin-top: auto; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .85rem; }
-.footer-inner > div { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; }
+.footer-inner { flex-wrap: wrap; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; }
+.footer-address { font-style: normal; font-size: .85rem; line-height: 1.5; flex: 1 1 16rem; text-align: center; }
+@media (max-width: 640px) { .footer-inner { flex-direction: column; text-align: center; } .footer-address { flex: none; } .footer-social { justify-content: center; } }
 dialog { max-width: min(90vw, 42rem); max-height: 90dvh; padding: 1rem; border: 1px solid var(--line); background: var(--dark); color: var(--cream); }
 dialog[open] { animation: arrive .2s ease-out both; }
 dialog::backdrop { background: #100c09dd; }
