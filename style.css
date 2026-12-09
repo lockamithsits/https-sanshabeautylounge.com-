@@ -240,3 +240,10 @@ nav a[aria-current="page"] { color: var(--gold); text-decoration: underline; tex
 /* Google reviews (home page) — live Trustindex widget */
 .reviews-section { border-top: 1px solid var(--line); }
 .reviews-widget { min-height: 12rem; }
+
+/* Footer: everything white (locked so third-party widgets can't recolour it) */
+.site-footer, .site-footer a, .site-footer a:visited, .site-footer p, .site-footer address,
+.site-footer nav.fs-social a, .site-footer nav.fs-links a, .site-footer .fs-sep { color: #fff !important; }
+.site-footer a:hover { color: #fff !important; text-decoration: underline; text-underline-offset: .25em; }
+.site-footer nav.fs-social { border-color: #fff !important; }
+.site-footer .fs-wordmark text { fill: #fff !important; }
