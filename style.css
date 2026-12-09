@@ -102,11 +102,17 @@ address a:hover { text-decoration: underline; }
 .hours div { display: flex; justify-content: space-between; gap: .8rem; border-bottom: 1px solid var(--line); padding: .4rem 0; color: var(--muted); }
 .hours dd { margin: 0; white-space: nowrap; }
 body > footer { margin-top: auto; border-top: 1px solid var(--line); }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .85rem; }
-.footer-inner { flex-wrap: wrap; }
-.footer-social { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; }
-.footer-address { font-style: normal; font-size: .85rem; line-height: 1.5; flex: 1 1 16rem; text-align: center; }
-@media (max-width: 640px) { .footer-inner { flex-direction: column; text-align: center; } .footer-address { flex: none; } .footer-social { justify-content: center; } }
+.site-footer { padding-top: clamp(2rem, 5vw, 3.5rem); overflow: hidden; text-align: center; }
+.site-footer nav.fs-social { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .2rem clamp(.4rem, 1.4vw, 1rem); padding-block: clamp(.6rem, 1.6vw, 1.1rem); border-block: 1px solid var(--gold); font-size: clamp(1.15rem, 3.3vw, 2.9rem); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.site-footer nav.fs-social a { font-size: inherit; color: var(--cream); }
+.fs-sep { color: var(--gold); font-size: .6em; }
+.site-footer nav.fs-links { display: grid; gap: .55rem; justify-content: center; margin-top: clamp(1.6rem, 3.5vw, 2.4rem); }
+.site-footer nav.fs-links div { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.6rem; }
+.site-footer nav.fs-links a { font-size: .82rem; color: var(--muted); }
+.fs-address { margin-top: 1.4rem; font-style: normal; font-size: .9rem; color: var(--cream); }
+.fs-copy { margin-top: .6rem; font-size: .78rem; color: var(--muted); }
+.fs-wordmark { display: block; width: 100%; height: auto; margin-top: clamp(1.4rem, 3vw, 2.2rem); margin-bottom: .4rem; }
+.fs-wordmark text { font-family: var(--display); font-weight: 900; font-size: 210px; fill: var(--gold); }
 dialog { max-width: min(90vw, 42rem); max-height: 90dvh; padding: 1rem; border: 1px solid var(--line); background: var(--dark); color: var(--cream); }
 dialog[open] { animation: arrive .2s ease-out both; }
 dialog::backdrop { background: #100c09dd; }
