@@ -6,16 +6,15 @@ A static website built with HTML, CSS and JavaScript. Booking and pricing enquir
 
 Run `python -m http.server 8000` in the repository and open http://localhost:8000. Edit `catalogue.js` to update treatment data, then run `python build-service-pages.py` and commit the regenerated pages.
 
-## Deploy on Cloudflare
+## Deploy on Cloudflare Pages
 
-The site deploys as a Cloudflare Worker with static assets (`wrangler.jsonc`). `.assetsignore` keeps scripts, docs and repo files off the live site.
+In the Pages project → **Settings → Build**:
 
-1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Import a repository** → pick this repo.
-2. Build command: leave empty. Deploy command: `npx wrangler deploy`.
-3. Save and deploy. Every push to `main` redeploys automatically.
-4. Add the custom domain `sanshabeautylounge.com` under the Worker's **Settings → Domains & Routes**.
+- Framework preset: **None**
+- Build command: `bash build.sh`
+- Build output directory: `dist` (also set in `wrangler.jsonc`)
 
-To deploy from your own computer instead: `npx wrangler login` then `npx wrangler deploy`.
+`build.sh` copies only the public site files (HTML, CSS, JS, `media`, `fonts`) into `dist/`, so scripts and docs never go live. Every push to `main` redeploys. Add `sanshabeautylounge.com` under **Custom domains**.
 
 ## Checks (optional)
 
